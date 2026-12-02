@@ -7,12 +7,12 @@
         "ciso-assistant-mcp"
       ],
       "env": {
-        "CISO_ASSISTANT_PASSWORD_REF": "secret://connectors/ciso-assistant/password",
+        "CISO_ASSISTANT_PASSWORD_REF": "CHANGE_ME",
         "CISO_ASSISTANT_TLS_PROFILE": "enterprise-ca",
-        "CISO_ASSISTANT_TLS_PROFILE_REF": "secret://connectors/ciso-assistant/tls-profile",
-        "CISO_ASSISTANT_TOKEN_REF": "secret://connectors/ciso-assistant/token",
+        "CISO_ASSISTANT_TLS_PROFILE_REF": "CHANGE_ME",
+        "CISO_ASSISTANT_TOKEN_REF": "CHANGE_ME",
         "CISO_ASSISTANT_URL": "https://service.example.invalid",
-        "CISO_ASSISTANT_USERNAME_REF": "secret://connectors/ciso-assistant/username",
+        "CISO_ASSISTANT_USERNAME_REF": "CHANGE_ME",
         "CUSTOM_APITOOL": "False",
         "KG_INGESTTOOL": "True"
       }

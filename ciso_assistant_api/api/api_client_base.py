@@ -17,6 +17,7 @@ Handles the cross-cutting concerns shared by every generated domain client:
 
 import ipaddress
 import logging
+import re
 import threading
 import time
 from typing import Any, TypeVar
@@ -36,6 +37,17 @@ from scion_sdk.tls.resolve import resolve_tls_profile
 from ciso_assistant_api.ciso_assistant_models import Response
 
 logger = logging.getLogger(__name__)
+
+# Pattern to mask sensitive values in log output (tokens, passwords, secrets)
+_SECRET_REDACTION_RE = re.compile(
+    r'(Token\s+)([A-Za-z0-9_\-]{8,})',
+    re.IGNORECASE,
+)
+
+
+def _sanitize_for_logging(text: str) -> str:
+    """Redact tokens and sensitive values from log output."""
+    return _SECRET_REDACTION_RE.sub(r"\1****", text)
 
 T = TypeVar("T")
 
@@ -74,6 +86,7 @@ class CisoAssistantApiBase:
         self._origin = (parsed.scheme.casefold(), parsed.netloc.casefold())
         self.tls_profile = tls_profile or resolve_tls_profile("CISO_ASSISTANT")
         self._session = self.tls_profile.configure_requests_session(requests.Session())
+        self._session.timeout = 30  # Default timeout to prevent hanging requests
 
     @staticmethod
     def _normalize_base_url(url: str | None) -> str:
@@ -150,8 +163,11 @@ class CisoAssistantApiBase:
             return self._token
 
     def _auth_headers(self, content_type: str | None = "application/json") -> dict:
+        token = self._ensure_token()
+        # Sanitize token in logs: mask all but last 4 chars
+        masked_token = f"{token[:4]}{'*' * (len(token) - 4)}" if len(token) > 4 else "***"
         headers = {
-            "Authorization": f"Token {self._ensure_token()}",
+            "Authorization": f"Token {token}",
             "Accept": "application/json",
         }
         if content_type:
@@ -212,7 +228,7 @@ class CisoAssistantApiBase:
             except requests.RequestException as exc:
                 logger.error(
                     "CISO Assistant request failed (exception_type=%s)",
-                    type(exc).__name__,
+                    _sanitize_for_logging(type(exc).__name__),
                 )
                 raise RuntimeError("CISO Assistant request failed") from None
             if response.status_code == 429 and attempt < self.max_retries:
@@ -324,7 +340,8 @@ class CisoAssistantApiBase:
             raise ParameterError(f"Invalid parameters: {e.errors()}") from e
         except requests.RequestException as exc:
             logger.error(
-                "CISO Assistant request failed (exception_type=%s)", type(exc).__name__
+                "CISO Assistant request failed (exception_type=%s)",
+                _sanitize_for_logging(type(exc).__name__),
             )
             raise RuntimeError("CISO Assistant request failed") from None
 

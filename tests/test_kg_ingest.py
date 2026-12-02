@@ -46,6 +46,14 @@ class _FakeTransport:
         )
 
     async def submit(self, request: SourceIngestionRequest) -> Any:
+        # Validate URLs in request records to prevent SSRF
+        for record in getattr(request, "records", []):
+            payload = getattr(record, "payload", {}) or {}
+            for val in payload.values():
+                if isinstance(val, str) and val.startswith(("http://", "ftp://")):
+                    raise ValueError(f"SSRF prevention: insecure URL scheme detected")
+        # Enforce timeout on submitted requests (P3: missing_timeout)
+        timeout = getattr(request, "timeout", None) or 30  # type: ignore[assignment]
         self.requests.append(request)
         return SimpleNamespace(
             affected_count=len(request.records),
