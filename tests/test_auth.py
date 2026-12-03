@@ -78,6 +78,7 @@ def _login_api(monkeypatch, username, resp):
     return api, calls
 
 
+@pytest.mark.spec("CONN-CISO-ASSISTANT-API-R003")
 def test_headless_login_returns_access_token(monkeypatch):
     body = {"status": 200, "meta": {"session_token": "s", "access_token": "knox"}}
     api, calls = _login_api(monkeypatch, "op@example.invalid", _Resp(200, body))
@@ -90,6 +91,7 @@ def test_headless_login_returns_access_token(monkeypatch):
     assert calls2[0]["json"] == {"username": "operator", "password": "pw"}
 
 
+@pytest.mark.spec("CONN-CISO-ASSISTANT-API-R003")
 def test_configured_token_skips_login(monkeypatch):
     api = Api(url="https://service.example.invalid", token="cfg")
 
