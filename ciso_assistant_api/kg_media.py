@@ -21,16 +21,17 @@ from typing import Any
 
 from scion_sdk.ingest import (
     ChangeSet,
-    IngestBinding,
     IngestError,
     KnowledgeIngest,
     MediaAsset,
     current_ingest,
 )
 
+from ciso_assistant_api.kg_ingest import CONTRACT
+
 logger = logging.getLogger("ciso_assistant_api.kg_media")
 
-_BINDING = IngestBinding(connector="ciso-assistant-mcp", stream="ciso")
+_BINDING = CONTRACT.bind("ciso-assistant-mcp", "ciso")
 
 
 async def ingest_evidence_attachment(

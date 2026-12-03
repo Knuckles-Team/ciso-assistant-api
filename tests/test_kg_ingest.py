@@ -18,9 +18,10 @@ from typing import Any
 
 import pytest
 from medulla.generated.source_ingestion import SourceIngestionRequest
-from scion_sdk.ingest import KnowledgeIngest
+from scion_sdk.ingest import AcceptedContract, KnowledgeIngest
 
 from ciso_assistant_api.kg_ingest import (
+    CONTRACT,
     ingest_applied_controls,
     ingest_assets,
     ingest_compliance_assessments,
@@ -40,6 +41,9 @@ class _FakeTransport:
     def __init__(self) -> None:
         self.requests: list[SourceIngestionRequest] = []
 
+    async def accepted_contract(self, _connector: str) -> AcceptedContract:
+        return AcceptedContract(CONTRACT.digest)
+
     async def source_status(self, _connector: str, _stream: str) -> Any:
         return SimpleNamespace(
             connector=_connector, stream=_stream, accepted_checkpoint=None
@@ -58,6 +62,9 @@ class _FakeTransport:
 
 class _UnavailableTransport:
     """Simulates no reachable engine for the best-effort no-op assertions."""
+
+    async def accepted_contract(self, _connector: str) -> AcceptedContract:
+        return AcceptedContract(CONTRACT.digest)
 
     async def source_status(self, _connector: str, _stream: str) -> Any:
         raise RuntimeError("medulla is unreachable")

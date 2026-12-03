@@ -17,6 +17,19 @@ from ciso_assistant_api.auth import get_client
 
 __version__ = connector_version("ciso_assistant_api")
 
+
+def _owner_approval(operation: dict[str, Any]) -> dict[str, Any]:
+    """Flag a non-read operation whose name holds the ``merge`` token.
+
+    scion-sdk refuses to serve such an operation unless its manifest entry sets
+    ``owner_approval_required`` (SCION-SCM-R003.3).
+    """
+    name = str(operation.get("method") or operation.get("operation_id") or "")
+    if operation.get("http") != "GET" and "merge" in name.split("_"):
+        return {**operation, "owner_approval_required": True}
+    return operation
+
+
 # Redirect logging to stderr to prevent MCP stdout corruption
 logger = get_logger(name="ciso_assistant_mcp")
 logger.setLevel(logging.INFO)
@@ -34,7 +47,7 @@ def register_server_surface(mcp: FastMCP):
         get_client=get_client,
         service="ciso-assistant-api",
         tool_registry=TOOL_REGISTRY,
-        manifest=OPERATIONS,
+        manifest=[_owner_approval(operation) for operation in OPERATIONS],
     )
 
     # Native KG ingestion: privacy-sanitized typed-node persistence. Raw evidence
