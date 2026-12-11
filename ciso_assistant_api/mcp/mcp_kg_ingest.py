@@ -88,7 +88,7 @@ def register_kg_ingest_tools(mcp: FastMCP):
             await ctx.info(f"ciso_ingest listing {kind}")
         try:
             kwargs = json.loads(params_json) if params_json else {}
-        except Exception as e:  # noqa: BLE001
+        except Exception as e:
             return {"error": f"Invalid params_json: {e}"}
         if not isinstance(kwargs, dict):
             return {"error": "params_json must decode to a JSON object"}
@@ -123,7 +123,7 @@ async def _ingest_evidence_blobs(
             continue
         try:
             resp = client.api_evidences_attachment_retrieve(id=rid)
-        except Exception as e:  # noqa: BLE001 — one bad attachment shouldn't abort
+        except Exception as e:  # one bad attachment shouldn't abort
             logger.debug("attachment fetch failed for evidence %s: %s", rid, e)
             continue
         raw = getattr(resp, "response", None)
