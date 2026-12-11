@@ -1,0 +1,235 @@
+"""The contracts declarations, run 47 of 54, in declaration order."""
+
+from scion_sdk.surface_contracts import (
+    ToolStep,
+    ToolUseContract,
+)
+
+from .contracts_helpers import (
+    _DENIED,
+    _MISSING,
+)
+
+CONTRACTS = (
+    ToolUseContract(
+        "manage-findings-assessments",
+        description="Work with findings assessments in the security findings area: find records, read one, and change it with approval",
+        steps=(
+            ToolStep(
+                "ciso_assistant_api_findings_assessments_list",
+                params=(
+                    "authors",
+                    "category",
+                    "evidences",
+                    "folder",
+                    "genericcollection",
+                    "id",
+                    "limit",
+                    "max_pages",
+                    "name",
+                    "offset",
+                    "ordering",
+                    "perimeter",
+                    "ref_id",
+                    "search",
+                    "status",
+                ),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_findings_assessments_cascade_info_retrieve",
+                params=("id",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_findings_assessments_category_retrieve",
+                params=(),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_findings_assessments_md_retrieve",
+                params=("id",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_findings_assessments_metrics_retrieve",
+                params=("id",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_findings_assessments_object_retrieve",
+                params=("id",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_findings_assessments_pdf_retrieve",
+                params=("id",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_findings_assessments_retrieve",
+                params=("id",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_findings_assessments_status_retrieve",
+                params=(),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_findings_assessments_sunburst_data_retrieve",
+                params=(),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_findings_assessments_xlsx_retrieve",
+                params=("id",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_findings_assessments_batch_action_create",
+                params=(),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_findings_assessments_create",
+                params=("body",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_findings_assessments_update",
+                params=("body", "id"),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_findings_assessments_partial_update",
+                params=("body", "id"),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_findings_assessments_destroy",
+                params=("confirm", "id"),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+        ),
+    ),
+    ToolUseContract(
+        "manage-security-advisories",
+        description="Work with security advisories in the security findings area: find records, read one, and change it with approval",
+        steps=(
+            ToolStep(
+                "ciso_assistant_api_security_advisories_list",
+                params=(
+                    "filtering_labels",
+                    "folder",
+                    "id",
+                    "library",
+                    "limit",
+                    "max_pages",
+                    "offset",
+                    "ordering",
+                    "provider",
+                    "search",
+                    "source",
+                    "urn",
+                ),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_security_advisories_autocomplete_retrieve",
+                params=(),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_security_advisories_cascade_info_retrieve",
+                params=("id",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_security_advisories_object_retrieve",
+                params=("id",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_security_advisories_retrieve",
+                params=("id",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_security_advisories_source_retrieve",
+                params=(),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_security_advisories_batch_action_create",
+                params=(),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_security_advisories_create",
+                params=("body",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_security_advisories_enrich_create",
+                params=("id",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_security_advisories_sync_euvd_create",
+                params=(),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_security_advisories_sync_kev_create",
+                params=(),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_security_advisories_update",
+                params=("body", "id"),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_security_advisories_partial_update",
+                params=("body", "id"),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_security_advisories_destroy",
+                params=("confirm", "id"),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+        ),
+    ),
+)

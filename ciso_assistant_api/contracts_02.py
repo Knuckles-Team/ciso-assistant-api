@@ -1,0 +1,260 @@
+"""The contracts declarations, run 2 of 54, in declaration order."""
+
+from scion_sdk.surface_contracts import (
+    ToolStep,
+    ToolUseContract,
+)
+
+from .contracts_helpers import (
+    _DENIED,
+    _MISSING,
+)
+
+CONTRACTS = (
+    ToolUseContract(
+        "manage-metrology-dashboard-widgets",
+        description="Work with metrology dashboard widgets in the analytics metrology area: find records, read one, and change it with approval",
+        steps=(
+            ToolStep(
+                "ciso_assistant_api_metrology_dashboard_widgets_list",
+                params=(
+                    "aggregation",
+                    "chart_type",
+                    "dashboard",
+                    "folder",
+                    "id",
+                    "limit",
+                    "max_pages",
+                    "metric_instance",
+                    "offset",
+                    "ordering",
+                    "search",
+                    "time_range",
+                ),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_metrology_dashboard_widgets_aggregation_retrieve",
+                params=(),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_metrology_dashboard_widgets_cascade_info_retrieve",
+                params=("id",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_metrology_dashboard_widgets_chart_type_retrieve",
+                params=(),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_metrology_dashboard_widgets_object_retrieve",
+                params=("id",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_metrology_dashboard_widgets_retrieve",
+                params=("id",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_metrology_dashboard_widgets_time_range_retrieve",
+                params=(),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_metrology_dashboard_widgets_batch_action_create",
+                params=(),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_metrology_dashboard_widgets_create",
+                params=("body",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_metrology_dashboard_widgets_update",
+                params=("body", "id"),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_metrology_dashboard_widgets_partial_update",
+                params=("body", "id"),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_metrology_dashboard_widgets_destroy",
+                params=("confirm", "id"),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+        ),
+    ),
+    ToolUseContract(
+        "manage-metrology-dashboards",
+        description="Work with metrology dashboards in the analytics metrology area: find records, read one, and change it with approval",
+        steps=(
+            ToolStep(
+                "ciso_assistant_api_metrology_dashboards_list",
+                params=(
+                    "filtering_labels",
+                    "folder",
+                    "id",
+                    "limit",
+                    "max_pages",
+                    "offset",
+                    "ordering",
+                    "search",
+                ),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_metrology_dashboards_cascade_info_retrieve",
+                params=("id",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_metrology_dashboards_object_retrieve",
+                params=("id",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_metrology_dashboards_retrieve",
+                params=("id",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_metrology_dashboards_batch_action_create",
+                params=(),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_metrology_dashboards_create",
+                params=("body",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_metrology_dashboards_update",
+                params=("body", "id"),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_metrology_dashboards_partial_update",
+                params=("body", "id"),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_metrology_dashboards_destroy",
+                params=("confirm", "id"),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+        ),
+    ),
+    ToolUseContract(
+        "manage-metrology-metric-definitions",
+        description="Work with metrology metric definitions in the analytics metrology area: find records, read one, and change it with approval",
+        steps=(
+            ToolStep(
+                "ciso_assistant_api_metrology_metric_definitions_list",
+                params=(
+                    "category",
+                    "filtering_labels",
+                    "folder",
+                    "id",
+                    "is_published",
+                    "library",
+                    "limit",
+                    "max_pages",
+                    "offset",
+                    "ordering",
+                    "provider",
+                    "search",
+                    "unit",
+                ),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_metrology_metric_definitions_cascade_info_retrieve",
+                params=("id",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_metrology_metric_definitions_category_retrieve",
+                params=(),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_metrology_metric_definitions_object_retrieve",
+                params=("id",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_metrology_metric_definitions_provider_retrieve",
+                params=(),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_metrology_metric_definitions_retrieve",
+                params=("id",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_metrology_metric_definitions_batch_action_create",
+                params=(),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_metrology_metric_definitions_create",
+                params=("body",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_metrology_metric_definitions_update",
+                params=("body", "id"),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_metrology_metric_definitions_partial_update",
+                params=("body", "id"),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_metrology_metric_definitions_destroy",
+                params=("confirm", "id"),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+        ),
+    ),
+)
