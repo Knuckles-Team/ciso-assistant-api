@@ -26,7 +26,7 @@ class Response(BaseModel, Generic[T]):
 
     model_config = ConfigDict(extra="allow", arbitrary_types_allowed=True)
     base_type: str | None = Field(default="Response")
-    response: requests.Response = Field(  # type: ignore[assignment]
+    response: requests.Response = Field(
         default=None,
         description="The original requests.Response object",
         exclude=True,
