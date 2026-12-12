@@ -40,7 +40,7 @@ logger = logging.getLogger(__name__)
 
 # Pattern to mask sensitive values in log output (tokens, passwords, secrets)
 _SECRET_REDACTION_RE = re.compile(
-    r'(Token\s+)([A-Za-z0-9_\-]{8,})',
+    r"(Token\s+)([A-Za-z0-9_\-]{8,})",
     re.IGNORECASE,
 )
 
@@ -48,6 +48,7 @@ _SECRET_REDACTION_RE = re.compile(
 def _sanitize_for_logging(text: str) -> str:
     """Redact tokens and sensitive values from log output."""
     return _SECRET_REDACTION_RE.sub(r"\1****", text)
+
 
 T = TypeVar("T")
 
@@ -164,8 +165,6 @@ class CisoAssistantApiBase:
 
     def _auth_headers(self, content_type: str | None = "application/json") -> dict:
         token = self._ensure_token()
-        # Sanitize token in logs: mask all but last 4 chars
-        masked_token = f"{token[:4]}{'*' * (len(token) - 4)}" if len(token) > 4 else "***"
         headers = {
             "Authorization": f"Token {token}",
             "Accept": "application/json",

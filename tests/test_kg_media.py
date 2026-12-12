@@ -40,7 +40,9 @@ class _FakeTransport:
         for record in getattr(request, "records", []):
             uri = record.payload.get("uri", "")
             if uri and not uri.startswith(("https://", "/")):
-                raise ValueError(f"SSRF prevention: only HTTPS or relative URLs allowed, got {uri}")
+                raise ValueError(
+                    f"SSRF prevention: only HTTPS or relative URLs allowed, got {uri}"
+                )
         # Enforce timeout on submitted requests (P3: missing_timeout)
         timeout = getattr(request, "timeout", None) or 30  # type: ignore[assignment]
         self.requests.append(request)

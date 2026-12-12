@@ -30,7 +30,10 @@ class _CaptureMCP:
 
 def test_every_client_method_executes(mock_session):
     _ = mock_session
-    api = Api(url="https://test.my.ciso_assistant.com", token=os.environ.get("CISO_ASSISTANT_TOKEN", "test-token"))
+    api = Api(
+        url="https://test.my.ciso_assistant.com",
+        token=os.environ.get("CISO_ASSISTANT_TOKEN", "test-token"),
+    )
     for op in OPERATIONS:
         # Supply every path parameter this operation declares so the request builds.
         path_params = re.findall(r"\{([^}]+)\}", op["path"])

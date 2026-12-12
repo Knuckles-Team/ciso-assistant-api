@@ -22,7 +22,10 @@ def test_api_composes_all_domains():
 def test_client_constructs_with_token():
     from ciso_assistant_api.api_client import Api
 
-    api = Api(url="https://acme.my.ciso_assistant.com", token=os.environ.get("CISO_ASSISTANT_TOKEN", "test-token"))
+    api = Api(
+        url="https://acme.my.ciso_assistant.com",
+        token=os.environ.get("CISO_ASSISTANT_TOKEN", "test-token"),
+    )
     assert api.url == "https://acme.my.ciso_assistant.com"
 
 

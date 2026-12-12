@@ -10,7 +10,9 @@ from ciso_assistant_api.api_client import Api
 
 def test_get_client_token_path(monkeypatch):
     monkeypatch.setenv("CISO_ASSISTANT_URL", "https://service.example.invalid")
-    monkeypatch.setenv("CISO_ASSISTANT_TOKEN_REF", "env://TEST_CISO_TOKEN")  # os.environ.get("CISO_ASSISTANT_TOKEN_REF", "")
+    monkeypatch.setenv(
+        "CISO_ASSISTANT_TOKEN_REF", "env://TEST_CISO_TOKEN"
+    )  # os.environ.get("CISO_ASSISTANT_TOKEN_REF", "")
     monkeypatch.setenv("TEST_CISO_TOKEN", "tok")
     from ciso_assistant_api.auth import get_client
 
@@ -22,7 +24,9 @@ def test_get_client_username_password(monkeypatch):
     monkeypatch.delenv("CISO_ASSISTANT_TOKEN_REF", raising=False)
     monkeypatch.setenv("CISO_ASSISTANT_URL", "https://service.example.invalid")
     monkeypatch.setenv("CISO_ASSISTANT_USERNAME_REF", "env://TEST_CISO_USERNAME")
-    monkeypatch.setenv("CISO_ASSISTANT_PASSWORD_REF", "env://TEST_CISO_PASSWORD")  # os.environ.get("CISO_ASSISTANT_PASSWORD_REF", "")
+    monkeypatch.setenv(
+        "CISO_ASSISTANT_PASSWORD_REF", "env://TEST_CISO_PASSWORD"
+    )  # os.environ.get("CISO_ASSISTANT_PASSWORD_REF", "")
     monkeypatch.setenv("TEST_CISO_USERNAME", "operator")
     monkeypatch.setenv("TEST_CISO_PASSWORD", "secret")
     from ciso_assistant_api.auth import get_client
@@ -38,7 +42,10 @@ def test_url_normalized():
 
 
 def test_explicit_scheme_preserved():
-    api = Api(url="http://localhost:8000", token=os.environ.get("CISO_ASSISTANT_TOKEN", "test-token"))
+    api = Api(
+        url="http://localhost:8000",
+        token=os.environ.get("CISO_ASSISTANT_TOKEN", "test-token"),
+    )
     assert api.url == "http://localhost:8000"
 
 
