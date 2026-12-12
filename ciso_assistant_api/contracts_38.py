@@ -1,0 +1,245 @@
+"""The contracts declarations, run 38 of 54, in declaration order."""
+
+from scion_sdk.surface_contracts import (
+    ToolStep,
+    ToolUseContract,
+)
+
+from .contracts_helpers import (
+    _DENIED,
+    _MISSING,
+)
+
+CONTRACTS = (
+    ToolUseContract(
+        "manage-pmbok-projects",
+        description="Work with pmbok projects in the resilience area: find records, read one, and change it with approval",
+        steps=(
+            ToolStep(
+                "ciso_assistant_api_pmbok_projects_list",
+                params=(
+                    "filtering_labels",
+                    "folder",
+                    "health",
+                    "id",
+                    "kind",
+                    "limit",
+                    "linked_collection",
+                    "max_pages",
+                    "offset",
+                    "ordering",
+                    "owner",
+                    "parent_project",
+                    "priority",
+                    "search",
+                    "sponsor",
+                    "status",
+                ),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_pmbok_projects_cascade_info_retrieve",
+                params=("id",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_pmbok_projects_currencies_retrieve",
+                params=(),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_pmbok_projects_kind_retrieve",
+                params=(),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_pmbok_projects_object_retrieve",
+                params=("id",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_pmbok_projects_priority_retrieve",
+                params=(),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_pmbok_projects_retrieve",
+                params=("id",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_pmbok_projects_batch_action_create",
+                params=(),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_pmbok_projects_create",
+                params=("body",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_pmbok_projects_update",
+                params=("body", "id"),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_pmbok_projects_partial_update",
+                params=("body", "id"),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_pmbok_projects_destroy",
+                params=("confirm", "id"),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+        ),
+    ),
+    ToolUseContract(
+        "manage-pmbok-responsibility-assignments",
+        description="Work with pmbok responsibility assignments in the resilience area: find records, read one, and change it with approval",
+        steps=(
+            ToolStep(
+                "ciso_assistant_api_pmbok_responsibility_assignments_list",
+                params=(
+                    "activity",
+                    "activity__matrix",
+                    "actor",
+                    "id",
+                    "limit",
+                    "max_pages",
+                    "offset",
+                    "ordering",
+                    "role",
+                    "search",
+                ),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_pmbok_responsibility_assignments_cascade_info_retrieve",
+                params=("id",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_pmbok_responsibility_assignments_object_retrieve",
+                params=("id",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_pmbok_responsibility_assignments_retrieve",
+                params=("id",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+        ),
+    ),
+    ToolUseContract(
+        "manage-pmbok-responsibility-matrices",
+        description="Work with pmbok responsibility matrices in the resilience area: find records, read one, and change it with approval",
+        steps=(
+            ToolStep(
+                "ciso_assistant_api_pmbok_responsibility_matrices_list",
+                params=(
+                    "filtering_labels",
+                    "folder",
+                    "id",
+                    "limit",
+                    "max_pages",
+                    "offset",
+                    "ordering",
+                    "preset",
+                    "roles",
+                    "search",
+                ),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_pmbok_responsibility_matrices_cascade_info_retrieve",
+                params=("id",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_pmbok_responsibility_matrices_object_retrieve",
+                params=("id",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_pmbok_responsibility_matrices_preset_retrieve",
+                params=(),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_pmbok_responsibility_matrices_retrieve",
+                params=("id",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_pmbok_responsibility_matrices_batch_action_create",
+                params=(),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_pmbok_responsibility_matrices_create",
+                params=("body",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_pmbok_responsibility_matrices_cycle_cell_create",
+                params=("id",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_pmbok_responsibility_matrices_reorder_activities_create",
+                params=("id",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_pmbok_responsibility_matrices_reorder_actors_create",
+                params=("id",),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_pmbok_responsibility_matrices_update",
+                params=("body", "id"),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_pmbok_responsibility_matrices_partial_update",
+                params=("body", "id"),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+            ToolStep(
+                "ciso_assistant_api_pmbok_responsibility_matrices_destroy",
+                params=("confirm", "id"),
+                result=("result",),
+                refusals=(_DENIED, _MISSING),
+            ),
+        ),
+    ),
+)
