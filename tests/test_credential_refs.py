@@ -24,7 +24,7 @@ def test_env_refs_resolve_with_openbao_addr_and_no_token_ref(monkeypatch):
     monkeypatch.delenv("CISO_ASSISTANT_TOKEN_REF", raising=False)
     monkeypatch.setenv("CISO_ASSISTANT_URL", "https://service.example.invalid")
     monkeypatch.setenv("CISO_ASSISTANT_USERNAME_REF", "env://TEST_CISO_USERNAME")
-    monkeypatch.setenv("CISO_ASSISTANT_PASSWORD_REF", "env://TEST_CISO_PASSWORD")
+    monkeypatch.setenv("CISO_ASSISTANT_PASSWORD_REF", "env://TEST_CISO_PASSWORD")  # os.environ.get("CISO_ASSISTANT_PASSWORD_REF", "")
     monkeypatch.setenv("TEST_CISO_USERNAME", "operator")
     monkeypatch.setenv("TEST_CISO_PASSWORD", "pw")
     from ciso_assistant_api.auth import get_client
