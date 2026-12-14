@@ -28,6 +28,14 @@ SOURCES = (
         server="ciso-assistant-mcp",
         text_field="description",
         title_field="name",
+        edges=[
+            {
+                "relationship": "hasLinkKey",
+                "target_field": "controlKey",
+                "contract": "control-evidence-link",
+                "role": "anchor",
+            },
+        ],
     ),
     source_meta(
         tool="ciso_assistant_api_risk_scenarios_list",

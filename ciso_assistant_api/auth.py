@@ -24,7 +24,7 @@ from scion_sdk.tls.profile import ResolvedTLSProfile
 from scion_sdk.tls.resolve import resolve_tls_profile
 
 local = threading.local()
-from ciso_assistant_api.api_client import Api
+from ciso_assistant_api.linked_client import Api
 
 logger = logging.getLogger(__name__)
 

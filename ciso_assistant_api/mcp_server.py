@@ -12,8 +12,8 @@ from scion_sdk.connector_identity import connector_version
 from scion_sdk.mcp.tool_surface import register_tool_surface
 
 from ciso_assistant_api.api._operation_manifest import OPERATIONS
-from ciso_assistant_api.api_client import Api
 from ciso_assistant_api.auth import get_client
+from ciso_assistant_api.linked_client import Api
 
 __version__ = connector_version("ciso_assistant_api")
 
