@@ -13,7 +13,6 @@ from ciso_assistant_api.linked_client import Api
 
 SOURCE = "ciso-compliance-assessments"
 CONTRACT = "control-evidence-link"
-ROW = "CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R005"
 ASSESSMENT = {
     "id": "a1",
     "name": "ISO audit",
@@ -22,7 +21,7 @@ ASSESSMENT = {
 }
 
 
-@pytest.mark.spec(ROW)
+@pytest.mark.spec("CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R005")
 def test_the_assessment_source_declares_one_anchor_edge_the_contract_accepts() -> None:
     source = load_declaration("ciso_assistant_api").source(SOURCE)
     (edge,) = source.edges
@@ -40,7 +39,7 @@ def test_the_assessment_source_declares_one_anchor_edge_the_contract_accepts() -
     )
 
 
-@pytest.mark.spec(ROW)
+@pytest.mark.spec("CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R005")
 def test_an_assessment_carries_its_framework_slug_and_reference() -> None:
     assert with_control_key(ASSESSMENT)["controlKey"] == "iso-27001:A.5.1"
     no_reference = {"id": "a2", "framework": {"str": "ISO 27001"}}
@@ -50,7 +49,7 @@ def test_an_assessment_carries_its_framework_slug_and_reference() -> None:
     assert with_control_keys({"status": "ok"}) == {"status": "ok"}
 
 
-@pytest.mark.spec(ROW)
+@pytest.mark.spec("CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R005")
 def test_the_assessment_list_call_adds_the_control_key(
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
@@ -62,7 +61,7 @@ def test_the_assessment_list_call_adds_the_control_key(
     assert response.data[0]["controlKey"] == "iso-27001:A.5.1"
 
 
-@pytest.mark.spec(ROW)
+@pytest.mark.spec("CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R005")
 async def test_assessments_of_one_control_share_the_control_key_node() -> None:
     twin = {**ASSESSMENT, "id": "a2", "ref_id": " A.5.1 "}
     records = [with_control_key(ASSESSMENT), with_control_key(twin)]
@@ -82,7 +81,7 @@ async def test_assessments_of_one_control_share_the_control_key_node() -> None:
     }
 
 
-@pytest.mark.spec(ROW)
+@pytest.mark.spec("CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R005")
 async def test_an_unusable_control_reference_refuses_its_edge_not_the_run() -> None:
     bad = with_control_key({**ASSESSMENT, "id": "a9", "ref_id": "??"})
     report, _entities, relationships = await sync_records(
@@ -99,7 +98,7 @@ async def test_an_unusable_control_reference_refuses_its_edge_not_the_run() -> N
     assert {r.source.id for r in relationships} == {"a1"}
 
 
-@pytest.mark.spec(ROW)
+@pytest.mark.spec("CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R005")
 async def test_the_served_resources_declaration_carries_the_edge() -> None:
     (edge,) = await served_edges("ciso_assistant_api", SOURCE)
     assert (edge.contract, edge.role, edge.relationship) == (
