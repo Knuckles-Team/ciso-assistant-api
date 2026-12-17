@@ -233,6 +233,8 @@ LOCATIONS: tuple[DataLocation, ...] = (
 #: What each hand-written tool does: read, write (adds or edits, recoverable) or destructive
 #: (overwrites, deletes, sends, runs code or changes access); served as the tool's annotations.
 EFFECTS = {
+    "ciso_assistant_api_risk_acceptances_submit_create": "destructive",
+    "ciso_assistant_api_document_revisions_submit_for_review_create": "destructive",
     "ciso_assistant_api_request": "destructive",
     "ciso_ingest": "write",
 }
