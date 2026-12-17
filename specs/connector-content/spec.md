@@ -68,12 +68,24 @@ The `ciso-assistant-mcp` server serves its packaged skills, prompts and ontology
 - **FR-001**: Default content. Rows: `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R001`.
 - **FR-002**: Declare access contracts for the competency reads of ciso-assistant-api. Rows: `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R002`.
 - **FR-003**: Pack extends only the core ontology. Rows: `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R003`.
+- **FR-004**: Compliance Librarian agent: maintain framework libraries, mappings and security findings. Rows: `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R006`.
+- **FR-005**: Grc Administrator agent: administer users, settings, integrations, governance, tasks and analytics. Rows: `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R007`.
+- **FR-006**: CISO Assistant operator agent. Rows: `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R008`.
+- **FR-007**: Privacy Officer agent: track processing activities, data subject requests and third-party risk. Rows: `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R009`.
+- **FR-008**: Risk Quantification Analyst agent. Rows: `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R010`.
+- **FR-009**: CISO Assistant GRC specialist agent. Rows: `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R011`.
 
 ## Success Criteria
 
 - **SC-001**: `resources/list` includes `skill://` and `ontology://`; `prompts/list` includes each packaged prompt. Rows: `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R001`.
 - **SC-002**: Declare access contracts for the competency reads of ciso-assistant-api. Rows: `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R002`.
 - **SC-003**: No pack term redeclares a core term and no retired IRI base remains. Rows: `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R003`.
+- **SC-004**: The prompt `ciso-assistant-compliance-librarian` is named by exactly one row that states its outcome, tools, changes, approvals and refusals. Rows: `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R006`.
+- **SC-005**: The prompt `ciso-assistant-grc-administrator` is named by exactly one row that states its outcome, tools, changes, approvals and refusals. Rows: `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R007`.
+- **SC-006**: The prompt `ciso-assistant-mcp-operator` is named by exactly one row that states its outcome, tools, changes, approvals and refusals. Rows: `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R008`.
+- **SC-007**: The prompt `ciso-assistant-privacy-officer` is named by exactly one row that states its outcome, tools, changes, approvals and refusals. Rows: `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R009`.
+- **SC-008**: The prompt `ciso-assistant-risk-quantification-analyst` is named by exactly one row that states its outcome, tools, changes, approvals and refusals. Rows: `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R010`.
+- **SC-009**: The prompt `grc_specialist` is named by exactly one row that states its outcome, tools, changes, approvals and refusals. Rows: `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R011`.
 
 ## Assumptions
 
@@ -87,3 +99,9 @@ The `ciso-assistant-mcp` server serves its packaged skills, prompts and ontology
 | FR-001 | `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R001` | [plan.md](plan.md) | T-001 | [test-spec.md](test-spec.md) |
 | FR-002 | `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R002` | [plan.md](plan.md) | T-002 | [test-spec.md](test-spec.md) |
 | FR-003 | `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R003` | [plan.md](plan.md) | T-002 | [test-spec.md](test-spec.md) |
+| FR-004 | `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R006` | [plan.md](plan.md) | T-003 | [test-spec.md](test-spec.md) |
+| FR-005 | `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R007` | [plan.md](plan.md) | T-004 | [test-spec.md](test-spec.md) |
+| FR-006 | `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R008` | [plan.md](plan.md) | T-005 | [test-spec.md](test-spec.md) |
+| FR-007 | `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R009` | [plan.md](plan.md) | T-006 | [test-spec.md](test-spec.md) |
+| FR-008 | `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R010` | [plan.md](plan.md) | T-007 | [test-spec.md](test-spec.md) |
+| FR-009 | `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R011` | [plan.md](plan.md) | T-008 | [test-spec.md](test-spec.md) |

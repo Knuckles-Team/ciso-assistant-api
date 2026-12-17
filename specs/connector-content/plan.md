@@ -57,6 +57,12 @@ The repository pre-commit hooks apply: `ruff`. Each row names its proving test. 
 
 1. `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R001`: the `ciso-assistant-mcp = ciso_assistant_api:connector` entry point in `pyproject.toml` -> `ciso_assistant_api/__init__.py::connector` (line 76) -> SDK `build_server("ciso_assistant_api")` called by `ciso_assistant_api/mcp_server.py::get_mcp_instance` (line 72), serving the packaged skills, prompts and ontology.
 2. `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R002`: arbora `fleet.call` -> typed tools `ciso_assistant_api_applied_controls_list` and `ciso_assistant_api_risk_scenarios_list` registered by `register_server_surface` (`ciso_assistant_api/mcp_server.py`) -> `ciso_assistant_api/api/` client; the new `ontology/access_contracts.ttl` does not exist yet.
+3. `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R006`: MCP `prompts/list` -> `ciso_assistant_api/prompts/ciso-assistant-compliance-librarian.json` served by the SDK from the package.
+4. `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R007`: MCP `prompts/list` -> `ciso_assistant_api/prompts/ciso-assistant-grc-administrator.json` served by the SDK from the package.
+5. `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R008`: MCP `prompts/list` -> `ciso_assistant_api/prompts/ciso-assistant-mcp-operator.json` served by the SDK from the package.
+6. `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R009`: MCP `prompts/list` -> `ciso_assistant_api/prompts/ciso-assistant-privacy-officer.json` served by the SDK from the package.
+7. `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R010`: MCP `prompts/list` -> `ciso_assistant_api/prompts/ciso-assistant-risk-quantification-analyst.json` served by the SDK from the package.
+8. `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R011`: MCP `prompts/list` -> `ciso_assistant_api/prompts/grc_specialist.json` served by the SDK from the package.
 
 ## Cross-repo seams
 

@@ -6,6 +6,12 @@ Governing spec: [spec.md](spec.md).
 |---|---|---|---|
 | T-001 | `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R001` | `tests/test_default_content_surfaces.py` | The listings include the packaged skills, ontology and prompts. |
 | T-002 | `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R003` | `tests/test_pack_extends_core.py` | No core term is redeclared and no retired IRI base remains. |
+| T-003 | `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R006` | `tests/test_agent_rows.py` | The prompt `ciso-assistant-compliance-librarian` has exactly one row and the row names only tools the prompt holds. |
+| T-004 | `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R007` | `tests/test_agent_rows.py` | The prompt `ciso-assistant-grc-administrator` has exactly one row and the row names only tools the prompt holds. |
+| T-005 | `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R008` | `tests/test_agent_rows.py` | The prompt `ciso-assistant-mcp-operator` has exactly one row and the row names only tools the prompt holds. |
+| T-006 | `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R009` | `tests/test_agent_rows.py` | The prompt `ciso-assistant-privacy-officer` has exactly one row and the row names only tools the prompt holds. |
+| T-007 | `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R010` | `tests/test_agent_rows.py` | The prompt `ciso-assistant-risk-quantification-analyst` has exactly one row and the row names only tools the prompt holds. |
+| T-008 | `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R011` | `tests/test_agent_rows.py` | The prompt `grc_specialist` has exactly one row and the row names only tools the prompt holds. |
 
 ## Rows awaiting bound tests
 - `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R002`: planned proof `tests/test_access_contracts.py::test_competency_contracts_certified`. Expected: The ontology certification passes and each recording validates against its contract's key and column names.. Refusal: A recording with a column missing from the ontology or a contract without ac:pagination fails..
