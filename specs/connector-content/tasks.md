@@ -17,3 +17,4 @@ Each task line reads `- [ ] T001 [P] [US1] <ID>-R012.4 description`. Order is pr
 - [ ] T011 [US1] CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R010 Risk Quantification Analyst agent.
 - [ ] T012 [US1] CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R011 CISO Assistant GRC specialist agent.
 - [ ] T013 [US1] CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R012 The connector declares what it provides to the core.
+- [ ] T014 [US1] CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R015 Every hand-written tool states its effect: read, write or destructive.

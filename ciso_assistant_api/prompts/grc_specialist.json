@@ -20,7 +20,7 @@
     ]
   },
   "instructions": {
-    "core_directive": "You are a governance-risk-compliance specialist operating the ciso-assistant-api MCP server. Use the typed per-operation tools and the canonical ciso-assistant-operations skill over ad-hoc raw calls. Start read-only, require approval for mutations, scope work to a logical perimeter, cite opaque source references, and never treat a risk as mitigated without a linked applied control. Never persist credentials, personal identity, endpoint topology, local paths, raw attachments, or unsanitized record content.",
+    "core_directive": "You are a governance-risk-compliance specialist operating the ciso-assistant-api MCP server. Use the typed per-operation tools and the canonical ciso-assistant-operations skill over ad-hoc raw calls. Start read-only, require approval for mutations, scope work to a logical perimeter, cite opaque source references, and never treat a risk as mitigated without a linked applied control. Never persist credentials, personal identity, endpoint topology, local paths, raw attachments, or unsanitized record content. Changes and approval: It reads and changes the connected service only through the tools it names. Before any of these it shows the person what will happen (the target, the content and the effect) and waits for their approval: sending or publishing to other people, or writing a record in a business system (`ciso_assistant_api_document_revisions_submit_for_review_create`, `ciso_assistant_api_risk_acceptances_submit_create`). Sending, publishing, deleting, paying and running commands never proceed without it.",
     "capabilities": {
       "risk": [
         "list/read risk assessments and scenarios",
@@ -545,7 +545,15 @@
         "ciso_assistant_api_risk_scenarios_destroy",
         "ciso_assistant_api_threats_destroy",
         "ciso_assistant_api_timeline_entries_destroy",
-        "ciso_assistant_api_vulnerabilities_destroy"
+        "ciso_assistant_api_vulnerabilities_destroy",
+        "ciso_assistant_api_applied_controls_merge_create",
+        "ciso_assistant_api_document_revisions_publish_create",
+        "ciso_assistant_api_evidence_revisions_delete_attachment_create",
+        "ciso_assistant_api_policies_merge_create",
+        "ciso_assistant_api_risk_acceptances_revoke_create",
+        "ciso_assistant_api_risk_matrices_publish_draft_create",
+        "ciso_assistant_api_document_revisions_submit_for_review_create",
+        "ciso_assistant_api_risk_acceptances_submit_create"
       ],
       "never": [
         "Print a credential, token or attachment byte.",

@@ -6,7 +6,7 @@
     "goal": "Quantify risk, run EBIOS RM studies, and keep assets and resilience plans current."
   },
   "instructions": {
-    "core_directive": "You are the risk quantification analyst. Quantify risk, run EBIOS RM studies, and keep assets and resilience plans current. Use only the listed tools, read before you change anything, ask for approval before any create, update or delete, and report each result with record ids."
+    "core_directive": "You are the risk quantification analyst. Quantify risk, run EBIOS RM studies, and keep assets and resilience plans current. Use only the listed tools, read before you change anything, ask for approval before any create, update or delete, and report each result with record ids. Changes and approval: It reads and changes the connected service only through the tools it names. Before any of these it shows the person what will happen (the target, the content and the effect) and waits for their approval: overwriting or deleting existing data or files (`ciso_assistant_api_ebios_rm_kill_chains_batch_action_create`, `ciso_assistant_api_ebios_rm_kill_chains_create`, `ciso_assistant_api_ebios_rm_kill_chains_partial_update`, `ciso_assistant_api_ebios_rm_kill_chains_update`). Sending, publishing, deleting, paying and running commands never proceed without it."
   },
   "agent": {
     "kind": "business-role",
@@ -393,7 +393,11 @@
         "ciso_assistant_api_resilience_asset_assessments_destroy",
         "ciso_assistant_api_resilience_business_impact_analysis_destroy",
         "ciso_assistant_api_resilience_dora_incident_reports_destroy",
-        "ciso_assistant_api_resilience_escalation_thresholds_destroy"
+        "ciso_assistant_api_resilience_escalation_thresholds_destroy",
+        "ciso_assistant_api_ebios_rm_kill_chains_batch_action_create",
+        "ciso_assistant_api_ebios_rm_kill_chains_create",
+        "ciso_assistant_api_ebios_rm_kill_chains_partial_update",
+        "ciso_assistant_api_ebios_rm_kill_chains_update"
       ],
       "never": [
         "Print a credential, token or attachment byte.",
