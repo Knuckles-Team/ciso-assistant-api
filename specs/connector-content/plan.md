@@ -61,8 +61,6 @@ The repository pre-commit hooks apply: `ruff`. Each row names its proving test. 
 4. `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R007`: MCP `prompts/list` -> `ciso_assistant_api/prompts/ciso-assistant-grc-administrator.json` served by the SDK from the package.
 5. `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R008`: MCP `prompts/list` -> `ciso_assistant_api/prompts/ciso-assistant-mcp-operator.json` served by the SDK from the package.
 6. `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R009`: MCP `prompts/list` -> `ciso_assistant_api/prompts/ciso-assistant-privacy-officer.json` served by the SDK from the package.
-7. `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R010`: MCP `prompts/list` -> `ciso_assistant_api/prompts/ciso-assistant-risk-quantification-analyst.json` served by the SDK from the package.
-8. `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R011`: MCP `prompts/list` -> `ciso_assistant_api/prompts/grc_specialist.json` served by the SDK from the package.
 
 ## Cross-repo seams
 

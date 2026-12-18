@@ -72,8 +72,6 @@ The `ciso-assistant-mcp` server serves its packaged skills, prompts and ontology
 - **FR-005**: Grc Administrator agent: administer users, settings, integrations, governance, tasks and analytics. Rows: `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R007`.
 - **FR-006**: CISO Assistant operator agent. Rows: `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R008`.
 - **FR-007**: Privacy Officer agent: track processing activities, data subject requests and third-party risk. Rows: `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R009`.
-- **FR-008**: Risk Quantification Analyst agent. Rows: `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R010`.
-- **FR-009**: CISO Assistant GRC specialist agent. Rows: `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R011`.
 
 ## Success Criteria
 
@@ -84,8 +82,6 @@ The `ciso-assistant-mcp` server serves its packaged skills, prompts and ontology
 - **SC-005**: The prompt `ciso-assistant-grc-administrator` is named by exactly one row that states its outcome, tools, changes, approvals and refusals. Rows: `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R007`.
 - **SC-006**: The prompt `ciso-assistant-mcp-operator` is named by exactly one row that states its outcome, tools, changes, approvals and refusals. Rows: `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R008`.
 - **SC-007**: The prompt `ciso-assistant-privacy-officer` is named by exactly one row that states its outcome, tools, changes, approvals and refusals. Rows: `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R009`.
-- **SC-008**: The prompt `ciso-assistant-risk-quantification-analyst` is named by exactly one row that states its outcome, tools, changes, approvals and refusals. Rows: `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R010`.
-- **SC-009**: The prompt `grc_specialist` is named by exactly one row that states its outcome, tools, changes, approvals and refusals. Rows: `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R011`.
 
 ## Assumptions
 
@@ -103,5 +99,3 @@ The `ciso-assistant-mcp` server serves its packaged skills, prompts and ontology
 | FR-005 | `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R007` | [plan.md](plan.md) | T-004 | [test-spec.md](test-spec.md) |
 | FR-006 | `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R008` | [plan.md](plan.md) | T-005 | [test-spec.md](test-spec.md) |
 | FR-007 | `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R009` | [plan.md](plan.md) | T-006 | [test-spec.md](test-spec.md) |
-| FR-008 | `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R010` | [plan.md](plan.md) | T-007 | [test-spec.md](test-spec.md) |
-| FR-009 | `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R011` | [plan.md](plan.md) | T-008 | [test-spec.md](test-spec.md) |

@@ -10,8 +10,6 @@ Governing spec: [spec.md](spec.md).
 | T-004 | `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R007` | `tests/test_agent_rows.py` | The prompt `ciso-assistant-grc-administrator` has exactly one row and the row names only tools the prompt holds. |
 | T-005 | `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R008` | `tests/test_agent_rows.py` | The prompt `ciso-assistant-mcp-operator` has exactly one row and the row names only tools the prompt holds. |
 | T-006 | `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R009` | `tests/test_agent_rows.py` | The prompt `ciso-assistant-privacy-officer` has exactly one row and the row names only tools the prompt holds. |
-| T-007 | `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R010` | `tests/test_agent_rows.py` | The prompt `ciso-assistant-risk-quantification-analyst` has exactly one row and the row names only tools the prompt holds. |
-| T-008 | `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R011` | `tests/test_agent_rows.py` | The prompt `grc_specialist` has exactly one row and the row names only tools the prompt holds. |
 | T-009 | `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R012` | `tests/test_connector_declaration.py::test_the_declaration_names_only_what_the_connector_serves` | Test: every named tool and parameter is served. |
 
 ## Rows awaiting bound tests
