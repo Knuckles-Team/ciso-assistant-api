@@ -160,7 +160,7 @@ CONTRACTS = (
                 refusals=(_DENIED, _MISSING),
             ),
             ToolStep(
-                "ciso_assistant_api_risk_scenarios_destroy",
+                "ciso_assistant_api_risk_scenarios_delete",
                 params=("confirm", "id"),
                 result=("result",),
                 refusals=(_DENIED, _MISSING),
@@ -252,7 +252,7 @@ CONTRACTS = (
                 refusals=(_DENIED, _MISSING),
             ),
             ToolStep(
-                "ciso_assistant_api_threats_destroy",
+                "ciso_assistant_api_threats_delete",
                 params=("confirm", "id"),
                 result=("result",),
                 refusals=(_DENIED, _MISSING),

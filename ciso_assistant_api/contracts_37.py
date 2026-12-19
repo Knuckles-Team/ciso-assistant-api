@@ -95,7 +95,7 @@ CONTRACTS = (
                 refusals=(_DENIED, _MISSING),
             ),
             ToolStep(
-                "ciso_assistant_api_privacy_right_requests_destroy",
+                "ciso_assistant_api_privacy_right_requests_delete",
                 params=("confirm", "id"),
                 result=("result",),
                 refusals=(_DENIED, _MISSING),
@@ -182,7 +182,7 @@ CONTRACTS = (
                 refusals=(_DENIED, _MISSING),
             ),
             ToolStep(
-                "ciso_assistant_api_pmbok_accreditations_destroy",
+                "ciso_assistant_api_pmbok_accreditations_delete",
                 params=("confirm", "id"),
                 result=("result",),
                 refusals=(_DENIED, _MISSING),
@@ -266,7 +266,7 @@ CONTRACTS = (
                 refusals=(_DENIED, _MISSING),
             ),
             ToolStep(
-                "ciso_assistant_api_pmbok_generic_collections_destroy",
+                "ciso_assistant_api_pmbok_generic_collections_delete",
                 params=("confirm", "id"),
                 result=("result",),
                 refusals=(_DENIED, _MISSING),

@@ -124,13 +124,13 @@ CONTRACTS = (
                 refusals=(_DENIED, _MISSING),
             ),
             ToolStep(
-                "ciso_assistant_api_webhooks_audit_sinks_destroy",
+                "ciso_assistant_api_webhooks_audit_sinks_delete",
                 params=("confirm", "id"),
                 result=("result",),
                 refusals=(_DENIED, _MISSING),
             ),
             ToolStep(
-                "ciso_assistant_api_webhooks_endpoints_destroy",
+                "ciso_assistant_api_webhooks_endpoints_delete",
                 params=("confirm", "id"),
                 result=("result",),
                 refusals=(_DENIED, _MISSING),
@@ -223,7 +223,7 @@ CONTRACTS = (
                 refusals=(_DENIED, _MISSING),
             ),
             ToolStep(
-                "ciso_assistant_api_privacy_data_breaches_destroy",
+                "ciso_assistant_api_privacy_data_breaches_delete",
                 params=("confirm", "id"),
                 result=("result",),
                 refusals=(_DENIED, _MISSING),

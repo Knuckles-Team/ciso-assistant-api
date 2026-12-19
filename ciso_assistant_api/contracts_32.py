@@ -112,13 +112,13 @@ CONTRACTS = (
                 refusals=(_DENIED, _MISSING),
             ),
             ToolStep(
-                "ciso_assistant_api_integrations_configs_destroy",
+                "ciso_assistant_api_integrations_configs_delete",
                 params=("confirm", "id"),
                 result=("result",),
                 refusals=(_DENIED, _MISSING),
             ),
             ToolStep(
-                "ciso_assistant_api_integrations_sync_mappings_destroy",
+                "ciso_assistant_api_integrations_sync_mappings_delete",
                 params=("confirm", "id"),
                 result=("result",),
                 refusals=(_DENIED, _MISSING),

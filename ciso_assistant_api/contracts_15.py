@@ -69,7 +69,7 @@ CONTRACTS = (
                 refusals=(_DENIED, _MISSING),
             ),
             ToolStep(
-                "ciso_assistant_api_requirement_assignments_set_status_create",
+                "ciso_assistant_api_requirement_assignments_set_state_create",
                 params=("id",),
                 result=("result",),
                 refusals=(_DENIED, _MISSING),
@@ -87,7 +87,7 @@ CONTRACTS = (
                 refusals=(_DENIED, _MISSING),
             ),
             ToolStep(
-                "ciso_assistant_api_requirement_assignments_destroy",
+                "ciso_assistant_api_requirement_assignments_delete",
                 params=("confirm", "id"),
                 result=("result",),
                 refusals=(_DENIED, _MISSING),
@@ -167,7 +167,7 @@ CONTRACTS = (
                 refusals=(_DENIED, _MISSING),
             ),
             ToolStep(
-                "ciso_assistant_api_requirement_mapping_sets_destroy",
+                "ciso_assistant_api_requirement_mapping_sets_delete",
                 params=("confirm", "id"),
                 result=("result",),
                 refusals=(_DENIED, _MISSING),
@@ -260,7 +260,7 @@ CONTRACTS = (
                 refusals=(_DENIED, _MISSING),
             ),
             ToolStep(
-                "ciso_assistant_api_requirement_nodes_destroy",
+                "ciso_assistant_api_requirement_nodes_delete",
                 params=("confirm", "id"),
                 result=("result",),
                 refusals=(_DENIED, _MISSING),

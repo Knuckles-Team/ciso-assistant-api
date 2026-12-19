@@ -89,7 +89,7 @@ CONTRACTS = (
                 refusals=(_DENIED, _MISSING),
             ),
             ToolStep(
-                "ciso_assistant_api_ebios_rm_stakeholders_destroy",
+                "ciso_assistant_api_ebios_rm_stakeholders_delete",
                 params=("confirm", "id"),
                 result=("result",),
                 refusals=(_DENIED, _MISSING),
@@ -159,7 +159,7 @@ CONTRACTS = (
                 refusals=(_DENIED, _MISSING),
             ),
             ToolStep(
-                "ciso_assistant_api_ebios_rm_strategic_scenarios_destroy",
+                "ciso_assistant_api_ebios_rm_strategic_scenarios_delete",
                 params=("confirm", "id"),
                 result=("result",),
                 refusals=(_DENIED, _MISSING),

@@ -16,14 +16,14 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 ## Rules
 - Scope work to one folder or perimeter and cite record ids.
 - Never print credentials, tokens or attachment bytes.
-- Delete tools (names ending in `_destroy`) need explicit approval and a stated reason.
+- Delete tools (names ending in `_delete`) need explicit approval and a stated reason.
 
 ## Steps
 
 1. List the candidate records with `ciso_assistant_api_integrations_configs_list`, passing the narrowest filters and a bounded limit. Verify the response holds records from the intended folder or perimeter before going further.
 2. Read the exact record with `ciso_assistant_api_integrations_configs_retrieve` using an id taken from the list. Verify the returned id equals the id you intend to cite.
 3. After operator approval of the stated change, call `ciso_assistant_api_integrations_configs_create` once with the approved parameters. Verify the response echoes the submitted fields and returns a new record id.
-4. Remove a record only with `ciso_assistant_api_integrations_configs_destroy`, after explicit approval and a stated reason. Verify with `ciso_assistant_api_integrations_configs_retrieve` that the record is no longer returned.
+4. Remove a record only with `ciso_assistant_api_integrations_configs_delete`, after explicit approval and a stated reason. Verify with `ciso_assistant_api_integrations_configs_retrieve` that the record is no longer returned.
 
 ## Failure recovery
 
@@ -32,7 +32,7 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 | Tool returns an authentication or permission error | Connector credentials are missing, expired or lack rights on this area | Stop and report the error to the operator without printing any token; resume with `ciso_assistant_api_integrations_configs_list` after the operator confirms refreshed credentials. |
 | List result is empty | Filters or folder scope exclude the records | Call `ciso_assistant_api_integrations_configs_list` with the filters removed, then narrow again using the folder id of a record you can already see. |
 | Retrieve reports not found | The id is wrong or stale | Call `ciso_assistant_api_integrations_configs_list` again and copy the id from the fresh result before calling `ciso_assistant_api_integrations_configs_retrieve`. |
-| Delete is refused or approval is missing | No explicit approval or reason was recorded | Do not call `ciso_assistant_api_integrations_configs_destroy`; ask the operator for approval with a reason, then call `ciso_assistant_api_integrations_configs_destroy` with that approval. |
+| Delete is refused or approval is missing | No explicit approval or reason was recorded | Do not call `ciso_assistant_api_integrations_configs_delete`; ask the operator for approval with a reason, then call `ciso_assistant_api_integrations_configs_delete` with that approval. |
 
 ## Attachment Metadata
 - `ciso_assistant_serdes_attachment_metadata_retrieve`
@@ -75,8 +75,8 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 - `ciso_assistant_api_integrations_test_connection_create`
 - `ciso_assistant_api_integrations_configs_update`
 - `ciso_assistant_api_integrations_configs_partial_update`
-- `ciso_assistant_api_integrations_configs_destroy`
-- `ciso_assistant_api_integrations_sync_mappings_destroy`
+- `ciso_assistant_api_integrations_configs_delete`
+- `ciso_assistant_api_integrations_sync_mappings_delete`
 
 ## Load Backup
 - `ciso_assistant_serdes_load_backup_create`
@@ -111,5 +111,5 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 - `ciso_assistant_api_webhooks_endpoints_update`
 - `ciso_assistant_api_webhooks_audit_sinks_partial_update`
 - `ciso_assistant_api_webhooks_endpoints_partial_update`
-- `ciso_assistant_api_webhooks_audit_sinks_destroy`
-- `ciso_assistant_api_webhooks_endpoints_destroy`
+- `ciso_assistant_api_webhooks_audit_sinks_delete`
+- `ciso_assistant_api_webhooks_endpoints_delete`

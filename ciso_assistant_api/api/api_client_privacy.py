@@ -9,1437 +9,1368 @@ class CisoAssistantPrivacy(CisoAssistantApiBase):
     def api_privacy_data_breaches_list(self, **kwargs) -> Response:
         """Override the list method to inject optimized data into the serializer context."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/data-breaches/",
+            http='GET',
+            url_template='/api/privacy/data-breaches/',
             path_params=[],
-            query_params=[
-                "affected_processings",
-                "authorities",
-                "breach_type",
-                "folder",
-                "id",
-                "incident",
-                "limit",
-                "name",
-                "offset",
-                "ordering",
-                "risk_level",
-                "search",
-                "status",
-            ],
+            query_params=['affected_processings', 'authorities', 'breach_type', 'folder', 'id', 'incident', 'limit', 'name', 'offset', 'ordering', 'risk_level', 'search', 'status'],
             has_body=False,
-            paginate="page",
+            paginate='page',
             kwargs=kwargs,
         )
 
     def api_privacy_data_breaches_create(self, **kwargs) -> Response:
         """API endpoint that allows data breaches to be viewed or edited."""
         return self._call(
-            http="POST",
-            url_template="/api/privacy/data-breaches/",
+            http='POST',
+            url_template='/api/privacy/data-breaches/',
             path_params=[],
             query_params=[],
             has_body=True,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_breaches_retrieve(self, **kwargs) -> Response:
         """Return a single object with unauthorized related fields masked."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/data-breaches/{id}/",
-            path_params=["id"],
+            http='GET',
+            url_template='/api/privacy/data-breaches/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_breaches_update(self, **kwargs) -> Response:
         """API endpoint that allows data breaches to be viewed or edited."""
         return self._call(
-            http="PUT",
-            url_template="/api/privacy/data-breaches/{id}/",
-            path_params=["id"],
+            http='PUT',
+            url_template='/api/privacy/data-breaches/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=True,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_breaches_partial_update(self, **kwargs) -> Response:
         """API endpoint that allows data breaches to be viewed or edited."""
         return self._call(
-            http="PATCH",
-            url_template="/api/privacy/data-breaches/{id}/",
-            path_params=["id"],
+            http='PATCH',
+            url_template='/api/privacy/data-breaches/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=True,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
-    def api_privacy_data_breaches_destroy(self, **kwargs) -> Response:
+    def api_privacy_data_breaches_delete(self, **kwargs) -> Response:
         """API endpoint that allows data breaches to be viewed or edited."""
         return self._call(
-            http="DELETE",
-            url_template="/api/privacy/data-breaches/{id}/",
-            path_params=["id"],
+            http='DELETE',
+            url_template='/api/privacy/data-breaches/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_breaches_cascade_info_retrieve(self, **kwargs) -> Response:
         """Cascade preview:"""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/data-breaches/{id}/cascade-info/",
-            path_params=["id"],
+            http='GET',
+            url_template='/api/privacy/data-breaches/{id}/cascade-info/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_breaches_object_retrieve(self, **kwargs) -> Response:
         """API endpoint that allows data breaches to be viewed or edited."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/data-breaches/{id}/object/",
-            path_params=["id"],
+            http='GET',
+            url_template='/api/privacy/data-breaches/{id}/object/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_breaches_batch_action_create(self, **kwargs) -> Response:
         """Perform a batch action on multiple objects."""
         return self._call(
-            http="POST",
-            url_template="/api/privacy/data-breaches/batch-action/",
+            http='POST',
+            url_template='/api/privacy/data-breaches/batch-action/',
             path_params=[],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_breaches_breach_type_retrieve(self, **kwargs) -> Response:
         """API endpoint that allows data breaches to be viewed or edited."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/data-breaches/breach_type/",
+            http='GET',
+            url_template='/api/privacy/data-breaches/breach_type/',
             path_params=[],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_breaches_risk_level_retrieve(self, **kwargs) -> Response:
         """API endpoint that allows data breaches to be viewed or edited."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/data-breaches/risk_level/",
+            http='GET',
+            url_template='/api/privacy/data-breaches/risk_level/',
             path_params=[],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_breaches_status_retrieve(self, **kwargs) -> Response:
         """API endpoint that allows data breaches to be viewed or edited."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/data-breaches/status/",
+            http='GET',
+            url_template='/api/privacy/data-breaches/status/',
             path_params=[],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_contractors_list(self, **kwargs) -> Response:
         """Override the list method to inject optimized data into the serializer context."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/data-contractors/",
+            http='GET',
+            url_template='/api/privacy/data-contractors/',
             path_params=[],
-            query_params=["id", "limit", "offset", "ordering", "processing", "search"],
+            query_params=['id', 'limit', 'offset', 'ordering', 'processing', 'search'],
             has_body=False,
-            paginate="page",
+            paginate='page',
             kwargs=kwargs,
         )
 
     def api_privacy_data_contractors_create(self, **kwargs) -> Response:
         """API endpoint that allows data contractors to be viewed or edited."""
         return self._call(
-            http="POST",
-            url_template="/api/privacy/data-contractors/",
+            http='POST',
+            url_template='/api/privacy/data-contractors/',
             path_params=[],
             query_params=[],
             has_body=True,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_contractors_retrieve(self, **kwargs) -> Response:
         """Return a single object with unauthorized related fields masked."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/data-contractors/{id}/",
-            path_params=["id"],
+            http='GET',
+            url_template='/api/privacy/data-contractors/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_contractors_update(self, **kwargs) -> Response:
         """API endpoint that allows data contractors to be viewed or edited."""
         return self._call(
-            http="PUT",
-            url_template="/api/privacy/data-contractors/{id}/",
-            path_params=["id"],
+            http='PUT',
+            url_template='/api/privacy/data-contractors/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=True,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_contractors_partial_update(self, **kwargs) -> Response:
         """API endpoint that allows data contractors to be viewed or edited."""
         return self._call(
-            http="PATCH",
-            url_template="/api/privacy/data-contractors/{id}/",
-            path_params=["id"],
+            http='PATCH',
+            url_template='/api/privacy/data-contractors/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=True,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
-    def api_privacy_data_contractors_destroy(self, **kwargs) -> Response:
+    def api_privacy_data_contractors_delete(self, **kwargs) -> Response:
         """API endpoint that allows data contractors to be viewed or edited."""
         return self._call(
-            http="DELETE",
-            url_template="/api/privacy/data-contractors/{id}/",
-            path_params=["id"],
+            http='DELETE',
+            url_template='/api/privacy/data-contractors/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_contractors_cascade_info_retrieve(self, **kwargs) -> Response:
         """Cascade preview:"""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/data-contractors/{id}/cascade-info/",
-            path_params=["id"],
+            http='GET',
+            url_template='/api/privacy/data-contractors/{id}/cascade-info/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_contractors_object_retrieve(self, **kwargs) -> Response:
         """API endpoint that allows data contractors to be viewed or edited."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/data-contractors/{id}/object/",
-            path_params=["id"],
+            http='GET',
+            url_template='/api/privacy/data-contractors/{id}/object/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_contractors_batch_action_create(self, **kwargs) -> Response:
         """Perform a batch action on multiple objects."""
         return self._call(
-            http="POST",
-            url_template="/api/privacy/data-contractors/batch-action/",
+            http='POST',
+            url_template='/api/privacy/data-contractors/batch-action/',
             path_params=[],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_contractors_country_retrieve(self, **kwargs) -> Response:
         """API endpoint that allows data contractors to be viewed or edited."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/data-contractors/country/",
+            http='GET',
+            url_template='/api/privacy/data-contractors/country/',
             path_params=[],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
-    def api_privacy_data_contractors_relationship_type_retrieve(
-        self, **kwargs
-    ) -> Response:
+    def api_privacy_data_contractors_relationship_type_retrieve(self, **kwargs) -> Response:
         """API endpoint that allows data contractors to be viewed or edited."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/data-contractors/relationship_type/",
+            http='GET',
+            url_template='/api/privacy/data-contractors/relationship_type/',
             path_params=[],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_recipients_list(self, **kwargs) -> Response:
         """Override the list method to inject optimized data into the serializer context."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/data-recipients/",
+            http='GET',
+            url_template='/api/privacy/data-recipients/',
             path_params=[],
-            query_params=["id", "limit", "offset", "ordering", "processing", "search"],
+            query_params=['id', 'limit', 'offset', 'ordering', 'processing', 'search'],
             has_body=False,
-            paginate="page",
+            paginate='page',
             kwargs=kwargs,
         )
 
     def api_privacy_data_recipients_create(self, **kwargs) -> Response:
         """API endpoint that allows data recipients to be viewed or edited."""
         return self._call(
-            http="POST",
-            url_template="/api/privacy/data-recipients/",
+            http='POST',
+            url_template='/api/privacy/data-recipients/',
             path_params=[],
             query_params=[],
             has_body=True,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_recipients_retrieve(self, **kwargs) -> Response:
         """Return a single object with unauthorized related fields masked."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/data-recipients/{id}/",
-            path_params=["id"],
+            http='GET',
+            url_template='/api/privacy/data-recipients/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_recipients_update(self, **kwargs) -> Response:
         """API endpoint that allows data recipients to be viewed or edited."""
         return self._call(
-            http="PUT",
-            url_template="/api/privacy/data-recipients/{id}/",
-            path_params=["id"],
+            http='PUT',
+            url_template='/api/privacy/data-recipients/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=True,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_recipients_partial_update(self, **kwargs) -> Response:
         """API endpoint that allows data recipients to be viewed or edited."""
         return self._call(
-            http="PATCH",
-            url_template="/api/privacy/data-recipients/{id}/",
-            path_params=["id"],
+            http='PATCH',
+            url_template='/api/privacy/data-recipients/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=True,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
-    def api_privacy_data_recipients_destroy(self, **kwargs) -> Response:
+    def api_privacy_data_recipients_delete(self, **kwargs) -> Response:
         """API endpoint that allows data recipients to be viewed or edited."""
         return self._call(
-            http="DELETE",
-            url_template="/api/privacy/data-recipients/{id}/",
-            path_params=["id"],
+            http='DELETE',
+            url_template='/api/privacy/data-recipients/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_recipients_cascade_info_retrieve(self, **kwargs) -> Response:
         """Cascade preview:"""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/data-recipients/{id}/cascade-info/",
-            path_params=["id"],
+            http='GET',
+            url_template='/api/privacy/data-recipients/{id}/cascade-info/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_recipients_object_retrieve(self, **kwargs) -> Response:
         """API endpoint that allows data recipients to be viewed or edited."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/data-recipients/{id}/object/",
-            path_params=["id"],
+            http='GET',
+            url_template='/api/privacy/data-recipients/{id}/object/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_recipients_batch_action_create(self, **kwargs) -> Response:
         """Perform a batch action on multiple objects."""
         return self._call(
-            http="POST",
-            url_template="/api/privacy/data-recipients/batch-action/",
+            http='POST',
+            url_template='/api/privacy/data-recipients/batch-action/',
             path_params=[],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_recipients_category_retrieve(self, **kwargs) -> Response:
         """API endpoint that allows data recipients to be viewed or edited."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/data-recipients/category/",
+            http='GET',
+            url_template='/api/privacy/data-recipients/category/',
             path_params=[],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_subjects_list(self, **kwargs) -> Response:
         """Override the list method to inject optimized data into the serializer context."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/data-subjects/",
+            http='GET',
+            url_template='/api/privacy/data-subjects/',
             path_params=[],
-            query_params=["id", "limit", "offset", "ordering", "processing", "search"],
+            query_params=['id', 'limit', 'offset', 'ordering', 'processing', 'search'],
             has_body=False,
-            paginate="page",
+            paginate='page',
             kwargs=kwargs,
         )
 
     def api_privacy_data_subjects_create(self, **kwargs) -> Response:
         """API endpoint that allows data subjects to be viewed or edited."""
         return self._call(
-            http="POST",
-            url_template="/api/privacy/data-subjects/",
+            http='POST',
+            url_template='/api/privacy/data-subjects/',
             path_params=[],
             query_params=[],
             has_body=True,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_subjects_retrieve(self, **kwargs) -> Response:
         """Return a single object with unauthorized related fields masked."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/data-subjects/{id}/",
-            path_params=["id"],
+            http='GET',
+            url_template='/api/privacy/data-subjects/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_subjects_update(self, **kwargs) -> Response:
         """API endpoint that allows data subjects to be viewed or edited."""
         return self._call(
-            http="PUT",
-            url_template="/api/privacy/data-subjects/{id}/",
-            path_params=["id"],
+            http='PUT',
+            url_template='/api/privacy/data-subjects/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=True,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_subjects_partial_update(self, **kwargs) -> Response:
         """API endpoint that allows data subjects to be viewed or edited."""
         return self._call(
-            http="PATCH",
-            url_template="/api/privacy/data-subjects/{id}/",
-            path_params=["id"],
+            http='PATCH',
+            url_template='/api/privacy/data-subjects/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=True,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
-    def api_privacy_data_subjects_destroy(self, **kwargs) -> Response:
+    def api_privacy_data_subjects_delete(self, **kwargs) -> Response:
         """API endpoint that allows data subjects to be viewed or edited."""
         return self._call(
-            http="DELETE",
-            url_template="/api/privacy/data-subjects/{id}/",
-            path_params=["id"],
+            http='DELETE',
+            url_template='/api/privacy/data-subjects/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_subjects_cascade_info_retrieve(self, **kwargs) -> Response:
         """Cascade preview:"""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/data-subjects/{id}/cascade-info/",
-            path_params=["id"],
+            http='GET',
+            url_template='/api/privacy/data-subjects/{id}/cascade-info/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_subjects_object_retrieve(self, **kwargs) -> Response:
         """API endpoint that allows data subjects to be viewed or edited."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/data-subjects/{id}/object/",
-            path_params=["id"],
+            http='GET',
+            url_template='/api/privacy/data-subjects/{id}/object/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_subjects_batch_action_create(self, **kwargs) -> Response:
         """Perform a batch action on multiple objects."""
         return self._call(
-            http="POST",
-            url_template="/api/privacy/data-subjects/batch-action/",
+            http='POST',
+            url_template='/api/privacy/data-subjects/batch-action/',
             path_params=[],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_subjects_category_retrieve(self, **kwargs) -> Response:
         """API endpoint that allows data subjects to be viewed or edited."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/data-subjects/category/",
+            http='GET',
+            url_template='/api/privacy/data-subjects/category/',
             path_params=[],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_transfers_list(self, **kwargs) -> Response:
         """Override the list method to inject optimized data into the serializer context."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/data-transfers/",
+            http='GET',
+            url_template='/api/privacy/data-transfers/',
             path_params=[],
-            query_params=[
-                "id",
-                "limit",
-                "offset",
-                "ordering",
-                "processing",
-                "search",
-                "transfer_mechanism",
-            ],
+            query_params=['id', 'limit', 'offset', 'ordering', 'processing', 'search', 'transfer_mechanism'],
             has_body=False,
-            paginate="page",
+            paginate='page',
             kwargs=kwargs,
         )
 
     def api_privacy_data_transfers_create(self, **kwargs) -> Response:
         """API endpoint that allows data transfers to be viewed or edited."""
         return self._call(
-            http="POST",
-            url_template="/api/privacy/data-transfers/",
+            http='POST',
+            url_template='/api/privacy/data-transfers/',
             path_params=[],
             query_params=[],
             has_body=True,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_transfers_retrieve(self, **kwargs) -> Response:
         """Return a single object with unauthorized related fields masked."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/data-transfers/{id}/",
-            path_params=["id"],
+            http='GET',
+            url_template='/api/privacy/data-transfers/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_transfers_update(self, **kwargs) -> Response:
         """API endpoint that allows data transfers to be viewed or edited."""
         return self._call(
-            http="PUT",
-            url_template="/api/privacy/data-transfers/{id}/",
-            path_params=["id"],
+            http='PUT',
+            url_template='/api/privacy/data-transfers/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=True,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_transfers_partial_update(self, **kwargs) -> Response:
         """API endpoint that allows data transfers to be viewed or edited."""
         return self._call(
-            http="PATCH",
-            url_template="/api/privacy/data-transfers/{id}/",
-            path_params=["id"],
+            http='PATCH',
+            url_template='/api/privacy/data-transfers/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=True,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
-    def api_privacy_data_transfers_destroy(self, **kwargs) -> Response:
+    def api_privacy_data_transfers_delete(self, **kwargs) -> Response:
         """API endpoint that allows data transfers to be viewed or edited."""
         return self._call(
-            http="DELETE",
-            url_template="/api/privacy/data-transfers/{id}/",
-            path_params=["id"],
+            http='DELETE',
+            url_template='/api/privacy/data-transfers/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_transfers_cascade_info_retrieve(self, **kwargs) -> Response:
         """Cascade preview:"""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/data-transfers/{id}/cascade-info/",
-            path_params=["id"],
+            http='GET',
+            url_template='/api/privacy/data-transfers/{id}/cascade-info/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_transfers_object_retrieve(self, **kwargs) -> Response:
         """API endpoint that allows data transfers to be viewed or edited."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/data-transfers/{id}/object/",
-            path_params=["id"],
+            http='GET',
+            url_template='/api/privacy/data-transfers/{id}/object/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_transfers_batch_action_create(self, **kwargs) -> Response:
         """Perform a batch action on multiple objects."""
         return self._call(
-            http="POST",
-            url_template="/api/privacy/data-transfers/batch-action/",
+            http='POST',
+            url_template='/api/privacy/data-transfers/batch-action/',
             path_params=[],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_data_transfers_country_retrieve(self, **kwargs) -> Response:
         """API endpoint that allows data transfers to be viewed or edited."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/data-transfers/country/",
+            http='GET',
+            url_template='/api/privacy/data-transfers/country/',
             path_params=[],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
-    def api_privacy_data_transfers_transfer_mechanism_retrieve(
-        self, **kwargs
-    ) -> Response:
+    def api_privacy_data_transfers_transfer_mechanism_retrieve(self, **kwargs) -> Response:
         """API endpoint that allows data transfers to be viewed or edited."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/data-transfers/transfer_mechanism/",
+            http='GET',
+            url_template='/api/privacy/data-transfers/transfer_mechanism/',
             path_params=[],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_personal_data_list(self, **kwargs) -> Response:
         """Override the list method to inject optimized data into the serializer context."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/personal-data/",
+            http='GET',
+            url_template='/api/privacy/personal-data/',
             path_params=[],
-            query_params=[
-                "assets",
-                "category",
-                "id",
-                "limit",
-                "offset",
-                "ordering",
-                "processing",
-                "search",
-            ],
+            query_params=['assets', 'category', 'id', 'limit', 'offset', 'ordering', 'processing', 'search'],
             has_body=False,
-            paginate="page",
+            paginate='page',
             kwargs=kwargs,
         )
 
     def api_privacy_personal_data_create(self, **kwargs) -> Response:
         """API endpoint that allows personal data to be viewed or edited."""
         return self._call(
-            http="POST",
-            url_template="/api/privacy/personal-data/",
+            http='POST',
+            url_template='/api/privacy/personal-data/',
             path_params=[],
             query_params=[],
             has_body=True,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_personal_data_retrieve(self, **kwargs) -> Response:
         """Return a single object with unauthorized related fields masked."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/personal-data/{id}/",
-            path_params=["id"],
+            http='GET',
+            url_template='/api/privacy/personal-data/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_personal_data_update(self, **kwargs) -> Response:
         """API endpoint that allows personal data to be viewed or edited."""
         return self._call(
-            http="PUT",
-            url_template="/api/privacy/personal-data/{id}/",
-            path_params=["id"],
+            http='PUT',
+            url_template='/api/privacy/personal-data/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=True,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_personal_data_partial_update(self, **kwargs) -> Response:
         """API endpoint that allows personal data to be viewed or edited."""
         return self._call(
-            http="PATCH",
-            url_template="/api/privacy/personal-data/{id}/",
-            path_params=["id"],
+            http='PATCH',
+            url_template='/api/privacy/personal-data/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=True,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
-    def api_privacy_personal_data_destroy(self, **kwargs) -> Response:
+    def api_privacy_personal_data_delete(self, **kwargs) -> Response:
         """API endpoint that allows personal data to be viewed or edited."""
         return self._call(
-            http="DELETE",
-            url_template="/api/privacy/personal-data/{id}/",
-            path_params=["id"],
+            http='DELETE',
+            url_template='/api/privacy/personal-data/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_personal_data_cascade_info_retrieve(self, **kwargs) -> Response:
         """Cascade preview:"""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/personal-data/{id}/cascade-info/",
-            path_params=["id"],
+            http='GET',
+            url_template='/api/privacy/personal-data/{id}/cascade-info/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_personal_data_object_retrieve(self, **kwargs) -> Response:
         """API endpoint that allows personal data to be viewed or edited."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/personal-data/{id}/object/",
-            path_params=["id"],
+            http='GET',
+            url_template='/api/privacy/personal-data/{id}/object/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_personal_data_batch_action_create(self, **kwargs) -> Response:
         """Perform a batch action on multiple objects."""
         return self._call(
-            http="POST",
-            url_template="/api/privacy/personal-data/batch-action/",
+            http='POST',
+            url_template='/api/privacy/personal-data/batch-action/',
             path_params=[],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_personal_data_batch_create_create(self, **kwargs) -> Response:
         """Batch create multiple personal data entries for a processing."""
         return self._call(
-            http="POST",
-            url_template="/api/privacy/personal-data/batch-create/",
+            http='POST',
+            url_template='/api/privacy/personal-data/batch-create/',
             path_params=[],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_personal_data_category_retrieve(self, **kwargs) -> Response:
         """API endpoint that allows personal data to be viewed or edited."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/personal-data/category/",
+            http='GET',
+            url_template='/api/privacy/personal-data/category/',
             path_params=[],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_personal_data_deletion_policy_retrieve(self, **kwargs) -> Response:
         """API endpoint that allows personal data to be viewed or edited."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/personal-data/deletion_policy/",
+            http='GET',
+            url_template='/api/privacy/personal-data/deletion_policy/',
             path_params=[],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_personal_data_is_sensitive_retrieve(self, **kwargs) -> Response:
         """API endpoint that allows personal data to be viewed or edited."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/personal-data/is_sensitive/",
+            http='GET',
+            url_template='/api/privacy/personal-data/is_sensitive/',
             path_params=[],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_processing_natures_list(self, **kwargs) -> Response:
         """Override the list method to inject optimized data into the serializer context."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/processing-natures/",
+            http='GET',
+            url_template='/api/privacy/processing-natures/',
             path_params=[],
-            query_params=["limit", "offset", "ordering", "search"],
+            query_params=['limit', 'offset', 'ordering', 'search'],
             has_body=False,
-            paginate="page",
+            paginate='page',
             kwargs=kwargs,
         )
 
     def api_privacy_processing_natures_create(self, **kwargs) -> Response:
         """api_privacy_processing_natures_create"""
         return self._call(
-            http="POST",
-            url_template="/api/privacy/processing-natures/",
+            http='POST',
+            url_template='/api/privacy/processing-natures/',
             path_params=[],
             query_params=[],
             has_body=True,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_processing_natures_retrieve(self, **kwargs) -> Response:
         """Return a single object with unauthorized related fields masked."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/processing-natures/{id}/",
-            path_params=["id"],
+            http='GET',
+            url_template='/api/privacy/processing-natures/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_processing_natures_update(self, **kwargs) -> Response:
         """api_privacy_processing_natures_update"""
         return self._call(
-            http="PUT",
-            url_template="/api/privacy/processing-natures/{id}/",
-            path_params=["id"],
+            http='PUT',
+            url_template='/api/privacy/processing-natures/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=True,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_processing_natures_partial_update(self, **kwargs) -> Response:
         """api_privacy_processing_natures_partial_update"""
         return self._call(
-            http="PATCH",
-            url_template="/api/privacy/processing-natures/{id}/",
-            path_params=["id"],
+            http='PATCH',
+            url_template='/api/privacy/processing-natures/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=True,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
-    def api_privacy_processing_natures_destroy(self, **kwargs) -> Response:
+    def api_privacy_processing_natures_delete(self, **kwargs) -> Response:
         """api_privacy_processing_natures_destroy"""
         return self._call(
-            http="DELETE",
-            url_template="/api/privacy/processing-natures/{id}/",
-            path_params=["id"],
+            http='DELETE',
+            url_template='/api/privacy/processing-natures/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
-    def api_privacy_processing_natures_cascade_info_retrieve(
-        self, **kwargs
-    ) -> Response:
+    def api_privacy_processing_natures_cascade_info_retrieve(self, **kwargs) -> Response:
         """Cascade preview:"""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/processing-natures/{id}/cascade-info/",
-            path_params=["id"],
+            http='GET',
+            url_template='/api/privacy/processing-natures/{id}/cascade-info/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_processing_natures_object_retrieve(self, **kwargs) -> Response:
         """api_privacy_processing_natures_object_retrieve"""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/processing-natures/{id}/object/",
-            path_params=["id"],
+            http='GET',
+            url_template='/api/privacy/processing-natures/{id}/object/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_processing_natures_batch_action_create(self, **kwargs) -> Response:
         """Perform a batch action on multiple objects."""
         return self._call(
-            http="POST",
-            url_template="/api/privacy/processing-natures/batch-action/",
+            http='POST',
+            url_template='/api/privacy/processing-natures/batch-action/',
             path_params=[],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_processings_list(self, **kwargs) -> Response:
         """Override the list method to inject optimized data into the serializer context."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/processings/",
+            http='GET',
+            url_template='/api/privacy/processings/',
             path_params=[],
-            query_params=[
-                "assigned_to",
-                "filtering_labels",
-                "folder",
-                "id",
-                "limit",
-                "nature",
-                "offset",
-                "ordering",
-                "perimeters",
-                "search",
-                "status",
-            ],
+            query_params=['assigned_to', 'filtering_labels', 'folder', 'id', 'limit', 'nature', 'offset', 'ordering', 'perimeters', 'search', 'status'],
             has_body=False,
-            paginate="page",
+            paginate='page',
             kwargs=kwargs,
         )
 
     def api_privacy_processings_create(self, **kwargs) -> Response:
         """Generic export mixin for CSV/XLSX exports."""
         return self._call(
-            http="POST",
-            url_template="/api/privacy/processings/",
+            http='POST',
+            url_template='/api/privacy/processings/',
             path_params=[],
             query_params=[],
             has_body=True,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_processings_retrieve(self, **kwargs) -> Response:
         """Return a single object with unauthorized related fields masked."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/processings/{id}/",
-            path_params=["id"],
+            http='GET',
+            url_template='/api/privacy/processings/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_processings_update(self, **kwargs) -> Response:
         """Generic export mixin for CSV/XLSX exports."""
         return self._call(
-            http="PUT",
-            url_template="/api/privacy/processings/{id}/",
-            path_params=["id"],
+            http='PUT',
+            url_template='/api/privacy/processings/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=True,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_processings_partial_update(self, **kwargs) -> Response:
         """Generic export mixin for CSV/XLSX exports."""
         return self._call(
-            http="PATCH",
-            url_template="/api/privacy/processings/{id}/",
-            path_params=["id"],
+            http='PATCH',
+            url_template='/api/privacy/processings/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=True,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
-    def api_privacy_processings_destroy(self, **kwargs) -> Response:
+    def api_privacy_processings_delete(self, **kwargs) -> Response:
         """Generic export mixin for CSV/XLSX exports."""
         return self._call(
-            http="DELETE",
-            url_template="/api/privacy/processings/{id}/",
-            path_params=["id"],
+            http='DELETE',
+            url_template='/api/privacy/processings/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_processings_cascade_info_retrieve(self, **kwargs) -> Response:
         """Cascade preview:"""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/processings/{id}/cascade-info/",
-            path_params=["id"],
+            http='GET',
+            url_template='/api/privacy/processings/{id}/cascade-info/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_processings_object_retrieve(self, **kwargs) -> Response:
         """Generic export mixin for CSV/XLSX exports."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/processings/{id}/object/",
-            path_params=["id"],
+            http='GET',
+            url_template='/api/privacy/processings/{id}/object/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_processings_agg_metrics_retrieve(self, **kwargs) -> Response:
         """Generic export mixin for CSV/XLSX exports."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/processings/agg_metrics/",
+            http='GET',
+            url_template='/api/privacy/processings/agg_metrics/',
             path_params=[],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_processings_assigned_to_retrieve(self, **kwargs) -> Response:
         """Generic export mixin for CSV/XLSX exports."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/processings/assigned_to/",
+            http='GET',
+            url_template='/api/privacy/processings/assigned_to/',
             path_params=[],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_processings_batch_action_create(self, **kwargs) -> Response:
         """Perform a batch action on multiple objects."""
         return self._call(
-            http="POST",
-            url_template="/api/privacy/processings/batch-action/",
+            http='POST',
+            url_template='/api/privacy/processings/batch-action/',
             path_params=[],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_processings_export_csv_retrieve(self, **kwargs) -> Response:
         """Generic export mixin for CSV/XLSX exports."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/processings/export_csv/",
+            http='GET',
+            url_template='/api/privacy/processings/export_csv/',
             path_params=[],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_processings_export_xlsx_retrieve(self, **kwargs) -> Response:
         """Generic export mixin for CSV/XLSX exports."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/processings/export_xlsx/",
+            http='GET',
+            url_template='/api/privacy/processings/export_xlsx/',
             path_params=[],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_processings_metrics_retrieve(self, **kwargs) -> Response:
         """Generic export mixin for CSV/XLSX exports."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/processings/metrics/",
+            http='GET',
+            url_template='/api/privacy/processings/metrics/',
             path_params=[],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_processings_status_retrieve(self, **kwargs) -> Response:
         """Generic export mixin for CSV/XLSX exports."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/processings/status/",
+            http='GET',
+            url_template='/api/privacy/processings/status/',
             path_params=[],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_purposes_list(self, **kwargs) -> Response:
         """Override the list method to inject optimized data into the serializer context."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/purposes/",
+            http='GET',
+            url_template='/api/privacy/purposes/',
             path_params=[],
-            query_params=[
-                "article_9_condition",
-                "id",
-                "legal_basis",
-                "limit",
-                "offset",
-                "ordering",
-                "processing",
-                "search",
-            ],
+            query_params=['article_9_condition', 'id', 'legal_basis', 'limit', 'offset', 'ordering', 'processing', 'search'],
             has_body=False,
-            paginate="page",
+            paginate='page',
             kwargs=kwargs,
         )
 
     def api_privacy_purposes_create(self, **kwargs) -> Response:
         """API endpoint that allows purposes to be viewed or edited."""
         return self._call(
-            http="POST",
-            url_template="/api/privacy/purposes/",
+            http='POST',
+            url_template='/api/privacy/purposes/',
             path_params=[],
             query_params=[],
             has_body=True,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_purposes_retrieve(self, **kwargs) -> Response:
         """Return a single object with unauthorized related fields masked."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/purposes/{id}/",
-            path_params=["id"],
+            http='GET',
+            url_template='/api/privacy/purposes/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_purposes_update(self, **kwargs) -> Response:
         """API endpoint that allows purposes to be viewed or edited."""
         return self._call(
-            http="PUT",
-            url_template="/api/privacy/purposes/{id}/",
-            path_params=["id"],
+            http='PUT',
+            url_template='/api/privacy/purposes/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=True,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_purposes_partial_update(self, **kwargs) -> Response:
         """API endpoint that allows purposes to be viewed or edited."""
         return self._call(
-            http="PATCH",
-            url_template="/api/privacy/purposes/{id}/",
-            path_params=["id"],
+            http='PATCH',
+            url_template='/api/privacy/purposes/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=True,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
-    def api_privacy_purposes_destroy(self, **kwargs) -> Response:
+    def api_privacy_purposes_delete(self, **kwargs) -> Response:
         """API endpoint that allows purposes to be viewed or edited."""
         return self._call(
-            http="DELETE",
-            url_template="/api/privacy/purposes/{id}/",
-            path_params=["id"],
+            http='DELETE',
+            url_template='/api/privacy/purposes/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_purposes_cascade_info_retrieve(self, **kwargs) -> Response:
         """Cascade preview:"""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/purposes/{id}/cascade-info/",
-            path_params=["id"],
+            http='GET',
+            url_template='/api/privacy/purposes/{id}/cascade-info/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_purposes_object_retrieve(self, **kwargs) -> Response:
         """API endpoint that allows purposes to be viewed or edited."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/purposes/{id}/object/",
-            path_params=["id"],
+            http='GET',
+            url_template='/api/privacy/purposes/{id}/object/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_purposes_article_9_condition_retrieve(self, **kwargs) -> Response:
         """API endpoint that allows purposes to be viewed or edited."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/purposes/article_9_condition/",
+            http='GET',
+            url_template='/api/privacy/purposes/article_9_condition/',
             path_params=[],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_purposes_batch_action_create(self, **kwargs) -> Response:
         """Perform a batch action on multiple objects."""
         return self._call(
-            http="POST",
-            url_template="/api/privacy/purposes/batch-action/",
+            http='POST',
+            url_template='/api/privacy/purposes/batch-action/',
             path_params=[],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_purposes_legal_basis_retrieve(self, **kwargs) -> Response:
         """API endpoint that allows purposes to be viewed or edited."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/purposes/legal_basis/",
+            http='GET',
+            url_template='/api/privacy/purposes/legal_basis/',
             path_params=[],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_right_requests_list(self, **kwargs) -> Response:
         """Override the list method to inject optimized data into the serializer context."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/right-requests/",
+            http='GET',
+            url_template='/api/privacy/right-requests/',
             path_params=[],
-            query_params=[
-                "folder",
-                "id",
-                "limit",
-                "name",
-                "offset",
-                "ordering",
-                "owner",
-                "processings",
-                "request_type",
-                "search",
-                "status",
-            ],
+            query_params=['folder', 'id', 'limit', 'name', 'offset', 'ordering', 'owner', 'processings', 'request_type', 'search', 'status'],
             has_body=False,
-            paginate="page",
+            paginate='page',
             kwargs=kwargs,
         )
 
     def api_privacy_right_requests_create(self, **kwargs) -> Response:
         """API endpoint that allows right requests to be viewed or edited."""
         return self._call(
-            http="POST",
-            url_template="/api/privacy/right-requests/",
+            http='POST',
+            url_template='/api/privacy/right-requests/',
             path_params=[],
             query_params=[],
             has_body=True,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_right_requests_retrieve(self, **kwargs) -> Response:
         """Return a single object with unauthorized related fields masked."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/right-requests/{id}/",
-            path_params=["id"],
+            http='GET',
+            url_template='/api/privacy/right-requests/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_right_requests_update(self, **kwargs) -> Response:
         """API endpoint that allows right requests to be viewed or edited."""
         return self._call(
-            http="PUT",
-            url_template="/api/privacy/right-requests/{id}/",
-            path_params=["id"],
+            http='PUT',
+            url_template='/api/privacy/right-requests/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=True,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_right_requests_partial_update(self, **kwargs) -> Response:
         """API endpoint that allows right requests to be viewed or edited."""
         return self._call(
-            http="PATCH",
-            url_template="/api/privacy/right-requests/{id}/",
-            path_params=["id"],
+            http='PATCH',
+            url_template='/api/privacy/right-requests/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=True,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
-    def api_privacy_right_requests_destroy(self, **kwargs) -> Response:
+    def api_privacy_right_requests_delete(self, **kwargs) -> Response:
         """API endpoint that allows right requests to be viewed or edited."""
         return self._call(
-            http="DELETE",
-            url_template="/api/privacy/right-requests/{id}/",
-            path_params=["id"],
+            http='DELETE',
+            url_template='/api/privacy/right-requests/{id}/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_right_requests_cascade_info_retrieve(self, **kwargs) -> Response:
         """Cascade preview:"""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/right-requests/{id}/cascade-info/",
-            path_params=["id"],
+            http='GET',
+            url_template='/api/privacy/right-requests/{id}/cascade-info/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_right_requests_object_retrieve(self, **kwargs) -> Response:
         """API endpoint that allows right requests to be viewed or edited."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/right-requests/{id}/object/",
-            path_params=["id"],
+            http='GET',
+            url_template='/api/privacy/right-requests/{id}/object/',
+            path_params=['id'],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_right_requests_batch_action_create(self, **kwargs) -> Response:
         """Perform a batch action on multiple objects."""
         return self._call(
-            http="POST",
-            url_template="/api/privacy/right-requests/batch-action/",
+            http='POST',
+            url_template='/api/privacy/right-requests/batch-action/',
             path_params=[],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_right_requests_owner_retrieve(self, **kwargs) -> Response:
         """API endpoint that allows right requests to be viewed or edited."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/right-requests/owner/",
+            http='GET',
+            url_template='/api/privacy/right-requests/owner/',
             path_params=[],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_right_requests_request_type_retrieve(self, **kwargs) -> Response:
         """API endpoint that allows right requests to be viewed or edited."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/right-requests/request_type/",
+            http='GET',
+            url_template='/api/privacy/right-requests/request_type/',
             path_params=[],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
 
     def api_privacy_right_requests_status_retrieve(self, **kwargs) -> Response:
         """API endpoint that allows right requests to be viewed or edited."""
         return self._call(
-            http="GET",
-            url_template="/api/privacy/right-requests/status/",
+            http='GET',
+            url_template='/api/privacy/right-requests/status/',
             path_params=[],
             query_params=[],
             has_body=False,
-            paginate="none",
+            paginate='none',
             kwargs=kwargs,
         )
+

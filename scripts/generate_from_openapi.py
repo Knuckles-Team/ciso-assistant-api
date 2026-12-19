@@ -169,6 +169,27 @@ def snake(name: str) -> str:
     return name
 
 
+# Hard cutover of EMITTED names (the operation_id always stays the upstream
+# one): the DRF ``destroy`` action is emitted as ``delete`` — its HTTP verb is
+# DELETE and the fleet effect vocabulary classes a tool by the emitted name —
+# and the one write operation whose emitted name carries a read-hint token
+# (``status``) is emitted with a truthful synonym (``state``), so the served
+# effect of every write tool is a destructive write, never a read.
+EMITTED_NAME_OVERRIDES = {
+    "api_requirement_assignments_set_status_create": (
+        "api_requirement_assignments_set_state_create"
+    ),
+}
+
+
+def emitted_name(op_id: str) -> str:
+    """The name the generator emits for one upstream operation id."""
+    name = EMITTED_NAME_OVERRIDES.get(op_id, op_id)
+    if name.endswith("_destroy"):
+        name = name[: -len("destroy")] + "delete"
+    return name
+
+
 def camel(domain: str) -> str:
     return "".join(part.capitalize() for part in domain.split("_"))
 
@@ -225,13 +246,13 @@ def collect_operations() -> dict[str, list[dict]]:
             query_params = [p["name"] for p in params if p.get("in") == "query"]
             has_body = "requestBody" in op
 
-            method_name = snake(op_id)
+            method_name = snake(emitted_name(op_id))
             while method_name in global_methods:
                 method_name += "_x"
             global_methods.add(method_name)
 
             seen = actions_by_domain.setdefault(domain, set())
-            action = snake(op_id)
+            action = snake(emitted_name(op_id))
             while action in seen:
                 action += "_x"
             seen.add(action)
