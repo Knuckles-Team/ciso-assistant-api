@@ -60,6 +60,13 @@ def register_server_surface(mcp: FastMCP):
         toggles["ciso_ingest"] = "KG_INGESTTOOL"
         mcp._condensed_tool_toggles = toggles
 
+    # The one enforcement point of R006: every served tool's effect and closed
+    # output schema is enforced here, after every registrar has run. A served
+    # tool outside the declared table fails the build.
+    from ciso_assistant_api import effects
+
+    effects.enforce_served_effects(mcp)
+
     return registered_tags
 
 
