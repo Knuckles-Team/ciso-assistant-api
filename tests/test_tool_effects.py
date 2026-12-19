@@ -20,14 +20,7 @@ import requests
 from scion_sdk.mcp.destructive import is_declared_destructive
 
 from ciso_assistant_api.api._operation_manifest import OPERATIONS
-from ciso_assistant_api.effects import (
-    GET_WRITE_METHODS,
-    MODEL_FOR_TOOL,
-    UNCLOSABLE_CHOICE_METHODS,
-    VALUE_BEARING_GET_METHODS,
-    WRITE_VERBS,
-    served_effects,
-)
+from ciso_assistant_api.effects import MODEL_FOR_TOOL
 from ciso_assistant_api.linked_client import Api
 from ciso_assistant_api.output_models import (
     CascadeInfoRead,
@@ -42,6 +35,79 @@ from ciso_assistant_api.output_models import (
 )
 
 ROW = "CONN-CISO-ASSISTANT-API-R006"
+
+#: The manifest verbs that make a method a write. Pinned here, not imported
+#: from the mechanism: this test is the explicit tool-to-effect table over
+#: ALL served tools, and removing a declaration from the mechanism must fail
+#: it.
+WRITE_VERBS = frozenset({"POST", "PUT", "PATCH", "DELETE"})
+
+#: The served-name prefix every manifest method is served under.
+PREFIX = "ciso_assistant_"
+
+#: The GET methods whose upstream truth is a write: they run simulations,
+#: previews, syncs and kill-chain evaluations that change state, so they are
+#: served destructive and declared, never read-only.
+GET_WRITE_METHODS = frozenset(
+    {
+        "api_compliance_assessments_map_from_preview_retrieve",
+        "api_compliance_assessments_sync_to_actions_retrieve",
+        "api_crq_quantitative_risk_hypotheses_run_simulation_retrieve",
+        "api_ebios_rm_kill_chains_retrieve",
+        "api_ebios_rm_kill_chains_cascade_info_retrieve",
+        "api_ebios_rm_kill_chains_object_retrieve",
+        "api_ebios_rm_kill_chains_logic_operator_retrieve",
+        "api_loaded_libraries_update_retrieve",
+        "api_privacy_right_requests_request_type_retrieve",
+        "api_risk_assessments_sync_preview_retrieve",
+    }
+)
+
+#: The GET methods that are value-bearing: they can return credentials,
+#: secrets, tokens or keys, or a free-form payload that can hold any of them
+#: (the SSO write form, integration configuration rows, the plugin-defined
+#: remote-objects payload, personal access tokens, the free-form general
+#: settings value — which upstream also saves on the GET itself — and the
+#: full-database dump, which holds every secret row in the database).
+VALUE_BEARING_METHODS = frozenset(
+    {
+        "api_settings_sso_object_retrieve",
+        "api_integrations_configs_list",
+        "api_integrations_configs_retrieve",
+        "api_integrations_configs_object_retrieve",
+        "api_integrations_configs_remote_objects_retrieve",
+        "api_iam_auth_tokens_retrieve",
+        "api_settings_general_object_retrieve",
+        "api_serdes_dump_db_retrieve",
+        "serdes_dump_db_retrieve",
+    }
+)
+
+#: The GET methods whose response is a database-driven choice map
+#: ({provider: provider} over rows): the response cannot be closed field by
+#: field, so the tool is destructive; the served output schema is still the
+#: closed ChoicesRead envelope.
+UNCLOSABLE_CHOICE_METHODS = frozenset(
+    {
+        "api_frameworks_provider_retrieve",
+        "api_reference_controls_provider_retrieve",
+        "api_risk_matrices_provider_retrieve",
+        "api_threats_provider_retrieve",
+        "api_requirement_mapping_sets_provider_retrieve",
+        "api_stored_libraries_provider_retrieve",
+        "api_metrology_metric_definitions_provider_retrieve",
+        "api_settings_sso_provider_retrieve",
+    }
+)
+
+#: The two hand-written tools (not client-method wrappers) and the effects
+#: they are served with: the arbitrary-REST escape hatch can issue any verb
+#: against any endpoint, so it is served destructive; the KG ingest tool
+#: persists nodes, so it is destructive while its name keeps it read-only.
+HAND_WRITTEN_EFFECTS = {
+    "ciso_assistant_api_request": (False, True),
+    "ciso_ingest": (True, True),
+}
 
 #: The 20 flagged configuration / credential-capable reads. The table must
 #: cover exactly these tools — no more (a clean read needs no model) and no
@@ -183,24 +249,45 @@ def _walk_property_names(schema):
         yield from _walk_property_names(child)
 
 
+def _expected_effects():
+    """The explicit tool-to-effect table over EVERY served tool.
+
+    Keyed on the operation's own manifest verb and the named declaration
+    tables pinned above; the two hand-written tools are pinned too. This is
+    the table the served surface must match and the declarations must back.
+    """
+    table: dict[str, tuple[bool, bool]] = {}
+    for operation in OPERATIONS:
+        method = str(operation["method"])
+        name = PREFIX + method
+        if operation["http"] in WRITE_VERBS or method in GET_WRITE_METHODS:
+            table[name] = (False, True)
+        elif method in VALUE_BEARING_METHODS or method in UNCLOSABLE_CHOICE_METHODS:
+            table[name] = (True, True)
+        else:
+            table[name] = (True, False)
+    table.update(HAND_WRITTEN_EFFECTS)
+    return table
+
+
 # spec: CONN-CISO-ASSISTANT-API-R006
 def test_every_served_tool_has_its_declared_effect(served_tools):
     """Every served tool carries its declared effect, and every write method
     of the client carries the declaration; a tool outside the table fails."""
-    table = served_effects()
+    expected = _expected_effects()
 
     # The table declares exactly the served surface: one entry per served
     # tool, and every served tool is in it (an undeclared tool is not just
     # a mismatch — the enforcement pass refuses to build the surface).
-    assert set(table) == set(served_tools)
+    assert set(expected) == set(served_tools)
     assert len(served_tools) == len(OPERATIONS) + 2
 
-    for name, tool in served_tools.items():
-        effect = table[name]
+    for name, tool in sorted(served_tools.items()):
+        read_only, destructive = expected[name]
         annotations = tool.annotations
         assert annotations is not None, f"{name} is served without annotations"
-        assert annotations.read_only_hint is effect.read_only, name
-        assert annotations.destructive_hint is effect.destructive, name
+        assert annotations.read_only_hint is read_only, name
+        assert annotations.destructive_hint is destructive, name
 
     # The declarations behind the served hints: every write-verb method of
     # the manifest is declared destructive, the named GET tables are declared,
@@ -208,14 +295,14 @@ def test_every_served_tool_has_its_declared_effect(served_tools):
     # tools the table calls destructive.
     declared_methods = {
         *GET_WRITE_METHODS,
-        *VALUE_BEARING_GET_METHODS,
+        *VALUE_BEARING_METHODS,
         *UNCLOSABLE_CHOICE_METHODS,
     }
     for operation in OPERATIONS:
         method = str(operation["method"])
         fn = getattr(Api, method)
         if operation["http"] in WRITE_VERBS or method in declared_methods:
-            assert is_declared_destructive(fn), f"{method} must be declared"
+            assert is_declared_destructive(fn), f"{method} must be declared destructive"
         else:
             assert not is_declared_destructive(fn), f"{method} must stay a read"
 
