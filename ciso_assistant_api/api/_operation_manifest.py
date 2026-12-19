@@ -9,7 +9,7 @@ OPERATIONS = [
         "action": "api_agg_data_retrieve",
         "http": "GET",
         "path": "/api/agg_data/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_analytics_export_xlsx_retrieve",
@@ -18,7 +18,7 @@ OPERATIONS = [
         "action": "api_analytics_export_xlsx_retrieve",
         "http": "GET",
         "path": "/api/analytics/export/xlsx/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_composer_data_retrieve",
@@ -27,7 +27,7 @@ OPERATIONS = [
         "action": "api_composer_data_retrieve",
         "http": "GET",
         "path": "/api/composer_data/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_get_audits_metrics_retrieve",
@@ -36,7 +36,7 @@ OPERATIONS = [
         "action": "api_get_audits_metrics_retrieve",
         "http": "GET",
         "path": "/api/get_audits_metrics/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_get_combined_assessments_status_retrieve",
@@ -45,7 +45,7 @@ OPERATIONS = [
         "action": "api_get_combined_assessments_status_retrieve",
         "http": "GET",
         "path": "/api/get_combined_assessments_status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_get_counters_retrieve",
@@ -54,7 +54,7 @@ OPERATIONS = [
         "action": "api_get_counters_retrieve",
         "http": "GET",
         "path": "/api/get_counters/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_get_governance_calendar_data_retrieve",
@@ -63,7 +63,7 @@ OPERATIONS = [
         "action": "api_get_governance_calendar_data_retrieve",
         "http": "GET",
         "path": "/api/get_governance_calendar_data/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_get_metrics_retrieve",
@@ -72,7 +72,7 @@ OPERATIONS = [
         "action": "api_get_metrics_retrieve",
         "http": "GET",
         "path": "/api/get_metrics/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_builtin_metric_samples_list",
@@ -81,7 +81,7 @@ OPERATIONS = [
         "action": "api_metrology_builtin_metric_samples_list",
         "http": "GET",
         "path": "/api/metrology/builtin-metric-samples/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_metrology_builtin_metric_samples_create",
@@ -90,7 +90,7 @@ OPERATIONS = [
         "action": "api_metrology_builtin_metric_samples_create",
         "http": "POST",
         "path": "/api/metrology/builtin-metric-samples/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_builtin_metric_samples_retrieve",
@@ -99,7 +99,7 @@ OPERATIONS = [
         "action": "api_metrology_builtin_metric_samples_retrieve",
         "http": "GET",
         "path": "/api/metrology/builtin-metric-samples/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_builtin_metric_samples_update",
@@ -108,7 +108,7 @@ OPERATIONS = [
         "action": "api_metrology_builtin_metric_samples_update",
         "http": "PUT",
         "path": "/api/metrology/builtin-metric-samples/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_builtin_metric_samples_partial_update",
@@ -117,7 +117,7 @@ OPERATIONS = [
         "action": "api_metrology_builtin_metric_samples_partial_update",
         "http": "PATCH",
         "path": "/api/metrology/builtin-metric-samples/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_builtin_metric_samples_destroy",
@@ -126,7 +126,7 @@ OPERATIONS = [
         "action": "api_metrology_builtin_metric_samples_delete",
         "http": "DELETE",
         "path": "/api/metrology/builtin-metric-samples/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_builtin_metric_samples_cascade_info_retrieve",
@@ -135,7 +135,7 @@ OPERATIONS = [
         "action": "api_metrology_builtin_metric_samples_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/metrology/builtin-metric-samples/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_builtin_metric_samples_object_retrieve",
@@ -144,7 +144,7 @@ OPERATIONS = [
         "action": "api_metrology_builtin_metric_samples_object_retrieve",
         "http": "GET",
         "path": "/api/metrology/builtin-metric-samples/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_builtin_metric_samples_batch_action_create",
@@ -153,7 +153,7 @@ OPERATIONS = [
         "action": "api_metrology_builtin_metric_samples_batch_action_create",
         "http": "POST",
         "path": "/api/metrology/builtin-metric-samples/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_builtin_metric_samples_for_object_retrieve",
@@ -162,7 +162,7 @@ OPERATIONS = [
         "action": "api_metrology_builtin_metric_samples_for_object_retrieve",
         "http": "GET",
         "path": "/api/metrology/builtin-metric-samples/for_object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_builtin_metric_samples_refresh_create",
@@ -171,7 +171,7 @@ OPERATIONS = [
         "action": "api_metrology_builtin_metric_samples_refresh_create",
         "http": "POST",
         "path": "/api/metrology/builtin-metric-samples/refresh/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_builtin_metric_samples_supported_models_retrieve",
@@ -180,7 +180,7 @@ OPERATIONS = [
         "action": "api_metrology_builtin_metric_samples_supported_models_retrieve",
         "http": "GET",
         "path": "/api/metrology/builtin-metric-samples/supported_models/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_custom_metric_samples_list",
@@ -189,7 +189,7 @@ OPERATIONS = [
         "action": "api_metrology_custom_metric_samples_list",
         "http": "GET",
         "path": "/api/metrology/custom-metric-samples/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_metrology_custom_metric_samples_create",
@@ -198,7 +198,7 @@ OPERATIONS = [
         "action": "api_metrology_custom_metric_samples_create",
         "http": "POST",
         "path": "/api/metrology/custom-metric-samples/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_custom_metric_samples_retrieve",
@@ -207,7 +207,7 @@ OPERATIONS = [
         "action": "api_metrology_custom_metric_samples_retrieve",
         "http": "GET",
         "path": "/api/metrology/custom-metric-samples/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_custom_metric_samples_update",
@@ -216,7 +216,7 @@ OPERATIONS = [
         "action": "api_metrology_custom_metric_samples_update",
         "http": "PUT",
         "path": "/api/metrology/custom-metric-samples/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_custom_metric_samples_partial_update",
@@ -225,7 +225,7 @@ OPERATIONS = [
         "action": "api_metrology_custom_metric_samples_partial_update",
         "http": "PATCH",
         "path": "/api/metrology/custom-metric-samples/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_custom_metric_samples_destroy",
@@ -234,7 +234,7 @@ OPERATIONS = [
         "action": "api_metrology_custom_metric_samples_delete",
         "http": "DELETE",
         "path": "/api/metrology/custom-metric-samples/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_custom_metric_samples_cascade_info_retrieve",
@@ -243,7 +243,7 @@ OPERATIONS = [
         "action": "api_metrology_custom_metric_samples_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/metrology/custom-metric-samples/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_custom_metric_samples_object_retrieve",
@@ -252,7 +252,7 @@ OPERATIONS = [
         "action": "api_metrology_custom_metric_samples_object_retrieve",
         "http": "GET",
         "path": "/api/metrology/custom-metric-samples/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_custom_metric_samples_batch_action_create",
@@ -261,7 +261,7 @@ OPERATIONS = [
         "action": "api_metrology_custom_metric_samples_batch_action_create",
         "http": "POST",
         "path": "/api/metrology/custom-metric-samples/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_dashboard_widgets_list",
@@ -270,7 +270,7 @@ OPERATIONS = [
         "action": "api_metrology_dashboard_widgets_list",
         "http": "GET",
         "path": "/api/metrology/dashboard-widgets/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_metrology_dashboard_widgets_create",
@@ -279,7 +279,7 @@ OPERATIONS = [
         "action": "api_metrology_dashboard_widgets_create",
         "http": "POST",
         "path": "/api/metrology/dashboard-widgets/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_dashboard_widgets_retrieve",
@@ -288,7 +288,7 @@ OPERATIONS = [
         "action": "api_metrology_dashboard_widgets_retrieve",
         "http": "GET",
         "path": "/api/metrology/dashboard-widgets/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_dashboard_widgets_update",
@@ -297,7 +297,7 @@ OPERATIONS = [
         "action": "api_metrology_dashboard_widgets_update",
         "http": "PUT",
         "path": "/api/metrology/dashboard-widgets/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_dashboard_widgets_partial_update",
@@ -306,7 +306,7 @@ OPERATIONS = [
         "action": "api_metrology_dashboard_widgets_partial_update",
         "http": "PATCH",
         "path": "/api/metrology/dashboard-widgets/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_dashboard_widgets_destroy",
@@ -315,7 +315,7 @@ OPERATIONS = [
         "action": "api_metrology_dashboard_widgets_delete",
         "http": "DELETE",
         "path": "/api/metrology/dashboard-widgets/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_dashboard_widgets_cascade_info_retrieve",
@@ -324,7 +324,7 @@ OPERATIONS = [
         "action": "api_metrology_dashboard_widgets_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/metrology/dashboard-widgets/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_dashboard_widgets_object_retrieve",
@@ -333,7 +333,7 @@ OPERATIONS = [
         "action": "api_metrology_dashboard_widgets_object_retrieve",
         "http": "GET",
         "path": "/api/metrology/dashboard-widgets/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_dashboard_widgets_aggregation_retrieve",
@@ -342,7 +342,7 @@ OPERATIONS = [
         "action": "api_metrology_dashboard_widgets_aggregation_retrieve",
         "http": "GET",
         "path": "/api/metrology/dashboard-widgets/aggregation/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_dashboard_widgets_batch_action_create",
@@ -351,7 +351,7 @@ OPERATIONS = [
         "action": "api_metrology_dashboard_widgets_batch_action_create",
         "http": "POST",
         "path": "/api/metrology/dashboard-widgets/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_dashboard_widgets_chart_type_retrieve",
@@ -360,7 +360,7 @@ OPERATIONS = [
         "action": "api_metrology_dashboard_widgets_chart_type_retrieve",
         "http": "GET",
         "path": "/api/metrology/dashboard-widgets/chart_type/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_dashboard_widgets_time_range_retrieve",
@@ -369,7 +369,7 @@ OPERATIONS = [
         "action": "api_metrology_dashboard_widgets_time_range_retrieve",
         "http": "GET",
         "path": "/api/metrology/dashboard-widgets/time_range/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_dashboards_list",
@@ -378,7 +378,7 @@ OPERATIONS = [
         "action": "api_metrology_dashboards_list",
         "http": "GET",
         "path": "/api/metrology/dashboards/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_metrology_dashboards_create",
@@ -387,7 +387,7 @@ OPERATIONS = [
         "action": "api_metrology_dashboards_create",
         "http": "POST",
         "path": "/api/metrology/dashboards/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_dashboards_retrieve",
@@ -396,7 +396,7 @@ OPERATIONS = [
         "action": "api_metrology_dashboards_retrieve",
         "http": "GET",
         "path": "/api/metrology/dashboards/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_dashboards_update",
@@ -405,7 +405,7 @@ OPERATIONS = [
         "action": "api_metrology_dashboards_update",
         "http": "PUT",
         "path": "/api/metrology/dashboards/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_dashboards_partial_update",
@@ -414,7 +414,7 @@ OPERATIONS = [
         "action": "api_metrology_dashboards_partial_update",
         "http": "PATCH",
         "path": "/api/metrology/dashboards/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_dashboards_destroy",
@@ -423,7 +423,7 @@ OPERATIONS = [
         "action": "api_metrology_dashboards_delete",
         "http": "DELETE",
         "path": "/api/metrology/dashboards/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_dashboards_cascade_info_retrieve",
@@ -432,7 +432,7 @@ OPERATIONS = [
         "action": "api_metrology_dashboards_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/metrology/dashboards/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_dashboards_object_retrieve",
@@ -441,7 +441,7 @@ OPERATIONS = [
         "action": "api_metrology_dashboards_object_retrieve",
         "http": "GET",
         "path": "/api/metrology/dashboards/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_dashboards_batch_action_create",
@@ -450,7 +450,7 @@ OPERATIONS = [
         "action": "api_metrology_dashboards_batch_action_create",
         "http": "POST",
         "path": "/api/metrology/dashboards/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_metric_definitions_list",
@@ -459,7 +459,7 @@ OPERATIONS = [
         "action": "api_metrology_metric_definitions_list",
         "http": "GET",
         "path": "/api/metrology/metric-definitions/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_metrology_metric_definitions_create",
@@ -468,7 +468,7 @@ OPERATIONS = [
         "action": "api_metrology_metric_definitions_create",
         "http": "POST",
         "path": "/api/metrology/metric-definitions/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_metric_definitions_retrieve",
@@ -477,7 +477,7 @@ OPERATIONS = [
         "action": "api_metrology_metric_definitions_retrieve",
         "http": "GET",
         "path": "/api/metrology/metric-definitions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_metric_definitions_update",
@@ -486,7 +486,7 @@ OPERATIONS = [
         "action": "api_metrology_metric_definitions_update",
         "http": "PUT",
         "path": "/api/metrology/metric-definitions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_metric_definitions_partial_update",
@@ -495,7 +495,7 @@ OPERATIONS = [
         "action": "api_metrology_metric_definitions_partial_update",
         "http": "PATCH",
         "path": "/api/metrology/metric-definitions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_metric_definitions_destroy",
@@ -504,7 +504,7 @@ OPERATIONS = [
         "action": "api_metrology_metric_definitions_delete",
         "http": "DELETE",
         "path": "/api/metrology/metric-definitions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_metric_definitions_cascade_info_retrieve",
@@ -513,7 +513,7 @@ OPERATIONS = [
         "action": "api_metrology_metric_definitions_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/metrology/metric-definitions/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_metric_definitions_object_retrieve",
@@ -522,7 +522,7 @@ OPERATIONS = [
         "action": "api_metrology_metric_definitions_object_retrieve",
         "http": "GET",
         "path": "/api/metrology/metric-definitions/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_metric_definitions_batch_action_create",
@@ -531,7 +531,7 @@ OPERATIONS = [
         "action": "api_metrology_metric_definitions_batch_action_create",
         "http": "POST",
         "path": "/api/metrology/metric-definitions/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_metric_definitions_category_retrieve",
@@ -540,7 +540,7 @@ OPERATIONS = [
         "action": "api_metrology_metric_definitions_category_retrieve",
         "http": "GET",
         "path": "/api/metrology/metric-definitions/category/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_metric_definitions_provider_retrieve",
@@ -549,7 +549,7 @@ OPERATIONS = [
         "action": "api_metrology_metric_definitions_provider_retrieve",
         "http": "GET",
         "path": "/api/metrology/metric-definitions/provider/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_metric_instances_list",
@@ -558,7 +558,7 @@ OPERATIONS = [
         "action": "api_metrology_metric_instances_list",
         "http": "GET",
         "path": "/api/metrology/metric-instances/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_metrology_metric_instances_create",
@@ -567,7 +567,7 @@ OPERATIONS = [
         "action": "api_metrology_metric_instances_create",
         "http": "POST",
         "path": "/api/metrology/metric-instances/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_metric_instances_retrieve",
@@ -576,7 +576,7 @@ OPERATIONS = [
         "action": "api_metrology_metric_instances_retrieve",
         "http": "GET",
         "path": "/api/metrology/metric-instances/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_metric_instances_update",
@@ -585,7 +585,7 @@ OPERATIONS = [
         "action": "api_metrology_metric_instances_update",
         "http": "PUT",
         "path": "/api/metrology/metric-instances/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_metric_instances_partial_update",
@@ -594,7 +594,7 @@ OPERATIONS = [
         "action": "api_metrology_metric_instances_partial_update",
         "http": "PATCH",
         "path": "/api/metrology/metric-instances/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_metric_instances_destroy",
@@ -603,7 +603,7 @@ OPERATIONS = [
         "action": "api_metrology_metric_instances_delete",
         "http": "DELETE",
         "path": "/api/metrology/metric-instances/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_metric_instances_cascade_info_retrieve",
@@ -612,7 +612,7 @@ OPERATIONS = [
         "action": "api_metrology_metric_instances_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/metrology/metric-instances/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_metric_instances_object_retrieve",
@@ -621,7 +621,7 @@ OPERATIONS = [
         "action": "api_metrology_metric_instances_object_retrieve",
         "http": "GET",
         "path": "/api/metrology/metric-instances/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_metric_instances_batch_action_create",
@@ -630,7 +630,7 @@ OPERATIONS = [
         "action": "api_metrology_metric_instances_batch_action_create",
         "http": "POST",
         "path": "/api/metrology/metric-instances/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_metric_instances_collection_frequency_retrieve",
@@ -639,7 +639,7 @@ OPERATIONS = [
         "action": "api_metrology_metric_instances_collection_frequency_retrieve",
         "http": "GET",
         "path": "/api/metrology/metric-instances/collection_frequency/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_metrology_metric_instances_status_retrieve",
@@ -648,7 +648,7 @@ OPERATIONS = [
         "action": "api_metrology_metric_instances_status_retrieve",
         "http": "GET",
         "path": "/api/metrology/metric-instances/status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_asset_capabilities_list",
@@ -657,7 +657,7 @@ OPERATIONS = [
         "action": "api_asset_capabilities_list",
         "http": "GET",
         "path": "/api/asset-capabilities/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_asset_capabilities_create",
@@ -666,7 +666,7 @@ OPERATIONS = [
         "action": "api_asset_capabilities_create",
         "http": "POST",
         "path": "/api/asset-capabilities/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_asset_capabilities_retrieve",
@@ -675,7 +675,7 @@ OPERATIONS = [
         "action": "api_asset_capabilities_retrieve",
         "http": "GET",
         "path": "/api/asset-capabilities/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_asset_capabilities_update",
@@ -684,7 +684,7 @@ OPERATIONS = [
         "action": "api_asset_capabilities_update",
         "http": "PUT",
         "path": "/api/asset-capabilities/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_asset_capabilities_partial_update",
@@ -693,7 +693,7 @@ OPERATIONS = [
         "action": "api_asset_capabilities_partial_update",
         "http": "PATCH",
         "path": "/api/asset-capabilities/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_asset_capabilities_destroy",
@@ -702,7 +702,7 @@ OPERATIONS = [
         "action": "api_asset_capabilities_delete",
         "http": "DELETE",
         "path": "/api/asset-capabilities/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_asset_capabilities_cascade_info_retrieve",
@@ -711,7 +711,7 @@ OPERATIONS = [
         "action": "api_asset_capabilities_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/asset-capabilities/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_asset_capabilities_object_retrieve",
@@ -720,7 +720,7 @@ OPERATIONS = [
         "action": "api_asset_capabilities_object_retrieve",
         "http": "GET",
         "path": "/api/asset-capabilities/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_asset_capabilities_batch_action_create",
@@ -729,7 +729,7 @@ OPERATIONS = [
         "action": "api_asset_capabilities_batch_action_create",
         "http": "POST",
         "path": "/api/asset-capabilities/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_asset_class_list",
@@ -738,7 +738,7 @@ OPERATIONS = [
         "action": "api_asset_class_list",
         "http": "GET",
         "path": "/api/asset-class/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_asset_class_create",
@@ -747,7 +747,7 @@ OPERATIONS = [
         "action": "api_asset_class_create",
         "http": "POST",
         "path": "/api/asset-class/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_asset_class_retrieve",
@@ -756,7 +756,7 @@ OPERATIONS = [
         "action": "api_asset_class_retrieve",
         "http": "GET",
         "path": "/api/asset-class/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_asset_class_update",
@@ -765,7 +765,7 @@ OPERATIONS = [
         "action": "api_asset_class_update",
         "http": "PUT",
         "path": "/api/asset-class/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_asset_class_partial_update",
@@ -774,7 +774,7 @@ OPERATIONS = [
         "action": "api_asset_class_partial_update",
         "http": "PATCH",
         "path": "/api/asset-class/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_asset_class_destroy",
@@ -783,7 +783,7 @@ OPERATIONS = [
         "action": "api_asset_class_delete",
         "http": "DELETE",
         "path": "/api/asset-class/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_asset_class_cascade_info_retrieve",
@@ -792,7 +792,7 @@ OPERATIONS = [
         "action": "api_asset_class_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/asset-class/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_asset_class_object_retrieve",
@@ -801,7 +801,7 @@ OPERATIONS = [
         "action": "api_asset_class_object_retrieve",
         "http": "GET",
         "path": "/api/asset-class/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_asset_class_batch_action_create",
@@ -810,7 +810,7 @@ OPERATIONS = [
         "action": "api_asset_class_batch_action_create",
         "http": "POST",
         "path": "/api/asset-class/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_asset_class_tree_retrieve",
@@ -819,7 +819,7 @@ OPERATIONS = [
         "action": "api_asset_class_tree_retrieve",
         "http": "GET",
         "path": "/api/asset-class/tree/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_assets_list",
@@ -828,7 +828,7 @@ OPERATIONS = [
         "action": "api_assets_list",
         "http": "GET",
         "path": "/api/assets/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_assets_create",
@@ -837,7 +837,7 @@ OPERATIONS = [
         "action": "api_assets_create",
         "http": "POST",
         "path": "/api/assets/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_assets_retrieve",
@@ -846,7 +846,7 @@ OPERATIONS = [
         "action": "api_assets_retrieve",
         "http": "GET",
         "path": "/api/assets/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_assets_update",
@@ -855,7 +855,7 @@ OPERATIONS = [
         "action": "api_assets_update",
         "http": "PUT",
         "path": "/api/assets/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_assets_partial_update",
@@ -864,7 +864,7 @@ OPERATIONS = [
         "action": "api_assets_partial_update",
         "http": "PATCH",
         "path": "/api/assets/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_assets_destroy",
@@ -873,7 +873,7 @@ OPERATIONS = [
         "action": "api_assets_delete",
         "http": "DELETE",
         "path": "/api/assets/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_assets_cascade_info_retrieve",
@@ -882,7 +882,7 @@ OPERATIONS = [
         "action": "api_assets_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/assets/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_assets_object_retrieve",
@@ -891,7 +891,7 @@ OPERATIONS = [
         "action": "api_assets_object_retrieve",
         "http": "GET",
         "path": "/api/assets/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_assets_asset_class_retrieve",
@@ -900,7 +900,7 @@ OPERATIONS = [
         "action": "api_assets_asset_class_retrieve",
         "http": "GET",
         "path": "/api/assets/asset_class/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_assets_autocomplete_retrieve",
@@ -909,7 +909,7 @@ OPERATIONS = [
         "action": "api_assets_autocomplete_retrieve",
         "http": "GET",
         "path": "/api/assets/autocomplete/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_assets_batch_action_create",
@@ -918,7 +918,7 @@ OPERATIONS = [
         "action": "api_assets_batch_action_create",
         "http": "POST",
         "path": "/api/assets/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_assets_batch_create_create",
@@ -927,7 +927,7 @@ OPERATIONS = [
         "action": "api_assets_batch_create_create",
         "http": "POST",
         "path": "/api/assets/batch-create/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_assets_disaster_recovery_objectives_retrieve",
@@ -936,7 +936,7 @@ OPERATIONS = [
         "action": "api_assets_disaster_recovery_objectives_retrieve",
         "http": "GET",
         "path": "/api/assets/disaster_recovery_objectives/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_assets_dora_criticality_assessment_retrieve",
@@ -945,7 +945,7 @@ OPERATIONS = [
         "action": "api_assets_dora_criticality_assessment_retrieve",
         "http": "GET",
         "path": "/api/assets/dora_criticality_assessment/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_assets_dora_discontinuing_impact_retrieve",
@@ -954,7 +954,7 @@ OPERATIONS = [
         "action": "api_assets_dora_discontinuing_impact_retrieve",
         "http": "GET",
         "path": "/api/assets/dora_discontinuing_impact/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_assets_dora_licenced_activity_retrieve",
@@ -963,7 +963,7 @@ OPERATIONS = [
         "action": "api_assets_dora_licenced_activity_retrieve",
         "http": "GET",
         "path": "/api/assets/dora_licenced_activity/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_assets_export_csv_retrieve",
@@ -972,7 +972,7 @@ OPERATIONS = [
         "action": "api_assets_export_csv_retrieve",
         "http": "GET",
         "path": "/api/assets/export_csv/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_assets_export_xlsx_retrieve",
@@ -981,7 +981,7 @@ OPERATIONS = [
         "action": "api_assets_export_xlsx_retrieve",
         "http": "GET",
         "path": "/api/assets/export_xlsx/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_assets_graph_retrieve",
@@ -990,7 +990,7 @@ OPERATIONS = [
         "action": "api_assets_graph_retrieve",
         "http": "GET",
         "path": "/api/assets/graph/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_assets_ids_retrieve",
@@ -999,7 +999,7 @@ OPERATIONS = [
         "action": "api_assets_ids_retrieve",
         "http": "GET",
         "path": "/api/assets/ids/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_assets_security_objectives_retrieve",
@@ -1008,7 +1008,7 @@ OPERATIONS = [
         "action": "api_assets_security_objectives_retrieve",
         "http": "GET",
         "path": "/api/assets/security_objectives/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_assets_type_retrieve",
@@ -1017,7 +1017,7 @@ OPERATIONS = [
         "action": "api_assets_type_retrieve",
         "http": "GET",
         "path": "/api/assets/type/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_accounts_saml_download_cert_retrieve",
@@ -1026,7 +1026,7 @@ OPERATIONS = [
         "action": "api_accounts_saml_download_cert_retrieve",
         "http": "GET",
         "path": "/api/accounts/saml/{organization_slug}/download-cert/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_accounts_saml_generate_keys_create",
@@ -1035,7 +1035,7 @@ OPERATIONS = [
         "action": "api_accounts_saml_generate_keys_create",
         "http": "POST",
         "path": "/api/accounts/saml/{organization_slug}/generate-keys/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_csrf_retrieve",
@@ -1044,7 +1044,7 @@ OPERATIONS = [
         "action": "api_csrf_retrieve",
         "http": "GET",
         "path": "/api/csrf/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_iam_auth_tokens_retrieve",
@@ -1053,7 +1053,7 @@ OPERATIONS = [
         "action": "api_iam_auth_tokens_retrieve",
         "http": "GET",
         "path": "/api/iam/auth-tokens/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_iam_auth_tokens_create",
@@ -1062,7 +1062,7 @@ OPERATIONS = [
         "action": "api_iam_auth_tokens_create",
         "http": "POST",
         "path": "/api/iam/auth-tokens/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_iam_auth_tokens_destroy",
@@ -1071,7 +1071,7 @@ OPERATIONS = [
         "action": "api_iam_auth_tokens_delete",
         "http": "DELETE",
         "path": "/api/iam/auth-tokens/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_iam_change_password_create",
@@ -1080,7 +1080,7 @@ OPERATIONS = [
         "action": "api_iam_change_password_create",
         "http": "POST",
         "path": "/api/iam/change-password/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_iam_current_user_retrieve",
@@ -1089,7 +1089,7 @@ OPERATIONS = [
         "action": "api_iam_current_user_retrieve",
         "http": "GET",
         "path": "/api/iam/current-user/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_iam_login_create",
@@ -1098,7 +1098,7 @@ OPERATIONS = [
         "action": "api_iam_login_create",
         "http": "POST",
         "path": "/api/iam/login/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_iam_logout_create",
@@ -1107,7 +1107,7 @@ OPERATIONS = [
         "action": "api_iam_logout_create",
         "http": "POST",
         "path": "/api/iam/logout/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_iam_logoutall_create",
@@ -1116,7 +1116,7 @@ OPERATIONS = [
         "action": "api_iam_logoutall_create",
         "http": "POST",
         "path": "/api/iam/logoutall/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_iam_password_reset_create",
@@ -1125,7 +1125,7 @@ OPERATIONS = [
         "action": "api_iam_password_reset_create",
         "http": "POST",
         "path": "/api/iam/password-reset/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_iam_password_reset_confirm_create",
@@ -1134,7 +1134,7 @@ OPERATIONS = [
         "action": "api_iam_password_reset_confirm_create",
         "http": "POST",
         "path": "/api/iam/password-reset/confirm/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_iam_revoke_sessions_create",
@@ -1143,7 +1143,7 @@ OPERATIONS = [
         "action": "api_iam_revoke_sessions_create",
         "http": "POST",
         "path": "/api/iam/revoke-sessions/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_iam_session_token_create",
@@ -1152,7 +1152,7 @@ OPERATIONS = [
         "action": "api_iam_session_token_create",
         "http": "POST",
         "path": "/api/iam/session-token/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_iam_set_password_create",
@@ -1161,7 +1161,7 @@ OPERATIONS = [
         "action": "api_iam_set_password_create",
         "http": "POST",
         "path": "/api/iam/set-password/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_role_assignments_list",
@@ -1170,7 +1170,7 @@ OPERATIONS = [
         "action": "api_role_assignments_list",
         "http": "GET",
         "path": "/api/role-assignments/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_role_assignments_create",
@@ -1179,7 +1179,7 @@ OPERATIONS = [
         "action": "api_role_assignments_create",
         "http": "POST",
         "path": "/api/role-assignments/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_role_assignments_retrieve",
@@ -1188,7 +1188,7 @@ OPERATIONS = [
         "action": "api_role_assignments_retrieve",
         "http": "GET",
         "path": "/api/role-assignments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_role_assignments_update",
@@ -1197,7 +1197,7 @@ OPERATIONS = [
         "action": "api_role_assignments_update",
         "http": "PUT",
         "path": "/api/role-assignments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_role_assignments_partial_update",
@@ -1206,7 +1206,7 @@ OPERATIONS = [
         "action": "api_role_assignments_partial_update",
         "http": "PATCH",
         "path": "/api/role-assignments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_role_assignments_destroy",
@@ -1215,7 +1215,7 @@ OPERATIONS = [
         "action": "api_role_assignments_delete",
         "http": "DELETE",
         "path": "/api/role-assignments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_role_assignments_cascade_info_retrieve",
@@ -1224,7 +1224,7 @@ OPERATIONS = [
         "action": "api_role_assignments_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/role-assignments/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_role_assignments_object_retrieve",
@@ -1233,7 +1233,7 @@ OPERATIONS = [
         "action": "api_role_assignments_object_retrieve",
         "http": "GET",
         "path": "/api/role-assignments/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_role_assignments_batch_action_create",
@@ -1242,7 +1242,7 @@ OPERATIONS = [
         "action": "api_role_assignments_batch_action_create",
         "http": "POST",
         "path": "/api/role-assignments/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_teams_list",
@@ -1251,7 +1251,7 @@ OPERATIONS = [
         "action": "api_teams_list",
         "http": "GET",
         "path": "/api/teams/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_teams_create",
@@ -1260,7 +1260,7 @@ OPERATIONS = [
         "action": "api_teams_create",
         "http": "POST",
         "path": "/api/teams/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_teams_retrieve",
@@ -1269,7 +1269,7 @@ OPERATIONS = [
         "action": "api_teams_retrieve",
         "http": "GET",
         "path": "/api/teams/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_teams_update",
@@ -1278,7 +1278,7 @@ OPERATIONS = [
         "action": "api_teams_update",
         "http": "PUT",
         "path": "/api/teams/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_teams_partial_update",
@@ -1287,7 +1287,7 @@ OPERATIONS = [
         "action": "api_teams_partial_update",
         "http": "PATCH",
         "path": "/api/teams/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_teams_destroy",
@@ -1296,7 +1296,7 @@ OPERATIONS = [
         "action": "api_teams_delete",
         "http": "DELETE",
         "path": "/api/teams/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_teams_cascade_info_retrieve",
@@ -1305,7 +1305,7 @@ OPERATIONS = [
         "action": "api_teams_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/teams/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_teams_object_retrieve",
@@ -1314,7 +1314,7 @@ OPERATIONS = [
         "action": "api_teams_object_retrieve",
         "http": "GET",
         "path": "/api/teams/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_teams_batch_action_create",
@@ -1323,7 +1323,7 @@ OPERATIONS = [
         "action": "api_teams_batch_action_create",
         "http": "POST",
         "path": "/api/teams/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_user_groups_list",
@@ -1332,7 +1332,7 @@ OPERATIONS = [
         "action": "api_user_groups_list",
         "http": "GET",
         "path": "/api/user-groups/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_user_groups_create",
@@ -1341,7 +1341,7 @@ OPERATIONS = [
         "action": "api_user_groups_create",
         "http": "POST",
         "path": "/api/user-groups/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_user_groups_retrieve",
@@ -1350,7 +1350,7 @@ OPERATIONS = [
         "action": "api_user_groups_retrieve",
         "http": "GET",
         "path": "/api/user-groups/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_user_groups_update",
@@ -1359,7 +1359,7 @@ OPERATIONS = [
         "action": "api_user_groups_update",
         "http": "PUT",
         "path": "/api/user-groups/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_user_groups_partial_update",
@@ -1368,7 +1368,7 @@ OPERATIONS = [
         "action": "api_user_groups_partial_update",
         "http": "PATCH",
         "path": "/api/user-groups/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_user_groups_destroy",
@@ -1377,7 +1377,7 @@ OPERATIONS = [
         "action": "api_user_groups_delete",
         "http": "DELETE",
         "path": "/api/user-groups/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_user_groups_cascade_info_retrieve",
@@ -1386,7 +1386,7 @@ OPERATIONS = [
         "action": "api_user_groups_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/user-groups/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_user_groups_object_retrieve",
@@ -1395,7 +1395,7 @@ OPERATIONS = [
         "action": "api_user_groups_object_retrieve",
         "http": "GET",
         "path": "/api/user-groups/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_user_groups_batch_action_create",
@@ -1404,7 +1404,7 @@ OPERATIONS = [
         "action": "api_user_groups_batch_action_create",
         "http": "POST",
         "path": "/api/user-groups/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_user_preferences_retrieve",
@@ -1413,7 +1413,7 @@ OPERATIONS = [
         "action": "api_user_preferences_retrieve",
         "http": "GET",
         "path": "/api/user-preferences/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_user_preferences_partial_update",
@@ -1422,7 +1422,7 @@ OPERATIONS = [
         "action": "api_user_preferences_partial_update",
         "http": "PATCH",
         "path": "/api/user-preferences/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_users_list",
@@ -1431,7 +1431,7 @@ OPERATIONS = [
         "action": "api_users_list",
         "http": "GET",
         "path": "/api/users/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_users_create",
@@ -1440,7 +1440,7 @@ OPERATIONS = [
         "action": "api_users_create",
         "http": "POST",
         "path": "/api/users/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_users_retrieve",
@@ -1449,7 +1449,7 @@ OPERATIONS = [
         "action": "api_users_retrieve",
         "http": "GET",
         "path": "/api/users/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_users_update",
@@ -1458,7 +1458,7 @@ OPERATIONS = [
         "action": "api_users_update",
         "http": "PUT",
         "path": "/api/users/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_users_partial_update",
@@ -1467,7 +1467,7 @@ OPERATIONS = [
         "action": "api_users_partial_update",
         "http": "PATCH",
         "path": "/api/users/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_users_destroy",
@@ -1476,7 +1476,7 @@ OPERATIONS = [
         "action": "api_users_delete",
         "http": "DELETE",
         "path": "/api/users/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_users_cascade_info_retrieve",
@@ -1485,7 +1485,7 @@ OPERATIONS = [
         "action": "api_users_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/users/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_users_object_retrieve",
@@ -1494,7 +1494,7 @@ OPERATIONS = [
         "action": "api_users_object_retrieve",
         "http": "GET",
         "path": "/api/users/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_users_batch_action_create",
@@ -1503,7 +1503,7 @@ OPERATIONS = [
         "action": "api_users_batch_action_create",
         "http": "POST",
         "path": "/api/users/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_agent_actions_list",
@@ -1512,7 +1512,7 @@ OPERATIONS = [
         "action": "api_chat_agent_actions_list",
         "http": "GET",
         "path": "/api/chat/agent-actions/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_chat_agent_actions_create",
@@ -1521,7 +1521,7 @@ OPERATIONS = [
         "action": "api_chat_agent_actions_create",
         "http": "POST",
         "path": "/api/chat/agent-actions/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_agent_actions_retrieve",
@@ -1530,7 +1530,7 @@ OPERATIONS = [
         "action": "api_chat_agent_actions_retrieve",
         "http": "GET",
         "path": "/api/chat/agent-actions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_agent_actions_approve_create",
@@ -1539,7 +1539,7 @@ OPERATIONS = [
         "action": "api_chat_agent_actions_approve_create",
         "http": "POST",
         "path": "/api/chat/agent-actions/{id}/approve/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_agent_actions_cascade_info_retrieve",
@@ -1548,7 +1548,7 @@ OPERATIONS = [
         "action": "api_chat_agent_actions_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/chat/agent-actions/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_agent_actions_object_retrieve",
@@ -1557,7 +1557,7 @@ OPERATIONS = [
         "action": "api_chat_agent_actions_object_retrieve",
         "http": "GET",
         "path": "/api/chat/agent-actions/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_agent_actions_reject_create",
@@ -1566,7 +1566,7 @@ OPERATIONS = [
         "action": "api_chat_agent_actions_reject_create",
         "http": "POST",
         "path": "/api/chat/agent-actions/{id}/reject/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_agent_actions_batch_action_create",
@@ -1575,7 +1575,7 @@ OPERATIONS = [
         "action": "api_chat_agent_actions_batch_action_create",
         "http": "POST",
         "path": "/api/chat/agent-actions/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_agent_runs_list",
@@ -1584,7 +1584,7 @@ OPERATIONS = [
         "action": "api_chat_agent_runs_list",
         "http": "GET",
         "path": "/api/chat/agent-runs/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_chat_agent_runs_create",
@@ -1593,7 +1593,7 @@ OPERATIONS = [
         "action": "api_chat_agent_runs_create",
         "http": "POST",
         "path": "/api/chat/agent-runs/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_agent_runs_retrieve",
@@ -1602,7 +1602,7 @@ OPERATIONS = [
         "action": "api_chat_agent_runs_retrieve",
         "http": "GET",
         "path": "/api/chat/agent-runs/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_agent_runs_cancel_create",
@@ -1611,7 +1611,7 @@ OPERATIONS = [
         "action": "api_chat_agent_runs_cancel_create",
         "http": "POST",
         "path": "/api/chat/agent-runs/{id}/cancel/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_agent_runs_cascade_info_retrieve",
@@ -1620,7 +1620,7 @@ OPERATIONS = [
         "action": "api_chat_agent_runs_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/chat/agent-runs/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_agent_runs_object_retrieve",
@@ -1629,7 +1629,7 @@ OPERATIONS = [
         "action": "api_chat_agent_runs_object_retrieve",
         "http": "GET",
         "path": "/api/chat/agent-runs/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_agent_runs_batch_action_create",
@@ -1638,7 +1638,7 @@ OPERATIONS = [
         "action": "api_chat_agent_runs_batch_action_create",
         "http": "POST",
         "path": "/api/chat/agent-runs/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_agent_runs_start_questionnaire_prefill_create",
@@ -1647,7 +1647,7 @@ OPERATIONS = [
         "action": "api_chat_agent_runs_start_questionnaire_prefill_create",
         "http": "POST",
         "path": "/api/chat/agent-runs/start-questionnaire-prefill/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_documents_list",
@@ -1656,7 +1656,7 @@ OPERATIONS = [
         "action": "api_chat_documents_list",
         "http": "GET",
         "path": "/api/chat/documents/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_chat_documents_create",
@@ -1665,7 +1665,7 @@ OPERATIONS = [
         "action": "api_chat_documents_create",
         "http": "POST",
         "path": "/api/chat/documents/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_documents_retrieve",
@@ -1674,7 +1674,7 @@ OPERATIONS = [
         "action": "api_chat_documents_retrieve",
         "http": "GET",
         "path": "/api/chat/documents/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_documents_update",
@@ -1683,7 +1683,7 @@ OPERATIONS = [
         "action": "api_chat_documents_update",
         "http": "PUT",
         "path": "/api/chat/documents/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_documents_partial_update",
@@ -1692,7 +1692,7 @@ OPERATIONS = [
         "action": "api_chat_documents_partial_update",
         "http": "PATCH",
         "path": "/api/chat/documents/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_documents_destroy",
@@ -1701,7 +1701,7 @@ OPERATIONS = [
         "action": "api_chat_documents_delete",
         "http": "DELETE",
         "path": "/api/chat/documents/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_documents_cascade_info_retrieve",
@@ -1710,7 +1710,7 @@ OPERATIONS = [
         "action": "api_chat_documents_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/chat/documents/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_documents_object_retrieve",
@@ -1719,7 +1719,7 @@ OPERATIONS = [
         "action": "api_chat_documents_object_retrieve",
         "http": "GET",
         "path": "/api/chat/documents/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_documents_batch_action_create",
@@ -1728,7 +1728,7 @@ OPERATIONS = [
         "action": "api_chat_documents_batch_action_create",
         "http": "POST",
         "path": "/api/chat/documents/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_ollama_models_retrieve",
@@ -1737,7 +1737,7 @@ OPERATIONS = [
         "action": "api_chat_ollama_models_retrieve",
         "http": "GET",
         "path": "/api/chat/ollama-models/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_questionnaire_questions_list",
@@ -1746,7 +1746,7 @@ OPERATIONS = [
         "action": "api_chat_questionnaire_questions_list",
         "http": "GET",
         "path": "/api/chat/questionnaire-questions/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_chat_questionnaire_questions_create",
@@ -1755,7 +1755,7 @@ OPERATIONS = [
         "action": "api_chat_questionnaire_questions_create",
         "http": "POST",
         "path": "/api/chat/questionnaire-questions/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_questionnaire_questions_retrieve",
@@ -1764,7 +1764,7 @@ OPERATIONS = [
         "action": "api_chat_questionnaire_questions_retrieve",
         "http": "GET",
         "path": "/api/chat/questionnaire-questions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_questionnaire_questions_update",
@@ -1773,7 +1773,7 @@ OPERATIONS = [
         "action": "api_chat_questionnaire_questions_update",
         "http": "PUT",
         "path": "/api/chat/questionnaire-questions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_questionnaire_questions_partial_update",
@@ -1782,7 +1782,7 @@ OPERATIONS = [
         "action": "api_chat_questionnaire_questions_partial_update",
         "http": "PATCH",
         "path": "/api/chat/questionnaire-questions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_questionnaire_questions_destroy",
@@ -1791,7 +1791,7 @@ OPERATIONS = [
         "action": "api_chat_questionnaire_questions_delete",
         "http": "DELETE",
         "path": "/api/chat/questionnaire-questions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_questionnaire_questions_cascade_info_retrieve",
@@ -1800,7 +1800,7 @@ OPERATIONS = [
         "action": "api_chat_questionnaire_questions_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/chat/questionnaire-questions/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_questionnaire_questions_create_and_retry_create",
@@ -1809,7 +1809,7 @@ OPERATIONS = [
         "action": "api_chat_questionnaire_questions_create_and_retry_create",
         "http": "POST",
         "path": "/api/chat/questionnaire-questions/{id}/create-and-retry/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_questionnaire_questions_object_retrieve",
@@ -1818,7 +1818,7 @@ OPERATIONS = [
         "action": "api_chat_questionnaire_questions_object_retrieve",
         "http": "GET",
         "path": "/api/chat/questionnaire-questions/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_questionnaire_questions_retry_with_control_create",
@@ -1827,7 +1827,7 @@ OPERATIONS = [
         "action": "api_chat_questionnaire_questions_retry_with_control_create",
         "http": "POST",
         "path": "/api/chat/questionnaire-questions/{id}/retry-with-control/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_questionnaire_questions_suggest_control_create",
@@ -1836,7 +1836,7 @@ OPERATIONS = [
         "action": "api_chat_questionnaire_questions_suggest_control_create",
         "http": "POST",
         "path": "/api/chat/questionnaire-questions/{id}/suggest-control/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_questionnaire_questions_batch_action_create",
@@ -1845,7 +1845,7 @@ OPERATIONS = [
         "action": "api_chat_questionnaire_questions_batch_action_create",
         "http": "POST",
         "path": "/api/chat/questionnaire-questions/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_questionnaire_runs_list",
@@ -1854,7 +1854,7 @@ OPERATIONS = [
         "action": "api_chat_questionnaire_runs_list",
         "http": "GET",
         "path": "/api/chat/questionnaire-runs/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_chat_questionnaire_runs_create",
@@ -1863,7 +1863,7 @@ OPERATIONS = [
         "action": "api_chat_questionnaire_runs_create",
         "http": "POST",
         "path": "/api/chat/questionnaire-runs/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_questionnaire_runs_retrieve",
@@ -1872,7 +1872,7 @@ OPERATIONS = [
         "action": "api_chat_questionnaire_runs_retrieve",
         "http": "GET",
         "path": "/api/chat/questionnaire-runs/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_questionnaire_runs_update",
@@ -1881,7 +1881,7 @@ OPERATIONS = [
         "action": "api_chat_questionnaire_runs_update",
         "http": "PUT",
         "path": "/api/chat/questionnaire-runs/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_questionnaire_runs_partial_update",
@@ -1890,7 +1890,7 @@ OPERATIONS = [
         "action": "api_chat_questionnaire_runs_partial_update",
         "http": "PATCH",
         "path": "/api/chat/questionnaire-runs/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_questionnaire_runs_destroy",
@@ -1899,7 +1899,7 @@ OPERATIONS = [
         "action": "api_chat_questionnaire_runs_delete",
         "http": "DELETE",
         "path": "/api/chat/questionnaire-runs/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_questionnaire_runs_cascade_info_retrieve",
@@ -1908,7 +1908,7 @@ OPERATIONS = [
         "action": "api_chat_questionnaire_runs_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/chat/questionnaire-runs/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_questionnaire_runs_export_retrieve",
@@ -1917,7 +1917,7 @@ OPERATIONS = [
         "action": "api_chat_questionnaire_runs_export_retrieve",
         "http": "GET",
         "path": "/api/chat/questionnaire-runs/{id}/export/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_questionnaire_runs_extract_questions_create",
@@ -1926,7 +1926,7 @@ OPERATIONS = [
         "action": "api_chat_questionnaire_runs_extract_questions_create",
         "http": "POST",
         "path": "/api/chat/questionnaire-runs/{id}/extract-questions/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_questionnaire_runs_mapping_partial_update",
@@ -1935,7 +1935,7 @@ OPERATIONS = [
         "action": "api_chat_questionnaire_runs_mapping_partial_update",
         "http": "PATCH",
         "path": "/api/chat/questionnaire-runs/{id}/mapping/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_questionnaire_runs_object_retrieve",
@@ -1944,7 +1944,7 @@ OPERATIONS = [
         "action": "api_chat_questionnaire_runs_object_retrieve",
         "http": "GET",
         "path": "/api/chat/questionnaire-runs/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_questionnaire_runs_batch_action_create",
@@ -1953,7 +1953,7 @@ OPERATIONS = [
         "action": "api_chat_questionnaire_runs_batch_action_create",
         "http": "POST",
         "path": "/api/chat/questionnaire-runs/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_questionnaire_runs_upload_create",
@@ -1962,7 +1962,7 @@ OPERATIONS = [
         "action": "api_chat_questionnaire_runs_upload_create",
         "http": "POST",
         "path": "/api/chat/questionnaire-runs/upload/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_sessions_list",
@@ -1971,7 +1971,7 @@ OPERATIONS = [
         "action": "api_chat_sessions_list",
         "http": "GET",
         "path": "/api/chat/sessions/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_chat_sessions_create",
@@ -1980,7 +1980,7 @@ OPERATIONS = [
         "action": "api_chat_sessions_create",
         "http": "POST",
         "path": "/api/chat/sessions/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_sessions_retrieve",
@@ -1989,7 +1989,7 @@ OPERATIONS = [
         "action": "api_chat_sessions_retrieve",
         "http": "GET",
         "path": "/api/chat/sessions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_sessions_update",
@@ -1998,7 +1998,7 @@ OPERATIONS = [
         "action": "api_chat_sessions_update",
         "http": "PUT",
         "path": "/api/chat/sessions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_sessions_partial_update",
@@ -2007,7 +2007,7 @@ OPERATIONS = [
         "action": "api_chat_sessions_partial_update",
         "http": "PATCH",
         "path": "/api/chat/sessions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_sessions_destroy",
@@ -2016,7 +2016,7 @@ OPERATIONS = [
         "action": "api_chat_sessions_delete",
         "http": "DELETE",
         "path": "/api/chat/sessions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_sessions_cascade_info_retrieve",
@@ -2025,7 +2025,7 @@ OPERATIONS = [
         "action": "api_chat_sessions_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/chat/sessions/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_sessions_message_create",
@@ -2034,7 +2034,7 @@ OPERATIONS = [
         "action": "api_chat_sessions_message_create",
         "http": "POST",
         "path": "/api/chat/sessions/{id}/message/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_sessions_object_retrieve",
@@ -2043,7 +2043,7 @@ OPERATIONS = [
         "action": "api_chat_sessions_object_retrieve",
         "http": "GET",
         "path": "/api/chat/sessions/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_sessions_upload_create",
@@ -2052,7 +2052,7 @@ OPERATIONS = [
         "action": "api_chat_sessions_upload_create",
         "http": "POST",
         "path": "/api/chat/sessions/{id}/upload/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_sessions_batch_action_create",
@@ -2061,7 +2061,7 @@ OPERATIONS = [
         "action": "api_chat_sessions_batch_action_create",
         "http": "POST",
         "path": "/api/chat/sessions/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_chat_status_retrieve",
@@ -2070,7 +2070,7 @@ OPERATIONS = [
         "action": "api_chat_status_retrieve",
         "http": "GET",
         "path": "/api/chat/status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_applied_controls_list",
@@ -2079,7 +2079,7 @@ OPERATIONS = [
         "action": "api_applied_controls_list",
         "http": "GET",
         "path": "/api/applied-controls/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_applied_controls_create",
@@ -2088,7 +2088,7 @@ OPERATIONS = [
         "action": "api_applied_controls_create",
         "http": "POST",
         "path": "/api/applied-controls/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_applied_controls_retrieve",
@@ -2097,7 +2097,7 @@ OPERATIONS = [
         "action": "api_applied_controls_retrieve",
         "http": "GET",
         "path": "/api/applied-controls/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_applied_controls_update",
@@ -2106,7 +2106,7 @@ OPERATIONS = [
         "action": "api_applied_controls_update",
         "http": "PUT",
         "path": "/api/applied-controls/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_applied_controls_partial_update",
@@ -2115,7 +2115,7 @@ OPERATIONS = [
         "action": "api_applied_controls_partial_update",
         "http": "PATCH",
         "path": "/api/applied-controls/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_applied_controls_destroy",
@@ -2124,7 +2124,7 @@ OPERATIONS = [
         "action": "api_applied_controls_delete",
         "http": "DELETE",
         "path": "/api/applied-controls/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_applied_controls_cascade_info_retrieve",
@@ -2133,7 +2133,7 @@ OPERATIONS = [
         "action": "api_applied_controls_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/applied-controls/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_applied_controls_duplicate_create",
@@ -2142,7 +2142,7 @@ OPERATIONS = [
         "action": "api_applied_controls_duplicate_create",
         "http": "POST",
         "path": "/api/applied-controls/{id}/duplicate/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_applied_controls_object_retrieve",
@@ -2151,7 +2151,7 @@ OPERATIONS = [
         "action": "api_applied_controls_object_retrieve",
         "http": "GET",
         "path": "/api/applied-controls/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_applied_controls_sync_to_reference_control_create",
@@ -2160,7 +2160,7 @@ OPERATIONS = [
         "action": "api_applied_controls_sync_to_reference_control_create",
         "http": "POST",
         "path": "/api/applied-controls/{id}/sync-to-reference-control/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_applied_controls_analytics_retrieve",
@@ -2169,7 +2169,7 @@ OPERATIONS = [
         "action": "api_applied_controls_analytics_retrieve",
         "http": "GET",
         "path": "/api/applied-controls/analytics/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_applied_controls_autocomplete_retrieve",
@@ -2178,7 +2178,7 @@ OPERATIONS = [
         "action": "api_applied_controls_autocomplete_retrieve",
         "http": "GET",
         "path": "/api/applied-controls/autocomplete/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_applied_controls_batch_action_create",
@@ -2187,7 +2187,7 @@ OPERATIONS = [
         "action": "api_applied_controls_batch_action_create",
         "http": "POST",
         "path": "/api/applied-controls/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_applied_controls_category_retrieve",
@@ -2196,7 +2196,7 @@ OPERATIONS = [
         "action": "api_applied_controls_category_retrieve",
         "http": "GET",
         "path": "/api/applied-controls/category/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_applied_controls_control_impact_retrieve",
@@ -2205,7 +2205,7 @@ OPERATIONS = [
         "action": "api_applied_controls_control_impact_retrieve",
         "http": "GET",
         "path": "/api/applied-controls/control_impact/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_applied_controls_csf_function_retrieve",
@@ -2214,7 +2214,7 @@ OPERATIONS = [
         "action": "api_applied_controls_csf_function_retrieve",
         "http": "GET",
         "path": "/api/applied-controls/csf_function/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_applied_controls_effort_retrieve",
@@ -2223,7 +2223,7 @@ OPERATIONS = [
         "action": "api_applied_controls_effort_retrieve",
         "http": "GET",
         "path": "/api/applied-controls/effort/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_applied_controls_export_csv_retrieve",
@@ -2232,7 +2232,7 @@ OPERATIONS = [
         "action": "api_applied_controls_export_csv_retrieve",
         "http": "GET",
         "path": "/api/applied-controls/export_csv/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_applied_controls_export_xlsx_retrieve",
@@ -2241,7 +2241,7 @@ OPERATIONS = [
         "action": "api_applied_controls_export_xlsx_retrieve",
         "http": "GET",
         "path": "/api/applied-controls/export_xlsx/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_applied_controls_get_controls_info_retrieve",
@@ -2250,7 +2250,7 @@ OPERATIONS = [
         "action": "api_applied_controls_get_controls_info_retrieve",
         "http": "GET",
         "path": "/api/applied-controls/get_controls_info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_applied_controls_get_gantt_data_retrieve",
@@ -2259,7 +2259,7 @@ OPERATIONS = [
         "action": "api_applied_controls_get_gantt_data_retrieve",
         "http": "GET",
         "path": "/api/applied-controls/get_gantt_data/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_applied_controls_get_timeline_info_retrieve",
@@ -2268,7 +2268,7 @@ OPERATIONS = [
         "action": "api_applied_controls_get_timeline_info_retrieve",
         "http": "GET",
         "path": "/api/applied-controls/get_timeline_info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_applied_controls_ids_retrieve",
@@ -2277,7 +2277,7 @@ OPERATIONS = [
         "action": "api_applied_controls_ids_retrieve",
         "http": "GET",
         "path": "/api/applied-controls/ids/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_applied_controls_impact_effort_retrieve",
@@ -2286,7 +2286,7 @@ OPERATIONS = [
         "action": "api_applied_controls_impact_effort_retrieve",
         "http": "GET",
         "path": "/api/applied-controls/impact_effort/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_applied_controls_impact_graph_retrieve",
@@ -2295,7 +2295,7 @@ OPERATIONS = [
         "action": "api_applied_controls_impact_graph_retrieve",
         "http": "GET",
         "path": "/api/applied-controls/impact_graph/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_applied_controls_linked_models_retrieve",
@@ -2304,7 +2304,7 @@ OPERATIONS = [
         "action": "api_applied_controls_linked_models_retrieve",
         "http": "GET",
         "path": "/api/applied-controls/linked_models/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_applied_controls_merge_create",
@@ -2313,7 +2313,7 @@ OPERATIONS = [
         "action": "api_applied_controls_merge_create",
         "http": "POST",
         "path": "/api/applied-controls/merge/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_applied_controls_mss_xlsx_retrieve",
@@ -2322,7 +2322,7 @@ OPERATIONS = [
         "action": "api_applied_controls_mss_xlsx_retrieve",
         "http": "GET",
         "path": "/api/applied-controls/mss_xlsx/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_applied_controls_owner_retrieve",
@@ -2331,7 +2331,7 @@ OPERATIONS = [
         "action": "api_applied_controls_owner_retrieve",
         "http": "GET",
         "path": "/api/applied-controls/owner/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_applied_controls_per_status_retrieve",
@@ -2340,7 +2340,7 @@ OPERATIONS = [
         "action": "api_applied_controls_per_status_retrieve",
         "http": "GET",
         "path": "/api/applied-controls/per_status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_applied_controls_priority_retrieve",
@@ -2349,7 +2349,7 @@ OPERATIONS = [
         "action": "api_applied_controls_priority_retrieve",
         "http": "GET",
         "path": "/api/applied-controls/priority/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_applied_controls_priority_chart_data_retrieve",
@@ -2358,7 +2358,7 @@ OPERATIONS = [
         "action": "api_applied_controls_priority_chart_data_retrieve",
         "http": "GET",
         "path": "/api/applied-controls/priority_chart_data/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_applied_controls_status_retrieve",
@@ -2367,7 +2367,7 @@ OPERATIONS = [
         "action": "api_applied_controls_status_retrieve",
         "http": "GET",
         "path": "/api/applied-controls/status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_applied_controls_sunburst_data_retrieve",
@@ -2376,7 +2376,7 @@ OPERATIONS = [
         "action": "api_applied_controls_sunburst_data_retrieve",
         "http": "GET",
         "path": "/api/applied-controls/sunburst_data/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_applied_controls_to_review_retrieve",
@@ -2385,7 +2385,7 @@ OPERATIONS = [
         "action": "api_applied_controls_to_review_retrieve",
         "http": "GET",
         "path": "/api/applied-controls/to_review/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_applied_controls_todo_retrieve",
@@ -2394,7 +2394,7 @@ OPERATIONS = [
         "action": "api_applied_controls_todo_retrieve",
         "http": "GET",
         "path": "/api/applied-controls/todo/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_applied_controls_updatables_retrieve",
@@ -2403,7 +2403,7 @@ OPERATIONS = [
         "action": "api_applied_controls_updatables_retrieve",
         "http": "GET",
         "path": "/api/applied-controls/updatables/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_list",
@@ -2412,7 +2412,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_list",
         "http": "GET",
         "path": "/api/compliance-assessments/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_compliance_assessments_create",
@@ -2421,7 +2421,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_create",
         "http": "POST",
         "path": "/api/compliance-assessments/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_retrieve",
@@ -2430,7 +2430,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_update",
@@ -2439,7 +2439,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_update",
         "http": "PUT",
         "path": "/api/compliance-assessments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_partial_update",
@@ -2448,7 +2448,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_partial_update",
         "http": "PATCH",
         "path": "/api/compliance-assessments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_destroy",
@@ -2457,7 +2457,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_delete",
         "http": "DELETE",
         "path": "/api/compliance-assessments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_action_plan_list",
@@ -2466,7 +2466,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_action_plan_list",
         "http": "GET",
         "path": "/api/compliance-assessments/{id}/action-plan/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_compliance_assessments_action_plan_budget_overview_list",
@@ -2475,7 +2475,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_action_plan_budget_overview_list",
         "http": "GET",
         "path": "/api/compliance-assessments/{id}/action-plan/budget-overview/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_compliance_assessments_action_plan_csv_retrieve",
@@ -2484,7 +2484,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_action_plan_csv_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/{id}/action_plan_csv/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_action_plan_pdf_retrieve",
@@ -2493,7 +2493,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_action_plan_pdf_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/{id}/action_plan_pdf/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_action_plan_xlsx_retrieve",
@@ -2502,7 +2502,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_action_plan_xlsx_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/{id}/action_plan_xlsx/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_cascade_info_retrieve",
@@ -2511,7 +2511,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_combined_tree_retrieve",
@@ -2520,7 +2520,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_combined_tree_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/{id}/combined_tree/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_comparable_audits_retrieve",
@@ -2529,7 +2529,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_comparable_audits_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/{id}/comparable_audits/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_compare_retrieve",
@@ -2538,7 +2538,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_compare_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/{id}/compare/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_compliance_assessment_csv_retrieve",
@@ -2547,7 +2547,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_compliance_assessment_csv_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/{id}/compliance_assessment_csv/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_compliance_timeline_retrieve",
@@ -2556,7 +2556,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_compliance_timeline_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/{id}/compliance_timeline/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_controls_coverage_retrieve",
@@ -2565,7 +2565,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_controls_coverage_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/{id}/controls_coverage/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_cyfun_xlsx_retrieve",
@@ -2574,7 +2574,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_cyfun_xlsx_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/{id}/cyfun_xlsx/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_donut_data_retrieve",
@@ -2583,7 +2583,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_donut_data_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/{id}/donut_data/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_evidence_coverage_retrieve",
@@ -2592,7 +2592,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_evidence_coverage_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/{id}/evidence_coverage/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_evidences_list_list",
@@ -2601,7 +2601,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_evidences_list_list",
         "http": "GET",
         "path": "/api/compliance-assessments/{id}/evidences-list/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_compliance_assessments_exceptions_summary_retrieve",
@@ -2610,7 +2610,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_exceptions_summary_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/{id}/exceptions_summary/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_export_retrieve",
@@ -2619,7 +2619,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_export_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/{id}/export/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_frameworks_retrieve",
@@ -2628,7 +2628,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_frameworks_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/{id}/frameworks/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_global_score_retrieve",
@@ -2637,7 +2637,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_global_score_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/{id}/global_score/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_implementation_groups_breakdown_retrieve",
@@ -2646,7 +2646,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_implementation_groups_breakdown_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/{id}/implementation_groups_breakdown/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_is_auditee_retrieve",
@@ -2655,7 +2655,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_is_auditee_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/{id}/is-auditee/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_mailing_create",
@@ -2664,7 +2664,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_mailing_create",
         "http": "POST",
         "path": "/api/compliance-assessments/{id}/mailing/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_map_from_create",
@@ -2673,7 +2673,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_map_from_create",
         "http": "POST",
         "path": "/api/compliance-assessments/{id}/map_from/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_map_from_preview_retrieve",
@@ -2682,7 +2682,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_map_from_preview_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/{id}/map_from_preview/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_object_retrieve",
@@ -2691,7 +2691,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_object_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_progress_ts_retrieve",
@@ -2700,7 +2700,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_progress_ts_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/{id}/progress_ts/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_quality_check_retrieve_2",
@@ -2709,7 +2709,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_quality_check_retrieve_2",
         "http": "GET",
         "path": "/api/compliance-assessments/{id}/quality_check/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_requirements_list_retrieve",
@@ -2718,7 +2718,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_requirements_list_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/{id}/requirements_list/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_section_compliance_retrieve",
@@ -2727,7 +2727,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_section_compliance_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/{id}/section_compliance/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_soa_retrieve",
@@ -2736,7 +2736,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_soa_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/{id}/soa/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_suggestions_applied_controls_retrieve",
@@ -2745,7 +2745,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_suggestions_applied_controls_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/{id}/suggestions/applied-controls/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_suggestions_applied_controls_create",
@@ -2754,7 +2754,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_suggestions_applied_controls_create",
         "http": "POST",
         "path": "/api/compliance-assessments/{id}/suggestions/applied-controls/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_syncToActions_retrieve",
@@ -2763,7 +2763,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_sync_to_actions_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/{id}/syncToActions/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_syncToActions_create",
@@ -2772,7 +2772,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_sync_to_actions_create",
         "http": "POST",
         "path": "/api/compliance-assessments/{id}/syncToActions/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_threats_metrics_retrieve",
@@ -2781,7 +2781,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_threats_metrics_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/{id}/threats_metrics/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_tree_retrieve",
@@ -2790,7 +2790,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_tree_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/{id}/tree/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_update_requirement_create",
@@ -2799,7 +2799,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_update_requirement_create",
         "http": "POST",
         "path": "/api/compliance-assessments/{id}/update_requirement/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_word_report_retrieve",
@@ -2808,7 +2808,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_word_report_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/{id}/word_report/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_xlsx_retrieve",
@@ -2817,7 +2817,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_xlsx_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/{id}/xlsx/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_analytics_retrieve",
@@ -2826,7 +2826,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_analytics_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/analytics/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_auditee_dashboard_retrieve",
@@ -2835,7 +2835,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_auditee_dashboard_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/auditee-dashboard/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_batch_action_create",
@@ -2844,7 +2844,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_batch_action_create",
         "http": "POST",
         "path": "/api/compliance-assessments/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_per_status_retrieve",
@@ -2853,7 +2853,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_per_status_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/per_status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_quality_check_retrieve",
@@ -2862,7 +2862,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_quality_check_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/quality_check/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_recap_retrieve",
@@ -2871,7 +2871,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_recap_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/recap/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_score_calculation_method_retrieve",
@@ -2880,7 +2880,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_score_calculation_method_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/score_calculation_method/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_compliance_assessments_status_retrieve",
@@ -2889,7 +2889,7 @@ OPERATIONS = [
         "action": "api_compliance_assessments_status_retrieve",
         "http": "GET",
         "path": "/api/compliance-assessments/status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_mapping_libraries_list",
@@ -2898,7 +2898,7 @@ OPERATIONS = [
         "action": "api_mapping_libraries_list",
         "http": "GET",
         "path": "/api/mapping-libraries/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_policies_list",
@@ -2907,7 +2907,7 @@ OPERATIONS = [
         "action": "api_policies_list",
         "http": "GET",
         "path": "/api/policies/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_policies_create",
@@ -2916,7 +2916,7 @@ OPERATIONS = [
         "action": "api_policies_create",
         "http": "POST",
         "path": "/api/policies/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_policies_retrieve",
@@ -2925,7 +2925,7 @@ OPERATIONS = [
         "action": "api_policies_retrieve",
         "http": "GET",
         "path": "/api/policies/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_policies_update",
@@ -2934,7 +2934,7 @@ OPERATIONS = [
         "action": "api_policies_update",
         "http": "PUT",
         "path": "/api/policies/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_policies_partial_update",
@@ -2943,7 +2943,7 @@ OPERATIONS = [
         "action": "api_policies_partial_update",
         "http": "PATCH",
         "path": "/api/policies/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_policies_destroy",
@@ -2952,7 +2952,7 @@ OPERATIONS = [
         "action": "api_policies_delete",
         "http": "DELETE",
         "path": "/api/policies/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_policies_cascade_info_retrieve",
@@ -2961,7 +2961,7 @@ OPERATIONS = [
         "action": "api_policies_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/policies/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_policies_duplicate_create",
@@ -2970,7 +2970,7 @@ OPERATIONS = [
         "action": "api_policies_duplicate_create",
         "http": "POST",
         "path": "/api/policies/{id}/duplicate/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_policies_object_retrieve",
@@ -2979,7 +2979,7 @@ OPERATIONS = [
         "action": "api_policies_object_retrieve",
         "http": "GET",
         "path": "/api/policies/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_policies_sync_to_reference_control_create",
@@ -2988,7 +2988,7 @@ OPERATIONS = [
         "action": "api_policies_sync_to_reference_control_create",
         "http": "POST",
         "path": "/api/policies/{id}/sync-to-reference-control/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_policies_analytics_retrieve",
@@ -2997,7 +2997,7 @@ OPERATIONS = [
         "action": "api_policies_analytics_retrieve",
         "http": "GET",
         "path": "/api/policies/analytics/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_policies_autocomplete_retrieve",
@@ -3006,7 +3006,7 @@ OPERATIONS = [
         "action": "api_policies_autocomplete_retrieve",
         "http": "GET",
         "path": "/api/policies/autocomplete/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_policies_batch_action_create",
@@ -3015,7 +3015,7 @@ OPERATIONS = [
         "action": "api_policies_batch_action_create",
         "http": "POST",
         "path": "/api/policies/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_policies_category_retrieve",
@@ -3024,7 +3024,7 @@ OPERATIONS = [
         "action": "api_policies_category_retrieve",
         "http": "GET",
         "path": "/api/policies/category/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_policies_control_impact_retrieve",
@@ -3033,7 +3033,7 @@ OPERATIONS = [
         "action": "api_policies_control_impact_retrieve",
         "http": "GET",
         "path": "/api/policies/control_impact/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_policies_csf_function_retrieve",
@@ -3042,7 +3042,7 @@ OPERATIONS = [
         "action": "api_policies_csf_function_retrieve",
         "http": "GET",
         "path": "/api/policies/csf_function/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_policies_effort_retrieve",
@@ -3051,7 +3051,7 @@ OPERATIONS = [
         "action": "api_policies_effort_retrieve",
         "http": "GET",
         "path": "/api/policies/effort/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_policies_export_csv_retrieve",
@@ -3060,7 +3060,7 @@ OPERATIONS = [
         "action": "api_policies_export_csv_retrieve",
         "http": "GET",
         "path": "/api/policies/export_csv/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_policies_export_xlsx_retrieve",
@@ -3069,7 +3069,7 @@ OPERATIONS = [
         "action": "api_policies_export_xlsx_retrieve",
         "http": "GET",
         "path": "/api/policies/export_xlsx/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_policies_get_controls_info_retrieve",
@@ -3078,7 +3078,7 @@ OPERATIONS = [
         "action": "api_policies_get_controls_info_retrieve",
         "http": "GET",
         "path": "/api/policies/get_controls_info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_policies_get_gantt_data_retrieve",
@@ -3087,7 +3087,7 @@ OPERATIONS = [
         "action": "api_policies_get_gantt_data_retrieve",
         "http": "GET",
         "path": "/api/policies/get_gantt_data/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_policies_get_timeline_info_retrieve",
@@ -3096,7 +3096,7 @@ OPERATIONS = [
         "action": "api_policies_get_timeline_info_retrieve",
         "http": "GET",
         "path": "/api/policies/get_timeline_info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_policies_ids_retrieve",
@@ -3105,7 +3105,7 @@ OPERATIONS = [
         "action": "api_policies_ids_retrieve",
         "http": "GET",
         "path": "/api/policies/ids/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_policies_impact_effort_retrieve",
@@ -3114,7 +3114,7 @@ OPERATIONS = [
         "action": "api_policies_impact_effort_retrieve",
         "http": "GET",
         "path": "/api/policies/impact_effort/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_policies_impact_graph_retrieve",
@@ -3123,7 +3123,7 @@ OPERATIONS = [
         "action": "api_policies_impact_graph_retrieve",
         "http": "GET",
         "path": "/api/policies/impact_graph/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_policies_linked_models_retrieve",
@@ -3132,7 +3132,7 @@ OPERATIONS = [
         "action": "api_policies_linked_models_retrieve",
         "http": "GET",
         "path": "/api/policies/linked_models/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_policies_merge_create",
@@ -3141,7 +3141,7 @@ OPERATIONS = [
         "action": "api_policies_merge_create",
         "http": "POST",
         "path": "/api/policies/merge/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_policies_mss_xlsx_retrieve",
@@ -3150,7 +3150,7 @@ OPERATIONS = [
         "action": "api_policies_mss_xlsx_retrieve",
         "http": "GET",
         "path": "/api/policies/mss_xlsx/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_policies_owner_retrieve",
@@ -3159,7 +3159,7 @@ OPERATIONS = [
         "action": "api_policies_owner_retrieve",
         "http": "GET",
         "path": "/api/policies/owner/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_policies_per_status_retrieve",
@@ -3168,7 +3168,7 @@ OPERATIONS = [
         "action": "api_policies_per_status_retrieve",
         "http": "GET",
         "path": "/api/policies/per_status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_policies_priority_retrieve",
@@ -3177,7 +3177,7 @@ OPERATIONS = [
         "action": "api_policies_priority_retrieve",
         "http": "GET",
         "path": "/api/policies/priority/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_policies_priority_chart_data_retrieve",
@@ -3186,7 +3186,7 @@ OPERATIONS = [
         "action": "api_policies_priority_chart_data_retrieve",
         "http": "GET",
         "path": "/api/policies/priority_chart_data/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_policies_status_retrieve",
@@ -3195,7 +3195,7 @@ OPERATIONS = [
         "action": "api_policies_status_retrieve",
         "http": "GET",
         "path": "/api/policies/status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_policies_sunburst_data_retrieve",
@@ -3204,7 +3204,7 @@ OPERATIONS = [
         "action": "api_policies_sunburst_data_retrieve",
         "http": "GET",
         "path": "/api/policies/sunburst_data/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_policies_to_review_retrieve",
@@ -3213,7 +3213,7 @@ OPERATIONS = [
         "action": "api_policies_to_review_retrieve",
         "http": "GET",
         "path": "/api/policies/to_review/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_policies_todo_retrieve",
@@ -3222,7 +3222,7 @@ OPERATIONS = [
         "action": "api_policies_todo_retrieve",
         "http": "GET",
         "path": "/api/policies/todo/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_policies_updatables_retrieve",
@@ -3231,7 +3231,7 @@ OPERATIONS = [
         "action": "api_policies_updatables_retrieve",
         "http": "GET",
         "path": "/api/policies/updatables/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_reference_controls_list",
@@ -3240,7 +3240,7 @@ OPERATIONS = [
         "action": "api_reference_controls_list",
         "http": "GET",
         "path": "/api/reference-controls/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_reference_controls_create",
@@ -3249,7 +3249,7 @@ OPERATIONS = [
         "action": "api_reference_controls_create",
         "http": "POST",
         "path": "/api/reference-controls/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_reference_controls_retrieve",
@@ -3258,7 +3258,7 @@ OPERATIONS = [
         "action": "api_reference_controls_retrieve",
         "http": "GET",
         "path": "/api/reference-controls/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_reference_controls_update",
@@ -3267,7 +3267,7 @@ OPERATIONS = [
         "action": "api_reference_controls_update",
         "http": "PUT",
         "path": "/api/reference-controls/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_reference_controls_partial_update",
@@ -3276,7 +3276,7 @@ OPERATIONS = [
         "action": "api_reference_controls_partial_update",
         "http": "PATCH",
         "path": "/api/reference-controls/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_reference_controls_destroy",
@@ -3285,7 +3285,7 @@ OPERATIONS = [
         "action": "api_reference_controls_delete",
         "http": "DELETE",
         "path": "/api/reference-controls/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_reference_controls_cascade_info_retrieve",
@@ -3294,7 +3294,7 @@ OPERATIONS = [
         "action": "api_reference_controls_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/reference-controls/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_reference_controls_object_retrieve",
@@ -3303,7 +3303,7 @@ OPERATIONS = [
         "action": "api_reference_controls_object_retrieve",
         "http": "GET",
         "path": "/api/reference-controls/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_reference_controls_sync_applied_controls_create",
@@ -3312,7 +3312,7 @@ OPERATIONS = [
         "action": "api_reference_controls_sync_applied_controls_create",
         "http": "POST",
         "path": "/api/reference-controls/{id}/sync-applied-controls/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_reference_controls_syncable_applied_controls_retrieve",
@@ -3321,7 +3321,7 @@ OPERATIONS = [
         "action": "api_reference_controls_syncable_applied_controls_retrieve",
         "http": "GET",
         "path": "/api/reference-controls/{id}/syncable-applied-controls/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_reference_controls_batch_action_create",
@@ -3330,7 +3330,7 @@ OPERATIONS = [
         "action": "api_reference_controls_batch_action_create",
         "http": "POST",
         "path": "/api/reference-controls/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_reference_controls_category_retrieve",
@@ -3339,7 +3339,7 @@ OPERATIONS = [
         "action": "api_reference_controls_category_retrieve",
         "http": "GET",
         "path": "/api/reference-controls/category/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_reference_controls_csf_function_retrieve",
@@ -3348,7 +3348,7 @@ OPERATIONS = [
         "action": "api_reference_controls_csf_function_retrieve",
         "http": "GET",
         "path": "/api/reference-controls/csf_function/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_reference_controls_provider_retrieve",
@@ -3357,7 +3357,7 @@ OPERATIONS = [
         "action": "api_reference_controls_provider_retrieve",
         "http": "GET",
         "path": "/api/reference-controls/provider/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_assessments_list",
@@ -3366,7 +3366,7 @@ OPERATIONS = [
         "action": "api_requirement_assessments_list",
         "http": "GET",
         "path": "/api/requirement-assessments/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_requirement_assessments_create",
@@ -3375,7 +3375,7 @@ OPERATIONS = [
         "action": "api_requirement_assessments_create",
         "http": "POST",
         "path": "/api/requirement-assessments/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_assessments_retrieve",
@@ -3384,7 +3384,7 @@ OPERATIONS = [
         "action": "api_requirement_assessments_retrieve",
         "http": "GET",
         "path": "/api/requirement-assessments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_assessments_update",
@@ -3393,7 +3393,7 @@ OPERATIONS = [
         "action": "api_requirement_assessments_update",
         "http": "PUT",
         "path": "/api/requirement-assessments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_assessments_partial_update",
@@ -3402,7 +3402,7 @@ OPERATIONS = [
         "action": "api_requirement_assessments_partial_update",
         "http": "PATCH",
         "path": "/api/requirement-assessments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_assessments_destroy",
@@ -3411,7 +3411,7 @@ OPERATIONS = [
         "action": "api_requirement_assessments_delete",
         "http": "DELETE",
         "path": "/api/requirement-assessments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_assessments_cascade_info_retrieve",
@@ -3420,7 +3420,7 @@ OPERATIONS = [
         "action": "api_requirement_assessments_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/requirement-assessments/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_assessments_object_retrieve",
@@ -3429,7 +3429,7 @@ OPERATIONS = [
         "action": "api_requirement_assessments_object_retrieve",
         "http": "GET",
         "path": "/api/requirement-assessments/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_assessments_suggestions_applied_controls_retrieve",
@@ -3438,7 +3438,7 @@ OPERATIONS = [
         "action": "api_requirement_assessments_suggestions_applied_controls_retrieve",
         "http": "GET",
         "path": "/api/requirement-assessments/{id}/suggestions/applied-controls/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_assessments_suggestions_applied_controls_create",
@@ -3447,7 +3447,7 @@ OPERATIONS = [
         "action": "api_requirement_assessments_suggestions_applied_controls_create",
         "http": "POST",
         "path": "/api/requirement-assessments/{id}/suggestions/applied-controls/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_assessments_batch_action_create",
@@ -3456,7 +3456,7 @@ OPERATIONS = [
         "action": "api_requirement_assessments_batch_action_create",
         "http": "POST",
         "path": "/api/requirement-assessments/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_assessments_extended_result_retrieve",
@@ -3465,7 +3465,7 @@ OPERATIONS = [
         "action": "api_requirement_assessments_extended_result_retrieve",
         "http": "GET",
         "path": "/api/requirement-assessments/extended_result/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_assessments_per_status_retrieve",
@@ -3474,7 +3474,7 @@ OPERATIONS = [
         "action": "api_requirement_assessments_per_status_retrieve",
         "http": "GET",
         "path": "/api/requirement-assessments/per_status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_assessments_result_retrieve",
@@ -3483,7 +3483,7 @@ OPERATIONS = [
         "action": "api_requirement_assessments_result_retrieve",
         "http": "GET",
         "path": "/api/requirement-assessments/result/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_assessments_status_retrieve",
@@ -3492,7 +3492,7 @@ OPERATIONS = [
         "action": "api_requirement_assessments_status_retrieve",
         "http": "GET",
         "path": "/api/requirement-assessments/status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_assessments_to_review_retrieve",
@@ -3501,7 +3501,7 @@ OPERATIONS = [
         "action": "api_requirement_assessments_to_review_retrieve",
         "http": "GET",
         "path": "/api/requirement-assessments/to_review/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_assessments_todo_retrieve",
@@ -3510,7 +3510,7 @@ OPERATIONS = [
         "action": "api_requirement_assessments_todo_retrieve",
         "http": "GET",
         "path": "/api/requirement-assessments/todo/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_assessments_updatables_retrieve",
@@ -3519,7 +3519,7 @@ OPERATIONS = [
         "action": "api_requirement_assessments_updatables_retrieve",
         "http": "GET",
         "path": "/api/requirement-assessments/updatables/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_assignments_list",
@@ -3528,7 +3528,7 @@ OPERATIONS = [
         "action": "api_requirement_assignments_list",
         "http": "GET",
         "path": "/api/requirement-assignments/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_requirement_assignments_create",
@@ -3537,7 +3537,7 @@ OPERATIONS = [
         "action": "api_requirement_assignments_create",
         "http": "POST",
         "path": "/api/requirement-assignments/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_assignments_retrieve",
@@ -3546,7 +3546,7 @@ OPERATIONS = [
         "action": "api_requirement_assignments_retrieve",
         "http": "GET",
         "path": "/api/requirement-assignments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_assignments_update",
@@ -3555,7 +3555,7 @@ OPERATIONS = [
         "action": "api_requirement_assignments_update",
         "http": "PUT",
         "path": "/api/requirement-assignments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_assignments_partial_update",
@@ -3564,7 +3564,7 @@ OPERATIONS = [
         "action": "api_requirement_assignments_partial_update",
         "http": "PATCH",
         "path": "/api/requirement-assignments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_assignments_destroy",
@@ -3573,7 +3573,7 @@ OPERATIONS = [
         "action": "api_requirement_assignments_delete",
         "http": "DELETE",
         "path": "/api/requirement-assignments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_assignments_cascade_info_retrieve",
@@ -3582,7 +3582,7 @@ OPERATIONS = [
         "action": "api_requirement_assignments_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/requirement-assignments/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_assignments_object_retrieve",
@@ -3591,7 +3591,7 @@ OPERATIONS = [
         "action": "api_requirement_assignments_object_retrieve",
         "http": "GET",
         "path": "/api/requirement-assignments/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_assignments_requirements_list_retrieve",
@@ -3600,7 +3600,7 @@ OPERATIONS = [
         "action": "api_requirement_assignments_requirements_list_retrieve",
         "http": "GET",
         "path": "/api/requirement-assignments/{id}/requirements_list/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_assignments_set_status_create",
@@ -3609,7 +3609,7 @@ OPERATIONS = [
         "action": "api_requirement_assignments_set_state_create",
         "http": "POST",
         "path": "/api/requirement-assignments/{id}/set_status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_assignments_batch_action_create",
@@ -3618,7 +3618,7 @@ OPERATIONS = [
         "action": "api_requirement_assignments_batch_action_create",
         "http": "POST",
         "path": "/api/requirement-assignments/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_mapping_sets_list",
@@ -3627,7 +3627,7 @@ OPERATIONS = [
         "action": "api_requirement_mapping_sets_list",
         "http": "GET",
         "path": "/api/requirement-mapping-sets/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_requirement_mapping_sets_create",
@@ -3636,7 +3636,7 @@ OPERATIONS = [
         "action": "api_requirement_mapping_sets_create",
         "http": "POST",
         "path": "/api/requirement-mapping-sets/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_mapping_sets_retrieve",
@@ -3645,7 +3645,7 @@ OPERATIONS = [
         "action": "api_requirement_mapping_sets_retrieve",
         "http": "GET",
         "path": "/api/requirement-mapping-sets/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_mapping_sets_update",
@@ -3654,7 +3654,7 @@ OPERATIONS = [
         "action": "api_requirement_mapping_sets_update",
         "http": "PUT",
         "path": "/api/requirement-mapping-sets/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_mapping_sets_partial_update",
@@ -3663,7 +3663,7 @@ OPERATIONS = [
         "action": "api_requirement_mapping_sets_partial_update",
         "http": "PATCH",
         "path": "/api/requirement-mapping-sets/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_mapping_sets_destroy",
@@ -3672,7 +3672,7 @@ OPERATIONS = [
         "action": "api_requirement_mapping_sets_delete",
         "http": "DELETE",
         "path": "/api/requirement-mapping-sets/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_mapping_sets_cascade_info_retrieve",
@@ -3681,7 +3681,7 @@ OPERATIONS = [
         "action": "api_requirement_mapping_sets_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/requirement-mapping-sets/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_mapping_sets_graph_data_retrieve_2",
@@ -3690,7 +3690,7 @@ OPERATIONS = [
         "action": "api_requirement_mapping_sets_graph_data_retrieve_2",
         "http": "GET",
         "path": "/api/requirement-mapping-sets/{id}/graph_data/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_mapping_sets_object_retrieve",
@@ -3699,7 +3699,7 @@ OPERATIONS = [
         "action": "api_requirement_mapping_sets_object_retrieve",
         "http": "GET",
         "path": "/api/requirement-mapping-sets/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_mapping_sets_batch_action_create",
@@ -3708,7 +3708,7 @@ OPERATIONS = [
         "action": "api_requirement_mapping_sets_batch_action_create",
         "http": "POST",
         "path": "/api/requirement-mapping-sets/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_mapping_sets_graph_data_retrieve",
@@ -3717,7 +3717,7 @@ OPERATIONS = [
         "action": "api_requirement_mapping_sets_graph_data_retrieve",
         "http": "GET",
         "path": "/api/requirement-mapping-sets/graph-data/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_mapping_sets_provider_retrieve",
@@ -3726,7 +3726,7 @@ OPERATIONS = [
         "action": "api_requirement_mapping_sets_provider_retrieve",
         "http": "GET",
         "path": "/api/requirement-mapping-sets/provider/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_nodes_list",
@@ -3735,7 +3735,7 @@ OPERATIONS = [
         "action": "api_requirement_nodes_list",
         "http": "GET",
         "path": "/api/requirement-nodes/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_requirement_nodes_create",
@@ -3744,7 +3744,7 @@ OPERATIONS = [
         "action": "api_requirement_nodes_create",
         "http": "POST",
         "path": "/api/requirement-nodes/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_nodes_retrieve",
@@ -3753,7 +3753,7 @@ OPERATIONS = [
         "action": "api_requirement_nodes_retrieve",
         "http": "GET",
         "path": "/api/requirement-nodes/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_nodes_update",
@@ -3762,7 +3762,7 @@ OPERATIONS = [
         "action": "api_requirement_nodes_update",
         "http": "PUT",
         "path": "/api/requirement-nodes/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_nodes_partial_update",
@@ -3771,7 +3771,7 @@ OPERATIONS = [
         "action": "api_requirement_nodes_partial_update",
         "http": "PATCH",
         "path": "/api/requirement-nodes/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_nodes_destroy",
@@ -3780,7 +3780,7 @@ OPERATIONS = [
         "action": "api_requirement_nodes_delete",
         "http": "DELETE",
         "path": "/api/requirement-nodes/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_nodes_cascade_info_retrieve",
@@ -3789,7 +3789,7 @@ OPERATIONS = [
         "action": "api_requirement_nodes_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/requirement-nodes/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_nodes_inspect_requirement_retrieve",
@@ -3798,7 +3798,7 @@ OPERATIONS = [
         "action": "api_requirement_nodes_inspect_requirement_retrieve",
         "http": "GET",
         "path": "/api/requirement-nodes/{id}/inspect_requirement/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_nodes_object_retrieve",
@@ -3807,7 +3807,7 @@ OPERATIONS = [
         "action": "api_requirement_nodes_object_retrieve",
         "http": "GET",
         "path": "/api/requirement-nodes/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_nodes_serve_image_retrieve",
@@ -3816,7 +3816,7 @@ OPERATIONS = [
         "action": "api_requirement_nodes_serve_image_retrieve",
         "http": "GET",
         "path": "/api/requirement-nodes/{id}/serve-image/{attachment_id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_nodes_upload_image_create",
@@ -3825,7 +3825,7 @@ OPERATIONS = [
         "action": "api_requirement_nodes_upload_image_create",
         "http": "POST",
         "path": "/api/requirement-nodes/{id}/upload-image/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_requirement_nodes_batch_action_create",
@@ -3834,7 +3834,7 @@ OPERATIONS = [
         "action": "api_requirement_nodes_batch_action_create",
         "http": "POST",
         "path": "/api/requirement-nodes/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_hypotheses_list",
@@ -3843,7 +3843,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_hypotheses_list",
         "http": "GET",
         "path": "/api/crq/quantitative-risk-hypotheses/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_crq_quantitative_risk_hypotheses_create",
@@ -3852,7 +3852,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_hypotheses_create",
         "http": "POST",
         "path": "/api/crq/quantitative-risk-hypotheses/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_hypotheses_retrieve",
@@ -3861,7 +3861,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_hypotheses_retrieve",
         "http": "GET",
         "path": "/api/crq/quantitative-risk-hypotheses/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_hypotheses_update",
@@ -3870,7 +3870,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_hypotheses_update",
         "http": "PUT",
         "path": "/api/crq/quantitative-risk-hypotheses/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_hypotheses_partial_update",
@@ -3879,7 +3879,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_hypotheses_partial_update",
         "http": "PATCH",
         "path": "/api/crq/quantitative-risk-hypotheses/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_hypotheses_destroy",
@@ -3888,7 +3888,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_hypotheses_delete",
         "http": "DELETE",
         "path": "/api/crq/quantitative-risk-hypotheses/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_hypotheses_cascade_info_retrieve",
@@ -3897,7 +3897,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_hypotheses_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/crq/quantitative-risk-hypotheses/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_hypotheses_lec_retrieve",
@@ -3906,7 +3906,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_hypotheses_lec_retrieve",
         "http": "GET",
         "path": "/api/crq/quantitative-risk-hypotheses/{id}/lec/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_hypotheses_object_retrieve",
@@ -3915,7 +3915,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_hypotheses_object_retrieve",
         "http": "GET",
         "path": "/api/crq/quantitative-risk-hypotheses/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_hypotheses_run_simulation_retrieve",
@@ -3924,7 +3924,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_hypotheses_run_simulation_retrieve",
         "http": "GET",
         "path": "/api/crq/quantitative-risk-hypotheses/{id}/run-simulation/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_hypotheses_batch_action_create",
@@ -3933,7 +3933,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_hypotheses_batch_action_create",
         "http": "POST",
         "path": "/api/crq/quantitative-risk-hypotheses/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_hypotheses_default_ref_id_retrieve",
@@ -3942,7 +3942,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_hypotheses_default_ref_id_retrieve",
         "http": "GET",
         "path": "/api/crq/quantitative-risk-hypotheses/default_ref_id/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_hypotheses_risk_stage_retrieve",
@@ -3951,7 +3951,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_hypotheses_risk_stage_retrieve",
         "http": "GET",
         "path": "/api/crq/quantitative-risk-hypotheses/risk_stage/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_scenarios_list",
@@ -3960,7 +3960,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_scenarios_list",
         "http": "GET",
         "path": "/api/crq/quantitative-risk-scenarios/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_crq_quantitative_risk_scenarios_create",
@@ -3969,7 +3969,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_scenarios_create",
         "http": "POST",
         "path": "/api/crq/quantitative-risk-scenarios/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_scenarios_retrieve",
@@ -3978,7 +3978,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_scenarios_retrieve",
         "http": "GET",
         "path": "/api/crq/quantitative-risk-scenarios/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_scenarios_update",
@@ -3987,7 +3987,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_scenarios_update",
         "http": "PUT",
         "path": "/api/crq/quantitative-risk-scenarios/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_scenarios_partial_update",
@@ -3996,7 +3996,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_scenarios_partial_update",
         "http": "PATCH",
         "path": "/api/crq/quantitative-risk-scenarios/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_scenarios_destroy",
@@ -4005,7 +4005,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_scenarios_delete",
         "http": "DELETE",
         "path": "/api/crq/quantitative-risk-scenarios/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_scenarios_cascade_info_retrieve",
@@ -4014,7 +4014,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_scenarios_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/crq/quantitative-risk-scenarios/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_scenarios_lec_retrieve",
@@ -4023,7 +4023,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_scenarios_lec_retrieve",
         "http": "GET",
         "path": "/api/crq/quantitative-risk-scenarios/{id}/lec/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_scenarios_object_retrieve",
@@ -4032,7 +4032,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_scenarios_object_retrieve",
         "http": "GET",
         "path": "/api/crq/quantitative-risk-scenarios/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_scenarios_batch_action_create",
@@ -4041,7 +4041,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_scenarios_batch_action_create",
         "http": "POST",
         "path": "/api/crq/quantitative-risk-scenarios/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_scenarios_default_ref_id_retrieve",
@@ -4050,7 +4050,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_scenarios_default_ref_id_retrieve",
         "http": "GET",
         "path": "/api/crq/quantitative-risk-scenarios/default_ref_id/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_scenarios_priority_retrieve",
@@ -4059,7 +4059,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_scenarios_priority_retrieve",
         "http": "GET",
         "path": "/api/crq/quantitative-risk-scenarios/priority/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_scenarios_status_retrieve",
@@ -4068,7 +4068,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_scenarios_status_retrieve",
         "http": "GET",
         "path": "/api/crq/quantitative-risk-scenarios/status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_studies_list",
@@ -4077,7 +4077,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_studies_list",
         "http": "GET",
         "path": "/api/crq/quantitative-risk-studies/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_crq_quantitative_risk_studies_create",
@@ -4086,7 +4086,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_studies_create",
         "http": "POST",
         "path": "/api/crq/quantitative-risk-studies/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_studies_retrieve",
@@ -4095,7 +4095,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_studies_retrieve",
         "http": "GET",
         "path": "/api/crq/quantitative-risk-studies/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_studies_update",
@@ -4104,7 +4104,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_studies_update",
         "http": "PUT",
         "path": "/api/crq/quantitative-risk-studies/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_studies_partial_update",
@@ -4113,7 +4113,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_studies_partial_update",
         "http": "PATCH",
         "path": "/api/crq/quantitative-risk-studies/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_studies_destroy",
@@ -4122,7 +4122,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_studies_delete",
         "http": "DELETE",
         "path": "/api/crq/quantitative-risk-studies/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_studies_action_plan_list",
@@ -4131,7 +4131,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_studies_action_plan_list",
         "http": "GET",
         "path": "/api/crq/quantitative-risk-studies/{id}/action-plan/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_crq_quantitative_risk_studies_action_plan_budget_overview_list",
@@ -4140,7 +4140,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_studies_action_plan_budget_overview_list",
         "http": "GET",
         "path": "/api/crq/quantitative-risk-studies/{id}/action-plan/budget-overview/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_crq_quantitative_risk_studies_ale_comparison_retrieve",
@@ -4149,7 +4149,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_studies_ale_comparison_retrieve",
         "http": "GET",
         "path": "/api/crq/quantitative-risk-studies/{id}/ale-comparison/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_studies_cascade_info_retrieve",
@@ -4158,7 +4158,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_studies_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/crq/quantitative-risk-studies/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_studies_combined_ale_retrieve",
@@ -4167,7 +4167,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_studies_combined_ale_retrieve",
         "http": "GET",
         "path": "/api/crq/quantitative-risk-studies/{id}/combined-ale/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_studies_combined_lec_retrieve",
@@ -4176,7 +4176,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_studies_combined_lec_retrieve",
         "http": "GET",
         "path": "/api/crq/quantitative-risk-studies/{id}/combined-lec/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_studies_executive_summary_retrieve",
@@ -4185,7 +4185,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_studies_executive_summary_retrieve",
         "http": "GET",
         "path": "/api/crq/quantitative-risk-studies/{id}/executive-summary/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_studies_key_metrics_retrieve",
@@ -4194,7 +4194,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_studies_key_metrics_retrieve",
         "http": "GET",
         "path": "/api/crq/quantitative-risk-studies/{id}/key-metrics/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_studies_object_retrieve",
@@ -4203,7 +4203,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_studies_object_retrieve",
         "http": "GET",
         "path": "/api/crq/quantitative-risk-studies/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_studies_retrigger_all_simulations_create",
@@ -4212,7 +4212,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_studies_retrigger_all_simulations_create",
         "http": "POST",
         "path": "/api/crq/quantitative-risk-studies/{id}/retrigger-all-simulations/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_studies_batch_action_create",
@@ -4221,7 +4221,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_studies_batch_action_create",
         "http": "POST",
         "path": "/api/crq/quantitative-risk-studies/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_studies_distribution_model_retrieve",
@@ -4230,7 +4230,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_studies_distribution_model_retrieve",
         "http": "GET",
         "path": "/api/crq/quantitative-risk-studies/distribution_model/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_crq_quantitative_risk_studies_status_retrieve",
@@ -4239,7 +4239,7 @@ OPERATIONS = [
         "action": "api_crq_quantitative_risk_studies_status_retrieve",
         "http": "GET",
         "path": "/api/crq/quantitative-risk-studies/status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_attack_paths_list",
@@ -4248,7 +4248,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_attack_paths_list",
         "http": "GET",
         "path": "/api/ebios-rm/attack-paths/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_ebios_rm_attack_paths_create",
@@ -4257,7 +4257,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_attack_paths_create",
         "http": "POST",
         "path": "/api/ebios-rm/attack-paths/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_attack_paths_retrieve",
@@ -4266,7 +4266,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_attack_paths_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/attack-paths/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_attack_paths_update",
@@ -4275,7 +4275,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_attack_paths_update",
         "http": "PUT",
         "path": "/api/ebios-rm/attack-paths/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_attack_paths_partial_update",
@@ -4284,7 +4284,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_attack_paths_partial_update",
         "http": "PATCH",
         "path": "/api/ebios-rm/attack-paths/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_attack_paths_destroy",
@@ -4293,7 +4293,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_attack_paths_delete",
         "http": "DELETE",
         "path": "/api/ebios-rm/attack-paths/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_attack_paths_cascade_info_retrieve",
@@ -4302,7 +4302,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_attack_paths_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/attack-paths/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_attack_paths_object_retrieve",
@@ -4311,7 +4311,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_attack_paths_object_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/attack-paths/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_attack_paths_batch_action_create",
@@ -4320,7 +4320,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_attack_paths_batch_action_create",
         "http": "POST",
         "path": "/api/ebios-rm/attack-paths/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_elementary_actions_list",
@@ -4329,7 +4329,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_elementary_actions_list",
         "http": "GET",
         "path": "/api/ebios-rm/elementary-actions/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_ebios_rm_elementary_actions_create",
@@ -4338,7 +4338,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_elementary_actions_create",
         "http": "POST",
         "path": "/api/ebios-rm/elementary-actions/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_elementary_actions_retrieve",
@@ -4347,7 +4347,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_elementary_actions_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/elementary-actions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_elementary_actions_update",
@@ -4356,7 +4356,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_elementary_actions_update",
         "http": "PUT",
         "path": "/api/ebios-rm/elementary-actions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_elementary_actions_partial_update",
@@ -4365,7 +4365,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_elementary_actions_partial_update",
         "http": "PATCH",
         "path": "/api/ebios-rm/elementary-actions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_elementary_actions_destroy",
@@ -4374,7 +4374,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_elementary_actions_delete",
         "http": "DELETE",
         "path": "/api/ebios-rm/elementary-actions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_elementary_actions_cascade_info_retrieve",
@@ -4383,7 +4383,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_elementary_actions_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/elementary-actions/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_elementary_actions_object_retrieve",
@@ -4392,7 +4392,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_elementary_actions_object_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/elementary-actions/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_elementary_actions_attack_stage_retrieve",
@@ -4401,7 +4401,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_elementary_actions_attack_stage_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/elementary-actions/attack_stage/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_elementary_actions_batch_action_create",
@@ -4410,7 +4410,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_elementary_actions_batch_action_create",
         "http": "POST",
         "path": "/api/ebios-rm/elementary-actions/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_elementary_actions_icon_retrieve",
@@ -4419,7 +4419,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_elementary_actions_icon_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/elementary-actions/icon/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_feared_events_list",
@@ -4428,7 +4428,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_feared_events_list",
         "http": "GET",
         "path": "/api/ebios-rm/feared-events/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_ebios_rm_feared_events_create",
@@ -4437,7 +4437,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_feared_events_create",
         "http": "POST",
         "path": "/api/ebios-rm/feared-events/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_feared_events_retrieve",
@@ -4446,7 +4446,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_feared_events_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/feared-events/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_feared_events_update",
@@ -4455,7 +4455,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_feared_events_update",
         "http": "PUT",
         "path": "/api/ebios-rm/feared-events/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_feared_events_partial_update",
@@ -4464,7 +4464,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_feared_events_partial_update",
         "http": "PATCH",
         "path": "/api/ebios-rm/feared-events/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_feared_events_destroy",
@@ -4473,7 +4473,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_feared_events_delete",
         "http": "DELETE",
         "path": "/api/ebios-rm/feared-events/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_feared_events_cascade_info_retrieve",
@@ -4482,7 +4482,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_feared_events_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/feared-events/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_feared_events_gravity_retrieve",
@@ -4491,7 +4491,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_feared_events_gravity_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/feared-events/{id}/gravity/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_feared_events_object_retrieve",
@@ -4500,7 +4500,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_feared_events_object_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/feared-events/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_feared_events_risk_matrix_retrieve",
@@ -4509,7 +4509,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_feared_events_risk_matrix_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/feared-events/{id}/risk-matrix/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_feared_events_batch_action_create",
@@ -4518,7 +4518,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_feared_events_batch_action_create",
         "http": "POST",
         "path": "/api/ebios-rm/feared-events/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_feared_events_batch_create_create",
@@ -4527,7 +4527,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_feared_events_batch_create_create",
         "http": "POST",
         "path": "/api/ebios-rm/feared-events/batch-create/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_kill_chains_list",
@@ -4536,7 +4536,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_kill_chains_list",
         "http": "GET",
         "path": "/api/ebios-rm/kill-chains/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_ebios_rm_kill_chains_create",
@@ -4545,7 +4545,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_kill_chains_create",
         "http": "POST",
         "path": "/api/ebios-rm/kill-chains/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_kill_chains_retrieve",
@@ -4554,7 +4554,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_kill_chains_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/kill-chains/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_kill_chains_update",
@@ -4563,7 +4563,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_kill_chains_update",
         "http": "PUT",
         "path": "/api/ebios-rm/kill-chains/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_kill_chains_partial_update",
@@ -4572,7 +4572,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_kill_chains_partial_update",
         "http": "PATCH",
         "path": "/api/ebios-rm/kill-chains/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_kill_chains_destroy",
@@ -4581,7 +4581,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_kill_chains_delete",
         "http": "DELETE",
         "path": "/api/ebios-rm/kill-chains/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_kill_chains_cascade_info_retrieve",
@@ -4590,7 +4590,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_kill_chains_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/kill-chains/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_kill_chains_object_retrieve",
@@ -4599,7 +4599,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_kill_chains_object_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/kill-chains/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_kill_chains_batch_action_create",
@@ -4608,7 +4608,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_kill_chains_batch_action_create",
         "http": "POST",
         "path": "/api/ebios-rm/kill-chains/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_kill_chains_logic_operator_retrieve",
@@ -4617,7 +4617,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_kill_chains_logic_operator_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/kill-chains/logic_operator/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_operating_modes_list",
@@ -4626,7 +4626,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_operating_modes_list",
         "http": "GET",
         "path": "/api/ebios-rm/operating-modes/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_ebios_rm_operating_modes_create",
@@ -4635,7 +4635,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_operating_modes_create",
         "http": "POST",
         "path": "/api/ebios-rm/operating-modes/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_operating_modes_retrieve",
@@ -4644,7 +4644,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_operating_modes_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/operating-modes/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_operating_modes_update",
@@ -4653,7 +4653,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_operating_modes_update",
         "http": "PUT",
         "path": "/api/ebios-rm/operating-modes/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_operating_modes_partial_update",
@@ -4662,7 +4662,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_operating_modes_partial_update",
         "http": "PATCH",
         "path": "/api/ebios-rm/operating-modes/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_operating_modes_destroy",
@@ -4671,7 +4671,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_operating_modes_delete",
         "http": "DELETE",
         "path": "/api/ebios-rm/operating-modes/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_operating_modes_build_graph_retrieve",
@@ -4680,7 +4680,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_operating_modes_build_graph_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/operating-modes/{id}/build_graph/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_operating_modes_cascade_info_retrieve",
@@ -4689,7 +4689,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_operating_modes_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/operating-modes/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_operating_modes_likelihood_retrieve",
@@ -4698,7 +4698,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_operating_modes_likelihood_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/operating-modes/{id}/likelihood/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_operating_modes_object_retrieve",
@@ -4707,7 +4707,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_operating_modes_object_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/operating-modes/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_operating_modes_save_graph_create",
@@ -4716,7 +4716,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_operating_modes_save_graph_create",
         "http": "POST",
         "path": "/api/ebios-rm/operating-modes/{id}/save_graph/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_operating_modes_batch_action_create",
@@ -4725,7 +4725,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_operating_modes_batch_action_create",
         "http": "POST",
         "path": "/api/ebios-rm/operating-modes/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_operating_modes_default_ref_id_retrieve",
@@ -4734,7 +4734,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_operating_modes_default_ref_id_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/operating-modes/default_ref_id/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_operational_scenarios_list",
@@ -4743,7 +4743,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_operational_scenarios_list",
         "http": "GET",
         "path": "/api/ebios-rm/operational-scenarios/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_ebios_rm_operational_scenarios_create",
@@ -4752,7 +4752,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_operational_scenarios_create",
         "http": "POST",
         "path": "/api/ebios-rm/operational-scenarios/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_operational_scenarios_retrieve",
@@ -4761,7 +4761,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_operational_scenarios_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/operational-scenarios/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_operational_scenarios_update",
@@ -4770,7 +4770,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_operational_scenarios_update",
         "http": "PUT",
         "path": "/api/ebios-rm/operational-scenarios/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_operational_scenarios_partial_update",
@@ -4779,7 +4779,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_operational_scenarios_partial_update",
         "http": "PATCH",
         "path": "/api/ebios-rm/operational-scenarios/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_operational_scenarios_destroy",
@@ -4788,7 +4788,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_operational_scenarios_delete",
         "http": "DELETE",
         "path": "/api/ebios-rm/operational-scenarios/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_operational_scenarios_cascade_info_retrieve",
@@ -4797,7 +4797,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_operational_scenarios_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/operational-scenarios/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_operational_scenarios_likelihood_retrieve",
@@ -4806,7 +4806,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_operational_scenarios_likelihood_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/operational-scenarios/{id}/likelihood/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_operational_scenarios_object_retrieve",
@@ -4815,7 +4815,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_operational_scenarios_object_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/operational-scenarios/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_operational_scenarios_risk_matrix_retrieve",
@@ -4824,7 +4824,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_operational_scenarios_risk_matrix_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/operational-scenarios/{id}/risk-matrix/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_operational_scenarios_batch_action_create",
@@ -4833,7 +4833,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_operational_scenarios_batch_action_create",
         "http": "POST",
         "path": "/api/ebios-rm/operational-scenarios/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_ro_to_list",
@@ -4842,7 +4842,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_ro_to_list",
         "http": "GET",
         "path": "/api/ebios-rm/ro-to/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_ebios_rm_ro_to_create",
@@ -4851,7 +4851,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_ro_to_create",
         "http": "POST",
         "path": "/api/ebios-rm/ro-to/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_ro_to_retrieve",
@@ -4860,7 +4860,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_ro_to_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/ro-to/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_ro_to_update",
@@ -4869,7 +4869,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_ro_to_update",
         "http": "PUT",
         "path": "/api/ebios-rm/ro-to/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_ro_to_partial_update",
@@ -4878,7 +4878,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_ro_to_partial_update",
         "http": "PATCH",
         "path": "/api/ebios-rm/ro-to/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_ro_to_destroy",
@@ -4887,7 +4887,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_ro_to_delete",
         "http": "DELETE",
         "path": "/api/ebios-rm/ro-to/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_ro_to_cascade_info_retrieve",
@@ -4896,7 +4896,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_ro_to_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/ro-to/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_ro_to_object_retrieve",
@@ -4905,7 +4905,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_ro_to_object_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/ro-to/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_ro_to_activity_retrieve",
@@ -4914,7 +4914,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_ro_to_activity_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/ro-to/activity/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_ro_to_batch_action_create",
@@ -4923,7 +4923,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_ro_to_batch_action_create",
         "http": "POST",
         "path": "/api/ebios-rm/ro-to/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_ro_to_motivation_retrieve",
@@ -4932,7 +4932,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_ro_to_motivation_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/ro-to/motivation/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_ro_to_pertinence_retrieve",
@@ -4941,7 +4941,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_ro_to_pertinence_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/ro-to/pertinence/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_ro_to_resources_retrieve",
@@ -4950,7 +4950,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_ro_to_resources_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/ro-to/resources/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_stakeholders_list",
@@ -4959,7 +4959,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_stakeholders_list",
         "http": "GET",
         "path": "/api/ebios-rm/stakeholders/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_ebios_rm_stakeholders_create",
@@ -4968,7 +4968,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_stakeholders_create",
         "http": "POST",
         "path": "/api/ebios-rm/stakeholders/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_stakeholders_retrieve",
@@ -4977,7 +4977,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_stakeholders_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/stakeholders/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_stakeholders_update",
@@ -4986,7 +4986,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_stakeholders_update",
         "http": "PUT",
         "path": "/api/ebios-rm/stakeholders/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_stakeholders_partial_update",
@@ -4995,7 +4995,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_stakeholders_partial_update",
         "http": "PATCH",
         "path": "/api/ebios-rm/stakeholders/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_stakeholders_destroy",
@@ -5004,7 +5004,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_stakeholders_delete",
         "http": "DELETE",
         "path": "/api/ebios-rm/stakeholders/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_stakeholders_cascade_info_retrieve",
@@ -5013,7 +5013,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_stakeholders_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/stakeholders/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_stakeholders_object_retrieve",
@@ -5022,7 +5022,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_stakeholders_object_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/stakeholders/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_stakeholders_batch_action_create",
@@ -5031,7 +5031,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_stakeholders_batch_action_create",
         "http": "POST",
         "path": "/api/ebios-rm/stakeholders/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_stakeholders_category_retrieve",
@@ -5040,7 +5040,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_stakeholders_category_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/stakeholders/category/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_stakeholders_chart_data_retrieve",
@@ -5049,7 +5049,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_stakeholders_chart_data_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/stakeholders/chart_data/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_strategic_scenarios_list",
@@ -5058,7 +5058,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_strategic_scenarios_list",
         "http": "GET",
         "path": "/api/ebios-rm/strategic-scenarios/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_ebios_rm_strategic_scenarios_create",
@@ -5067,7 +5067,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_strategic_scenarios_create",
         "http": "POST",
         "path": "/api/ebios-rm/strategic-scenarios/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_strategic_scenarios_retrieve",
@@ -5076,7 +5076,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_strategic_scenarios_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/strategic-scenarios/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_strategic_scenarios_update",
@@ -5085,7 +5085,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_strategic_scenarios_update",
         "http": "PUT",
         "path": "/api/ebios-rm/strategic-scenarios/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_strategic_scenarios_partial_update",
@@ -5094,7 +5094,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_strategic_scenarios_partial_update",
         "http": "PATCH",
         "path": "/api/ebios-rm/strategic-scenarios/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_strategic_scenarios_destroy",
@@ -5103,7 +5103,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_strategic_scenarios_delete",
         "http": "DELETE",
         "path": "/api/ebios-rm/strategic-scenarios/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_strategic_scenarios_cascade_info_retrieve",
@@ -5112,7 +5112,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_strategic_scenarios_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/strategic-scenarios/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_strategic_scenarios_object_retrieve",
@@ -5121,7 +5121,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_strategic_scenarios_object_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/strategic-scenarios/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_strategic_scenarios_batch_action_create",
@@ -5130,7 +5130,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_strategic_scenarios_batch_action_create",
         "http": "POST",
         "path": "/api/ebios-rm/strategic-scenarios/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_studies_list",
@@ -5139,7 +5139,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_studies_list",
         "http": "GET",
         "path": "/api/ebios-rm/studies/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_ebios_rm_studies_create",
@@ -5148,7 +5148,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_studies_create",
         "http": "POST",
         "path": "/api/ebios-rm/studies/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_studies_retrieve",
@@ -5157,7 +5157,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_studies_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/studies/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_studies_update",
@@ -5166,7 +5166,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_studies_update",
         "http": "PUT",
         "path": "/api/ebios-rm/studies/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_studies_partial_update",
@@ -5175,7 +5175,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_studies_partial_update",
         "http": "PATCH",
         "path": "/api/ebios-rm/studies/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_studies_destroy",
@@ -5184,7 +5184,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_studies_delete",
         "http": "DELETE",
         "path": "/api/ebios-rm/studies/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_studies_cascade_info_retrieve",
@@ -5193,7 +5193,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_studies_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/studies/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_studies_ecosystem_chart_data_retrieve",
@@ -5202,7 +5202,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_studies_ecosystem_chart_data_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/studies/{id}/ecosystem_chart_data/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_studies_ecosystem_circular_chart_data_retrieve",
@@ -5211,7 +5211,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_studies_ecosystem_circular_chart_data_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/studies/{id}/ecosystem_circular_chart_data/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_studies_export_xlsx_retrieve",
@@ -5220,7 +5220,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_studies_export_xlsx_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/studies/{id}/export-xlsx/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_studies_gravity_retrieve",
@@ -5229,7 +5229,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_studies_gravity_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/studies/{id}/gravity/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_studies_likelihood_retrieve",
@@ -5238,7 +5238,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_studies_likelihood_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/studies/{id}/likelihood/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_studies_object_retrieve",
@@ -5247,7 +5247,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_studies_object_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/studies/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_studies_report_data_retrieve",
@@ -5256,7 +5256,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_studies_report_data_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/studies/{id}/report-data/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_studies_risk_matrix_retrieve",
@@ -5265,7 +5265,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_studies_risk_matrix_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/studies/{id}/risk-matrix/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_studies_visual_analysis_retrieve",
@@ -5274,7 +5274,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_studies_visual_analysis_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/studies/{id}/visual_analysis/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_studies_workshop_step_partial_update",
@@ -5283,7 +5283,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_studies_workshop_step_partial_update",
         "http": "PATCH",
         "path": "/api/ebios-rm/studies/{id}/workshop/{workshop}/step/{step}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_studies_batch_action_create",
@@ -5292,7 +5292,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_studies_batch_action_create",
         "http": "POST",
         "path": "/api/ebios-rm/studies/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_studies_quotation_method_retrieve",
@@ -5301,7 +5301,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_studies_quotation_method_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/studies/quotation_method/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_ebios_rm_studies_status_retrieve",
@@ -5310,7 +5310,7 @@ OPERATIONS = [
         "action": "api_ebios_rm_studies_status_retrieve",
         "http": "GET",
         "path": "/api/ebios-rm/studies/status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_document_attachments_retrieve",
@@ -5319,7 +5319,7 @@ OPERATIONS = [
         "action": "api_document_attachments_retrieve",
         "http": "GET",
         "path": "/api/document-attachments/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_document_attachments_create",
@@ -5328,7 +5328,7 @@ OPERATIONS = [
         "action": "api_document_attachments_create",
         "http": "POST",
         "path": "/api/document-attachments/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_document_attachments_retrieve_2",
@@ -5337,7 +5337,7 @@ OPERATIONS = [
         "action": "api_document_attachments_retrieve_2",
         "http": "GET",
         "path": "/api/document-attachments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_document_attachments_update",
@@ -5346,7 +5346,7 @@ OPERATIONS = [
         "action": "api_document_attachments_update",
         "http": "PUT",
         "path": "/api/document-attachments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_document_attachments_partial_update",
@@ -5355,7 +5355,7 @@ OPERATIONS = [
         "action": "api_document_attachments_partial_update",
         "http": "PATCH",
         "path": "/api/document-attachments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_document_attachments_destroy",
@@ -5364,7 +5364,7 @@ OPERATIONS = [
         "action": "api_document_attachments_delete",
         "http": "DELETE",
         "path": "/api/document-attachments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_document_attachments_cascade_info_retrieve",
@@ -5373,7 +5373,7 @@ OPERATIONS = [
         "action": "api_document_attachments_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/document-attachments/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_document_attachments_file_retrieve",
@@ -5382,7 +5382,7 @@ OPERATIONS = [
         "action": "api_document_attachments_file_retrieve",
         "http": "GET",
         "path": "/api/document-attachments/{id}/file/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_document_attachments_object_retrieve",
@@ -5391,7 +5391,7 @@ OPERATIONS = [
         "action": "api_document_attachments_object_retrieve",
         "http": "GET",
         "path": "/api/document-attachments/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_document_attachments_batch_action_create",
@@ -5400,7 +5400,7 @@ OPERATIONS = [
         "action": "api_document_attachments_batch_action_create",
         "http": "POST",
         "path": "/api/document-attachments/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_document_revisions_list",
@@ -5409,7 +5409,7 @@ OPERATIONS = [
         "action": "api_document_revisions_list",
         "http": "GET",
         "path": "/api/document-revisions/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_document_revisions_create",
@@ -5418,7 +5418,7 @@ OPERATIONS = [
         "action": "api_document_revisions_create",
         "http": "POST",
         "path": "/api/document-revisions/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_document_revisions_retrieve",
@@ -5427,7 +5427,7 @@ OPERATIONS = [
         "action": "api_document_revisions_retrieve",
         "http": "GET",
         "path": "/api/document-revisions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_document_revisions_update",
@@ -5436,7 +5436,7 @@ OPERATIONS = [
         "action": "api_document_revisions_update",
         "http": "PUT",
         "path": "/api/document-revisions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_document_revisions_partial_update",
@@ -5445,7 +5445,7 @@ OPERATIONS = [
         "action": "api_document_revisions_partial_update",
         "http": "PATCH",
         "path": "/api/document-revisions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_document_revisions_destroy",
@@ -5454,7 +5454,7 @@ OPERATIONS = [
         "action": "api_document_revisions_delete",
         "http": "DELETE",
         "path": "/api/document-revisions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_document_revisions_approve_create",
@@ -5463,7 +5463,7 @@ OPERATIONS = [
         "action": "api_document_revisions_approve_create",
         "http": "POST",
         "path": "/api/document-revisions/{id}/approve/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_document_revisions_cascade_info_retrieve",
@@ -5472,7 +5472,7 @@ OPERATIONS = [
         "action": "api_document_revisions_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/document-revisions/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_document_revisions_diff_retrieve",
@@ -5481,7 +5481,7 @@ OPERATIONS = [
         "action": "api_document_revisions_diff_retrieve",
         "http": "GET",
         "path": "/api/document-revisions/{id}/diff/{other_id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_document_revisions_edit_diff_retrieve",
@@ -5490,7 +5490,7 @@ OPERATIONS = [
         "action": "api_document_revisions_edit_diff_retrieve",
         "http": "GET",
         "path": "/api/document-revisions/{id}/edit-diff/{edit_a_id}/{edit_b_id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_document_revisions_edit_history_retrieve",
@@ -5499,7 +5499,7 @@ OPERATIONS = [
         "action": "api_document_revisions_edit_history_retrieve",
         "http": "GET",
         "path": "/api/document-revisions/{id}/edit-history/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_document_revisions_edit_snapshot_retrieve",
@@ -5508,7 +5508,7 @@ OPERATIONS = [
         "action": "api_document_revisions_edit_snapshot_retrieve",
         "http": "GET",
         "path": "/api/document-revisions/{id}/edit-snapshot/{edit_id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_document_revisions_editing_status_retrieve",
@@ -5517,7 +5517,7 @@ OPERATIONS = [
         "action": "api_document_revisions_editing_status_retrieve",
         "http": "GET",
         "path": "/api/document-revisions/{id}/editing-status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_document_revisions_export_pdf_retrieve",
@@ -5526,7 +5526,7 @@ OPERATIONS = [
         "action": "api_document_revisions_export_pdf_retrieve",
         "http": "GET",
         "path": "/api/document-revisions/{id}/export-pdf/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_document_revisions_object_retrieve",
@@ -5535,7 +5535,7 @@ OPERATIONS = [
         "action": "api_document_revisions_object_retrieve",
         "http": "GET",
         "path": "/api/document-revisions/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_document_revisions_publish_create",
@@ -5544,7 +5544,7 @@ OPERATIONS = [
         "action": "api_document_revisions_publish_create",
         "http": "POST",
         "path": "/api/document-revisions/{id}/publish/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_document_revisions_request_changes_create",
@@ -5553,7 +5553,7 @@ OPERATIONS = [
         "action": "api_document_revisions_request_changes_create",
         "http": "POST",
         "path": "/api/document-revisions/{id}/request-changes/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_document_revisions_start_editing_create",
@@ -5562,7 +5562,7 @@ OPERATIONS = [
         "action": "api_document_revisions_start_editing_create",
         "http": "POST",
         "path": "/api/document-revisions/{id}/start-editing/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_document_revisions_stop_editing_create",
@@ -5571,7 +5571,7 @@ OPERATIONS = [
         "action": "api_document_revisions_stop_editing_create",
         "http": "POST",
         "path": "/api/document-revisions/{id}/stop-editing/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_document_revisions_submit_for_review_create",
@@ -5580,7 +5580,7 @@ OPERATIONS = [
         "action": "api_document_revisions_submit_for_review_create",
         "http": "POST",
         "path": "/api/document-revisions/{id}/submit-for-review/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_document_revisions_take_over_editing_create",
@@ -5589,7 +5589,7 @@ OPERATIONS = [
         "action": "api_document_revisions_take_over_editing_create",
         "http": "POST",
         "path": "/api/document-revisions/{id}/take-over-editing/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_document_revisions_batch_action_create",
@@ -5598,7 +5598,7 @@ OPERATIONS = [
         "action": "api_document_revisions_batch_action_create",
         "http": "POST",
         "path": "/api/document-revisions/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_document_revisions_status_retrieve",
@@ -5607,7 +5607,7 @@ OPERATIONS = [
         "action": "api_document_revisions_status_retrieve",
         "http": "GET",
         "path": "/api/document-revisions/status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_evidence_revisions_list",
@@ -5616,7 +5616,7 @@ OPERATIONS = [
         "action": "api_evidence_revisions_list",
         "http": "GET",
         "path": "/api/evidence-revisions/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_evidence_revisions_create",
@@ -5625,7 +5625,7 @@ OPERATIONS = [
         "action": "api_evidence_revisions_create",
         "http": "POST",
         "path": "/api/evidence-revisions/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_evidence_revisions_retrieve",
@@ -5634,7 +5634,7 @@ OPERATIONS = [
         "action": "api_evidence_revisions_retrieve",
         "http": "GET",
         "path": "/api/evidence-revisions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_evidence_revisions_update",
@@ -5643,7 +5643,7 @@ OPERATIONS = [
         "action": "api_evidence_revisions_update",
         "http": "PUT",
         "path": "/api/evidence-revisions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_evidence_revisions_partial_update",
@@ -5652,7 +5652,7 @@ OPERATIONS = [
         "action": "api_evidence_revisions_partial_update",
         "http": "PATCH",
         "path": "/api/evidence-revisions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_evidence_revisions_destroy",
@@ -5661,7 +5661,7 @@ OPERATIONS = [
         "action": "api_evidence_revisions_delete",
         "http": "DELETE",
         "path": "/api/evidence-revisions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_evidence_revisions_attachment_retrieve",
@@ -5670,7 +5670,7 @@ OPERATIONS = [
         "action": "api_evidence_revisions_attachment_retrieve",
         "http": "GET",
         "path": "/api/evidence-revisions/{id}/attachment/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_evidence_revisions_cascade_info_retrieve",
@@ -5679,7 +5679,7 @@ OPERATIONS = [
         "action": "api_evidence_revisions_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/evidence-revisions/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_evidence_revisions_delete_attachment_create",
@@ -5688,7 +5688,7 @@ OPERATIONS = [
         "action": "api_evidence_revisions_delete_attachment_create",
         "http": "POST",
         "path": "/api/evidence-revisions/{id}/delete_attachment/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_evidence_revisions_object_retrieve",
@@ -5697,7 +5697,7 @@ OPERATIONS = [
         "action": "api_evidence_revisions_object_retrieve",
         "http": "GET",
         "path": "/api/evidence-revisions/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_evidence_revisions_upload_create",
@@ -5706,7 +5706,7 @@ OPERATIONS = [
         "action": "api_evidence_revisions_upload_create",
         "http": "POST",
         "path": "/api/evidence-revisions/{id}/upload/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_evidence_revisions_batch_action_create",
@@ -5715,7 +5715,7 @@ OPERATIONS = [
         "action": "api_evidence_revisions_batch_action_create",
         "http": "POST",
         "path": "/api/evidence-revisions/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_evidences_list",
@@ -5724,7 +5724,7 @@ OPERATIONS = [
         "action": "api_evidences_list",
         "http": "GET",
         "path": "/api/evidences/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_evidences_create",
@@ -5733,7 +5733,7 @@ OPERATIONS = [
         "action": "api_evidences_create",
         "http": "POST",
         "path": "/api/evidences/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_evidences_retrieve",
@@ -5742,7 +5742,7 @@ OPERATIONS = [
         "action": "api_evidences_retrieve",
         "http": "GET",
         "path": "/api/evidences/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_evidences_update",
@@ -5751,7 +5751,7 @@ OPERATIONS = [
         "action": "api_evidences_update",
         "http": "PUT",
         "path": "/api/evidences/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_evidences_partial_update",
@@ -5760,7 +5760,7 @@ OPERATIONS = [
         "action": "api_evidences_partial_update",
         "http": "PATCH",
         "path": "/api/evidences/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_evidences_destroy",
@@ -5769,7 +5769,7 @@ OPERATIONS = [
         "action": "api_evidences_delete",
         "http": "DELETE",
         "path": "/api/evidences/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_evidences_attachment_retrieve",
@@ -5778,7 +5778,7 @@ OPERATIONS = [
         "action": "api_evidences_attachment_retrieve",
         "http": "GET",
         "path": "/api/evidences/{id}/attachment/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_evidences_cascade_info_retrieve",
@@ -5787,7 +5787,7 @@ OPERATIONS = [
         "action": "api_evidences_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/evidences/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_evidences_object_retrieve",
@@ -5796,7 +5796,7 @@ OPERATIONS = [
         "action": "api_evidences_object_retrieve",
         "http": "GET",
         "path": "/api/evidences/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_evidences_upload_create",
@@ -5805,7 +5805,7 @@ OPERATIONS = [
         "action": "api_evidences_upload_create",
         "http": "POST",
         "path": "/api/evidences/{id}/upload/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_evidences_batch_action_create",
@@ -5814,7 +5814,7 @@ OPERATIONS = [
         "action": "api_evidences_batch_action_create",
         "http": "POST",
         "path": "/api/evidences/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_evidences_batch_upload_create",
@@ -5823,7 +5823,7 @@ OPERATIONS = [
         "action": "api_evidences_batch_upload_create",
         "http": "POST",
         "path": "/api/evidences/batch-upload/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_evidences_owner_retrieve",
@@ -5832,7 +5832,7 @@ OPERATIONS = [
         "action": "api_evidences_owner_retrieve",
         "http": "GET",
         "path": "/api/evidences/owner/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_evidences_status_retrieve",
@@ -5841,7 +5841,7 @@ OPERATIONS = [
         "action": "api_evidences_status_retrieve",
         "http": "GET",
         "path": "/api/evidences/status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_managed_documents_list",
@@ -5850,7 +5850,7 @@ OPERATIONS = [
         "action": "api_managed_documents_list",
         "http": "GET",
         "path": "/api/managed-documents/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_managed_documents_create",
@@ -5859,7 +5859,7 @@ OPERATIONS = [
         "action": "api_managed_documents_create",
         "http": "POST",
         "path": "/api/managed-documents/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_managed_documents_retrieve",
@@ -5868,7 +5868,7 @@ OPERATIONS = [
         "action": "api_managed_documents_retrieve",
         "http": "GET",
         "path": "/api/managed-documents/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_managed_documents_update",
@@ -5877,7 +5877,7 @@ OPERATIONS = [
         "action": "api_managed_documents_update",
         "http": "PUT",
         "path": "/api/managed-documents/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_managed_documents_partial_update",
@@ -5886,7 +5886,7 @@ OPERATIONS = [
         "action": "api_managed_documents_partial_update",
         "http": "PATCH",
         "path": "/api/managed-documents/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_managed_documents_destroy",
@@ -5895,7 +5895,7 @@ OPERATIONS = [
         "action": "api_managed_documents_delete",
         "http": "DELETE",
         "path": "/api/managed-documents/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_managed_documents_cascade_info_retrieve",
@@ -5904,7 +5904,7 @@ OPERATIONS = [
         "action": "api_managed_documents_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/managed-documents/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_managed_documents_create_new_draft_create",
@@ -5913,7 +5913,7 @@ OPERATIONS = [
         "action": "api_managed_documents_create_new_draft_create",
         "http": "POST",
         "path": "/api/managed-documents/{id}/create-new-draft/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_managed_documents_object_retrieve",
@@ -5922,7 +5922,7 @@ OPERATIONS = [
         "action": "api_managed_documents_object_retrieve",
         "http": "GET",
         "path": "/api/managed-documents/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_managed_documents_upload_image_create",
@@ -5931,7 +5931,7 @@ OPERATIONS = [
         "action": "api_managed_documents_upload_image_create",
         "http": "POST",
         "path": "/api/managed-documents/{id}/upload-image/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_managed_documents_batch_action_create",
@@ -5940,7 +5940,7 @@ OPERATIONS = [
         "action": "api_managed_documents_batch_action_create",
         "http": "POST",
         "path": "/api/managed-documents/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_managed_documents_templates_retrieve",
@@ -5949,7 +5949,7 @@ OPERATIONS = [
         "action": "api_managed_documents_templates_retrieve",
         "http": "GET",
         "path": "/api/managed-documents/templates/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_filtering_labels_list",
@@ -5958,7 +5958,7 @@ OPERATIONS = [
         "action": "api_filtering_labels_list",
         "http": "GET",
         "path": "/api/filtering-labels/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_filtering_labels_create",
@@ -5967,7 +5967,7 @@ OPERATIONS = [
         "action": "api_filtering_labels_create",
         "http": "POST",
         "path": "/api/filtering-labels/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_filtering_labels_retrieve",
@@ -5976,7 +5976,7 @@ OPERATIONS = [
         "action": "api_filtering_labels_retrieve",
         "http": "GET",
         "path": "/api/filtering-labels/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_filtering_labels_update",
@@ -5985,7 +5985,7 @@ OPERATIONS = [
         "action": "api_filtering_labels_update",
         "http": "PUT",
         "path": "/api/filtering-labels/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_filtering_labels_partial_update",
@@ -5994,7 +5994,7 @@ OPERATIONS = [
         "action": "api_filtering_labels_partial_update",
         "http": "PATCH",
         "path": "/api/filtering-labels/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_filtering_labels_destroy",
@@ -6003,7 +6003,7 @@ OPERATIONS = [
         "action": "api_filtering_labels_delete",
         "http": "DELETE",
         "path": "/api/filtering-labels/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_filtering_labels_cascade_info_retrieve",
@@ -6012,7 +6012,7 @@ OPERATIONS = [
         "action": "api_filtering_labels_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/filtering-labels/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_filtering_labels_object_retrieve",
@@ -6021,7 +6021,7 @@ OPERATIONS = [
         "action": "api_filtering_labels_object_retrieve",
         "http": "GET",
         "path": "/api/filtering-labels/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_filtering_labels_batch_action_create",
@@ -6030,7 +6030,7 @@ OPERATIONS = [
         "action": "api_filtering_labels_batch_action_create",
         "http": "POST",
         "path": "/api/filtering-labels/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_frameworks_list",
@@ -6039,7 +6039,7 @@ OPERATIONS = [
         "action": "api_frameworks_list",
         "http": "GET",
         "path": "/api/frameworks/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_frameworks_create",
@@ -6048,7 +6048,7 @@ OPERATIONS = [
         "action": "api_frameworks_create",
         "http": "POST",
         "path": "/api/frameworks/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_frameworks_retrieve",
@@ -6057,7 +6057,7 @@ OPERATIONS = [
         "action": "api_frameworks_retrieve",
         "http": "GET",
         "path": "/api/frameworks/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_frameworks_update",
@@ -6066,7 +6066,7 @@ OPERATIONS = [
         "action": "api_frameworks_update",
         "http": "PUT",
         "path": "/api/frameworks/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_frameworks_partial_update",
@@ -6075,7 +6075,7 @@ OPERATIONS = [
         "action": "api_frameworks_partial_update",
         "http": "PATCH",
         "path": "/api/frameworks/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_frameworks_destroy",
@@ -6084,7 +6084,7 @@ OPERATIONS = [
         "action": "api_frameworks_delete",
         "http": "DELETE",
         "path": "/api/frameworks/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_frameworks_cascade_info_retrieve",
@@ -6093,7 +6093,7 @@ OPERATIONS = [
         "action": "api_frameworks_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/frameworks/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_frameworks_discard_draft_create",
@@ -6102,7 +6102,7 @@ OPERATIONS = [
         "action": "api_frameworks_discard_draft_create",
         "http": "POST",
         "path": "/api/frameworks/{id}/discard-draft/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_frameworks_duplicate_create",
@@ -6111,7 +6111,7 @@ OPERATIONS = [
         "action": "api_frameworks_duplicate_create",
         "http": "POST",
         "path": "/api/frameworks/{id}/duplicate/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_frameworks_excel_template_retrieve",
@@ -6120,7 +6120,7 @@ OPERATIONS = [
         "action": "api_frameworks_excel_template_retrieve",
         "http": "GET",
         "path": "/api/frameworks/{id}/excel_template/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_frameworks_export_yaml_retrieve",
@@ -6129,7 +6129,7 @@ OPERATIONS = [
         "action": "api_frameworks_export_yaml_retrieve",
         "http": "GET",
         "path": "/api/frameworks/{id}/export-yaml/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_frameworks_mapping_stats_retrieve",
@@ -6138,7 +6138,7 @@ OPERATIONS = [
         "action": "api_frameworks_mapping_stats_retrieve",
         "http": "GET",
         "path": "/api/frameworks/{id}/mapping_stats/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_frameworks_mappings_retrieve",
@@ -6147,7 +6147,7 @@ OPERATIONS = [
         "action": "api_frameworks_mappings_retrieve",
         "http": "GET",
         "path": "/api/frameworks/{id}/mappings/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_frameworks_object_retrieve",
@@ -6156,7 +6156,7 @@ OPERATIONS = [
         "action": "api_frameworks_object_retrieve",
         "http": "GET",
         "path": "/api/frameworks/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_frameworks_publish_draft_create",
@@ -6165,7 +6165,7 @@ OPERATIONS = [
         "action": "api_frameworks_publish_draft_create",
         "http": "POST",
         "path": "/api/frameworks/{id}/publish-draft/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_frameworks_publish_draft_preview_create",
@@ -6174,7 +6174,7 @@ OPERATIONS = [
         "action": "api_frameworks_publish_draft_preview_create",
         "http": "POST",
         "path": "/api/frameworks/{id}/publish-draft-preview/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_frameworks_report_retrieve",
@@ -6183,7 +6183,7 @@ OPERATIONS = [
         "action": "api_frameworks_report_retrieve",
         "http": "GET",
         "path": "/api/frameworks/{id}/report/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_frameworks_save_draft_partial_update",
@@ -6192,7 +6192,7 @@ OPERATIONS = [
         "action": "api_frameworks_save_draft_partial_update",
         "http": "PATCH",
         "path": "/api/frameworks/{id}/save-draft/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_frameworks_serve_image_retrieve",
@@ -6201,7 +6201,7 @@ OPERATIONS = [
         "action": "api_frameworks_serve_image_retrieve",
         "http": "GET",
         "path": "/api/frameworks/{id}/serve-image/{attachment_id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_frameworks_start_editing_create",
@@ -6210,7 +6210,7 @@ OPERATIONS = [
         "action": "api_frameworks_start_editing_create",
         "http": "POST",
         "path": "/api/frameworks/{id}/start-editing/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_frameworks_tree_retrieve",
@@ -6219,7 +6219,7 @@ OPERATIONS = [
         "action": "api_frameworks_tree_retrieve",
         "http": "GET",
         "path": "/api/frameworks/{id}/tree/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_frameworks_upload_image_create",
@@ -6228,7 +6228,7 @@ OPERATIONS = [
         "action": "api_frameworks_upload_image_create",
         "http": "POST",
         "path": "/api/frameworks/{id}/upload-image/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_frameworks_batch_action_create",
@@ -6237,7 +6237,7 @@ OPERATIONS = [
         "action": "api_frameworks_batch_action_create",
         "http": "POST",
         "path": "/api/frameworks/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_frameworks_names_retrieve",
@@ -6246,7 +6246,7 @@ OPERATIONS = [
         "action": "api_frameworks_names_retrieve",
         "http": "GET",
         "path": "/api/frameworks/names/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_frameworks_provider_retrieve",
@@ -6255,7 +6255,7 @@ OPERATIONS = [
         "action": "api_frameworks_provider_retrieve",
         "http": "GET",
         "path": "/api/frameworks/provider/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_frameworks_used_retrieve",
@@ -6264,7 +6264,7 @@ OPERATIONS = [
         "action": "api_frameworks_used_retrieve",
         "http": "GET",
         "path": "/api/frameworks/used/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_library_filtering_labels_list",
@@ -6273,7 +6273,7 @@ OPERATIONS = [
         "action": "api_library_filtering_labels_list",
         "http": "GET",
         "path": "/api/library-filtering-labels/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_library_filtering_labels_create",
@@ -6282,7 +6282,7 @@ OPERATIONS = [
         "action": "api_library_filtering_labels_create",
         "http": "POST",
         "path": "/api/library-filtering-labels/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_library_filtering_labels_retrieve",
@@ -6291,7 +6291,7 @@ OPERATIONS = [
         "action": "api_library_filtering_labels_retrieve",
         "http": "GET",
         "path": "/api/library-filtering-labels/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_library_filtering_labels_update",
@@ -6300,7 +6300,7 @@ OPERATIONS = [
         "action": "api_library_filtering_labels_update",
         "http": "PUT",
         "path": "/api/library-filtering-labels/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_library_filtering_labels_partial_update",
@@ -6309,7 +6309,7 @@ OPERATIONS = [
         "action": "api_library_filtering_labels_partial_update",
         "http": "PATCH",
         "path": "/api/library-filtering-labels/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_library_filtering_labels_destroy",
@@ -6318,7 +6318,7 @@ OPERATIONS = [
         "action": "api_library_filtering_labels_delete",
         "http": "DELETE",
         "path": "/api/library-filtering-labels/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_library_filtering_labels_cascade_info_retrieve",
@@ -6327,7 +6327,7 @@ OPERATIONS = [
         "action": "api_library_filtering_labels_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/library-filtering-labels/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_library_filtering_labels_object_retrieve",
@@ -6336,7 +6336,7 @@ OPERATIONS = [
         "action": "api_library_filtering_labels_object_retrieve",
         "http": "GET",
         "path": "/api/library-filtering-labels/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_library_filtering_labels_batch_action_create",
@@ -6345,7 +6345,7 @@ OPERATIONS = [
         "action": "api_library_filtering_labels_batch_action_create",
         "http": "POST",
         "path": "/api/library-filtering-labels/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_loaded_libraries_list",
@@ -6354,7 +6354,7 @@ OPERATIONS = [
         "action": "api_loaded_libraries_list",
         "http": "GET",
         "path": "/api/loaded-libraries/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_loaded_libraries_create",
@@ -6363,7 +6363,7 @@ OPERATIONS = [
         "action": "api_loaded_libraries_create",
         "http": "POST",
         "path": "/api/loaded-libraries/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_loaded_libraries_retrieve",
@@ -6372,7 +6372,7 @@ OPERATIONS = [
         "action": "api_loaded_libraries_retrieve",
         "http": "GET",
         "path": "/api/loaded-libraries/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_loaded_libraries_update",
@@ -6381,7 +6381,7 @@ OPERATIONS = [
         "action": "api_loaded_libraries_update",
         "http": "PUT",
         "path": "/api/loaded-libraries/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_loaded_libraries_partial_update",
@@ -6390,7 +6390,7 @@ OPERATIONS = [
         "action": "api_loaded_libraries_partial_update",
         "http": "PATCH",
         "path": "/api/loaded-libraries/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_loaded_libraries_destroy",
@@ -6399,7 +6399,7 @@ OPERATIONS = [
         "action": "api_loaded_libraries_delete",
         "http": "DELETE",
         "path": "/api/loaded-libraries/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_loaded_libraries_cascade_info_retrieve",
@@ -6408,7 +6408,7 @@ OPERATIONS = [
         "action": "api_loaded_libraries_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/loaded-libraries/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_loaded_libraries_content_retrieve",
@@ -6417,7 +6417,7 @@ OPERATIONS = [
         "action": "api_loaded_libraries_content_retrieve",
         "http": "GET",
         "path": "/api/loaded-libraries/{id}/content/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_loaded_libraries_object_retrieve",
@@ -6426,7 +6426,7 @@ OPERATIONS = [
         "action": "api_loaded_libraries_object_retrieve",
         "http": "GET",
         "path": "/api/loaded-libraries/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_loaded_libraries_tree_retrieve",
@@ -6435,7 +6435,7 @@ OPERATIONS = [
         "action": "api_loaded_libraries_tree_retrieve",
         "http": "GET",
         "path": "/api/loaded-libraries/{id}/tree/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_loaded_libraries_update_retrieve",
@@ -6444,7 +6444,7 @@ OPERATIONS = [
         "action": "api_loaded_libraries_update_retrieve",
         "http": "GET",
         "path": "/api/loaded-libraries/{id}/update/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_loaded_libraries_available_updates_retrieve",
@@ -6453,7 +6453,7 @@ OPERATIONS = [
         "action": "api_loaded_libraries_available_updates_retrieve",
         "http": "GET",
         "path": "/api/loaded-libraries/available-updates/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_loaded_libraries_batch_action_create",
@@ -6462,7 +6462,7 @@ OPERATIONS = [
         "action": "api_loaded_libraries_batch_action_create",
         "http": "POST",
         "path": "/api/loaded-libraries/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_presets_list",
@@ -6471,7 +6471,7 @@ OPERATIONS = [
         "action": "api_presets_list",
         "http": "GET",
         "path": "/api/presets/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_presets_create",
@@ -6480,7 +6480,7 @@ OPERATIONS = [
         "action": "api_presets_create",
         "http": "POST",
         "path": "/api/presets/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_presets_retrieve",
@@ -6489,7 +6489,7 @@ OPERATIONS = [
         "action": "api_presets_retrieve",
         "http": "GET",
         "path": "/api/presets/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_presets_update",
@@ -6498,7 +6498,7 @@ OPERATIONS = [
         "action": "api_presets_update",
         "http": "PUT",
         "path": "/api/presets/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_presets_partial_update",
@@ -6507,7 +6507,7 @@ OPERATIONS = [
         "action": "api_presets_partial_update",
         "http": "PATCH",
         "path": "/api/presets/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_presets_destroy",
@@ -6516,7 +6516,7 @@ OPERATIONS = [
         "action": "api_presets_delete",
         "http": "DELETE",
         "path": "/api/presets/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_presets_apply_create",
@@ -6525,7 +6525,7 @@ OPERATIONS = [
         "action": "api_presets_apply_create",
         "http": "POST",
         "path": "/api/presets/{id}/apply/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_presets_cascade_info_retrieve",
@@ -6534,7 +6534,7 @@ OPERATIONS = [
         "action": "api_presets_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/presets/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_presets_discard_draft_create",
@@ -6543,7 +6543,7 @@ OPERATIONS = [
         "action": "api_presets_discard_draft_create",
         "http": "POST",
         "path": "/api/presets/{id}/discard-draft/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_presets_duplicate_create",
@@ -6552,7 +6552,7 @@ OPERATIONS = [
         "action": "api_presets_duplicate_create",
         "http": "POST",
         "path": "/api/presets/{id}/duplicate/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_presets_object_retrieve",
@@ -6561,7 +6561,7 @@ OPERATIONS = [
         "action": "api_presets_object_retrieve",
         "http": "GET",
         "path": "/api/presets/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_presets_publish_draft_create",
@@ -6570,7 +6570,7 @@ OPERATIONS = [
         "action": "api_presets_publish_draft_create",
         "http": "POST",
         "path": "/api/presets/{id}/publish-draft/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_presets_publish_draft_preview_create",
@@ -6579,7 +6579,7 @@ OPERATIONS = [
         "action": "api_presets_publish_draft_preview_create",
         "http": "POST",
         "path": "/api/presets/{id}/publish-draft-preview/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_presets_save_draft_partial_update",
@@ -6588,7 +6588,7 @@ OPERATIONS = [
         "action": "api_presets_save_draft_partial_update",
         "http": "PATCH",
         "path": "/api/presets/{id}/save-draft/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_presets_start_editing_create",
@@ -6597,7 +6597,7 @@ OPERATIONS = [
         "action": "api_presets_start_editing_create",
         "http": "POST",
         "path": "/api/presets/{id}/start-editing/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_presets_batch_action_create",
@@ -6606,7 +6606,7 @@ OPERATIONS = [
         "action": "api_presets_batch_action_create",
         "http": "POST",
         "path": "/api/presets/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_presets_create_blank_create",
@@ -6615,7 +6615,7 @@ OPERATIONS = [
         "action": "api_presets_create_blank_create",
         "http": "POST",
         "path": "/api/presets/create-blank/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_stored_libraries_list",
@@ -6624,7 +6624,7 @@ OPERATIONS = [
         "action": "api_stored_libraries_list",
         "http": "GET",
         "path": "/api/stored-libraries/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_stored_libraries_create",
@@ -6633,7 +6633,7 @@ OPERATIONS = [
         "action": "api_stored_libraries_create",
         "http": "POST",
         "path": "/api/stored-libraries/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_stored_libraries_retrieve",
@@ -6642,7 +6642,7 @@ OPERATIONS = [
         "action": "api_stored_libraries_retrieve",
         "http": "GET",
         "path": "/api/stored-libraries/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_stored_libraries_update",
@@ -6651,7 +6651,7 @@ OPERATIONS = [
         "action": "api_stored_libraries_update",
         "http": "PUT",
         "path": "/api/stored-libraries/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_stored_libraries_partial_update",
@@ -6660,7 +6660,7 @@ OPERATIONS = [
         "action": "api_stored_libraries_partial_update",
         "http": "PATCH",
         "path": "/api/stored-libraries/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_stored_libraries_destroy",
@@ -6669,7 +6669,7 @@ OPERATIONS = [
         "action": "api_stored_libraries_delete",
         "http": "DELETE",
         "path": "/api/stored-libraries/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_stored_libraries_cascade_info_retrieve",
@@ -6678,7 +6678,7 @@ OPERATIONS = [
         "action": "api_stored_libraries_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/stored-libraries/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_stored_libraries_content_retrieve",
@@ -6687,7 +6687,7 @@ OPERATIONS = [
         "action": "api_stored_libraries_content_retrieve",
         "http": "GET",
         "path": "/api/stored-libraries/{id}/content/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_stored_libraries_import_create",
@@ -6696,7 +6696,7 @@ OPERATIONS = [
         "action": "api_stored_libraries_import_create",
         "http": "POST",
         "path": "/api/stored-libraries/{id}/import/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_stored_libraries_object_retrieve",
@@ -6705,7 +6705,7 @@ OPERATIONS = [
         "action": "api_stored_libraries_object_retrieve",
         "http": "GET",
         "path": "/api/stored-libraries/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_stored_libraries_tree_retrieve",
@@ -6714,7 +6714,7 @@ OPERATIONS = [
         "action": "api_stored_libraries_tree_retrieve",
         "http": "GET",
         "path": "/api/stored-libraries/{id}/tree/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_stored_libraries_unload_create",
@@ -6723,7 +6723,7 @@ OPERATIONS = [
         "action": "api_stored_libraries_unload_create",
         "http": "POST",
         "path": "/api/stored-libraries/{id}/unload/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_stored_libraries_batch_action_create",
@@ -6732,7 +6732,7 @@ OPERATIONS = [
         "action": "api_stored_libraries_batch_action_create",
         "http": "POST",
         "path": "/api/stored-libraries/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_stored_libraries_locale_retrieve",
@@ -6741,7 +6741,7 @@ OPERATIONS = [
         "action": "api_stored_libraries_locale_retrieve",
         "http": "GET",
         "path": "/api/stored-libraries/locale/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_stored_libraries_object_type_retrieve",
@@ -6750,7 +6750,7 @@ OPERATIONS = [
         "action": "api_stored_libraries_object_type_retrieve",
         "http": "GET",
         "path": "/api/stored-libraries/object_type/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_stored_libraries_provider_retrieve",
@@ -6759,7 +6759,7 @@ OPERATIONS = [
         "action": "api_stored_libraries_provider_retrieve",
         "http": "GET",
         "path": "/api/stored-libraries/provider/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_stored_libraries_upload_create",
@@ -6768,7 +6768,7 @@ OPERATIONS = [
         "action": "api_stored_libraries_upload_create",
         "http": "POST",
         "path": "/api/stored-libraries/upload/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_terminologies_list",
@@ -6777,7 +6777,7 @@ OPERATIONS = [
         "action": "api_terminologies_list",
         "http": "GET",
         "path": "/api/terminologies/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_terminologies_create",
@@ -6786,7 +6786,7 @@ OPERATIONS = [
         "action": "api_terminologies_create",
         "http": "POST",
         "path": "/api/terminologies/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_terminologies_retrieve",
@@ -6795,7 +6795,7 @@ OPERATIONS = [
         "action": "api_terminologies_retrieve",
         "http": "GET",
         "path": "/api/terminologies/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_terminologies_update",
@@ -6804,7 +6804,7 @@ OPERATIONS = [
         "action": "api_terminologies_update",
         "http": "PUT",
         "path": "/api/terminologies/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_terminologies_partial_update",
@@ -6813,7 +6813,7 @@ OPERATIONS = [
         "action": "api_terminologies_partial_update",
         "http": "PATCH",
         "path": "/api/terminologies/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_terminologies_destroy",
@@ -6822,7 +6822,7 @@ OPERATIONS = [
         "action": "api_terminologies_delete",
         "http": "DELETE",
         "path": "/api/terminologies/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_terminologies_cascade_info_retrieve",
@@ -6831,7 +6831,7 @@ OPERATIONS = [
         "action": "api_terminologies_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/terminologies/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_terminologies_object_retrieve",
@@ -6840,7 +6840,7 @@ OPERATIONS = [
         "action": "api_terminologies_object_retrieve",
         "http": "GET",
         "path": "/api/terminologies/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_terminologies_batch_action_create",
@@ -6849,7 +6849,7 @@ OPERATIONS = [
         "action": "api_terminologies_batch_action_create",
         "http": "POST",
         "path": "/api/terminologies/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_terminologies_field_path_retrieve",
@@ -6858,7 +6858,7 @@ OPERATIONS = [
         "action": "api_terminologies_field_path_retrieve",
         "http": "GET",
         "path": "/api/terminologies/field_path/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_comments_list",
@@ -6867,7 +6867,7 @@ OPERATIONS = [
         "action": "api_comments_list",
         "http": "GET",
         "path": "/api/comments/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_comments_create",
@@ -6876,7 +6876,7 @@ OPERATIONS = [
         "action": "api_comments_create",
         "http": "POST",
         "path": "/api/comments/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_comments_retrieve",
@@ -6885,7 +6885,7 @@ OPERATIONS = [
         "action": "api_comments_retrieve",
         "http": "GET",
         "path": "/api/comments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_comments_update",
@@ -6894,7 +6894,7 @@ OPERATIONS = [
         "action": "api_comments_update",
         "http": "PUT",
         "path": "/api/comments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_comments_partial_update",
@@ -6903,7 +6903,7 @@ OPERATIONS = [
         "action": "api_comments_partial_update",
         "http": "PATCH",
         "path": "/api/comments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_comments_destroy",
@@ -6912,7 +6912,7 @@ OPERATIONS = [
         "action": "api_comments_delete",
         "http": "DELETE",
         "path": "/api/comments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_comments_cascade_info_retrieve",
@@ -6921,7 +6921,7 @@ OPERATIONS = [
         "action": "api_comments_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/comments/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_comments_object_retrieve",
@@ -6930,7 +6930,7 @@ OPERATIONS = [
         "action": "api_comments_object_retrieve",
         "http": "GET",
         "path": "/api/comments/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_comments_batch_action_create",
@@ -6939,7 +6939,7 @@ OPERATIONS = [
         "action": "api_comments_batch_action_create",
         "http": "POST",
         "path": "/api/comments/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_folders_list",
@@ -6948,7 +6948,7 @@ OPERATIONS = [
         "action": "api_folders_list",
         "http": "GET",
         "path": "/api/folders/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_folders_create",
@@ -6957,7 +6957,7 @@ OPERATIONS = [
         "action": "api_folders_create",
         "http": "POST",
         "path": "/api/folders/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_folders_retrieve",
@@ -6966,7 +6966,7 @@ OPERATIONS = [
         "action": "api_folders_retrieve",
         "http": "GET",
         "path": "/api/folders/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_folders_update",
@@ -6975,7 +6975,7 @@ OPERATIONS = [
         "action": "api_folders_update",
         "http": "PUT",
         "path": "/api/folders/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_folders_partial_update",
@@ -6984,7 +6984,7 @@ OPERATIONS = [
         "action": "api_folders_partial_update",
         "http": "PATCH",
         "path": "/api/folders/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_folders_destroy",
@@ -6993,7 +6993,7 @@ OPERATIONS = [
         "action": "api_folders_delete",
         "http": "DELETE",
         "path": "/api/folders/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_folders_cascade_info_retrieve",
@@ -7002,7 +7002,7 @@ OPERATIONS = [
         "action": "api_folders_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/folders/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_folders_export_retrieve",
@@ -7011,7 +7011,7 @@ OPERATIONS = [
         "action": "api_folders_export_retrieve",
         "http": "GET",
         "path": "/api/folders/{id}/export/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_folders_object_retrieve",
@@ -7020,7 +7020,7 @@ OPERATIONS = [
         "action": "api_folders_object_retrieve",
         "http": "GET",
         "path": "/api/folders/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_folders_quality_check_retrieve_2",
@@ -7029,7 +7029,7 @@ OPERATIONS = [
         "action": "api_folders_quality_check_retrieve_2",
         "http": "GET",
         "path": "/api/folders/{id}/quality_check/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_folders_users_list",
@@ -7038,7 +7038,7 @@ OPERATIONS = [
         "action": "api_folders_users_list",
         "http": "GET",
         "path": "/api/folders/{id}/users/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_folders_batch_action_create",
@@ -7047,7 +7047,7 @@ OPERATIONS = [
         "action": "api_folders_batch_action_create",
         "http": "POST",
         "path": "/api/folders/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_folders_get_accessible_objects_retrieve",
@@ -7056,7 +7056,7 @@ OPERATIONS = [
         "action": "api_folders_get_accessible_objects_retrieve",
         "http": "GET",
         "path": "/api/folders/get_accessible_objects/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_folders_ids_retrieve",
@@ -7065,7 +7065,7 @@ OPERATIONS = [
         "action": "api_folders_ids_retrieve",
         "http": "GET",
         "path": "/api/folders/ids/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_folders_import_create",
@@ -7074,7 +7074,7 @@ OPERATIONS = [
         "action": "api_folders_import_create",
         "http": "POST",
         "path": "/api/folders/import/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_folders_import_dummy_create",
@@ -7083,7 +7083,7 @@ OPERATIONS = [
         "action": "api_folders_import_dummy_create",
         "http": "POST",
         "path": "/api/folders/import-dummy/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_folders_my_assignments_retrieve",
@@ -7092,7 +7092,7 @@ OPERATIONS = [
         "action": "api_folders_my_assignments_retrieve",
         "http": "GET",
         "path": "/api/folders/my_assignments/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_folders_org_tree_retrieve",
@@ -7101,7 +7101,7 @@ OPERATIONS = [
         "action": "api_folders_org_tree_retrieve",
         "http": "GET",
         "path": "/api/folders/org_tree/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_folders_quality_check_retrieve",
@@ -7110,7 +7110,7 @@ OPERATIONS = [
         "action": "api_folders_quality_check_retrieve",
         "http": "GET",
         "path": "/api/folders/quality_check/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_journey_steps_list",
@@ -7119,7 +7119,7 @@ OPERATIONS = [
         "action": "api_journey_steps_list",
         "http": "GET",
         "path": "/api/journey-steps/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_journey_steps_create",
@@ -7128,7 +7128,7 @@ OPERATIONS = [
         "action": "api_journey_steps_create",
         "http": "POST",
         "path": "/api/journey-steps/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_journey_steps_retrieve",
@@ -7137,7 +7137,7 @@ OPERATIONS = [
         "action": "api_journey_steps_retrieve",
         "http": "GET",
         "path": "/api/journey-steps/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_journey_steps_update",
@@ -7146,7 +7146,7 @@ OPERATIONS = [
         "action": "api_journey_steps_update",
         "http": "PUT",
         "path": "/api/journey-steps/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_journey_steps_partial_update",
@@ -7155,7 +7155,7 @@ OPERATIONS = [
         "action": "api_journey_steps_partial_update",
         "http": "PATCH",
         "path": "/api/journey-steps/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_journey_steps_destroy",
@@ -7164,7 +7164,7 @@ OPERATIONS = [
         "action": "api_journey_steps_delete",
         "http": "DELETE",
         "path": "/api/journey-steps/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_journey_steps_cascade_info_retrieve",
@@ -7173,7 +7173,7 @@ OPERATIONS = [
         "action": "api_journey_steps_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/journey-steps/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_journey_steps_object_retrieve",
@@ -7182,7 +7182,7 @@ OPERATIONS = [
         "action": "api_journey_steps_object_retrieve",
         "http": "GET",
         "path": "/api/journey-steps/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_journey_steps_batch_action_create",
@@ -7191,7 +7191,7 @@ OPERATIONS = [
         "action": "api_journey_steps_batch_action_create",
         "http": "POST",
         "path": "/api/journey-steps/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_journeys_list",
@@ -7200,7 +7200,7 @@ OPERATIONS = [
         "action": "api_journeys_list",
         "http": "GET",
         "path": "/api/journeys/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_journeys_create",
@@ -7209,7 +7209,7 @@ OPERATIONS = [
         "action": "api_journeys_create",
         "http": "POST",
         "path": "/api/journeys/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_journeys_retrieve",
@@ -7218,7 +7218,7 @@ OPERATIONS = [
         "action": "api_journeys_retrieve",
         "http": "GET",
         "path": "/api/journeys/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_journeys_update",
@@ -7227,7 +7227,7 @@ OPERATIONS = [
         "action": "api_journeys_update",
         "http": "PUT",
         "path": "/api/journeys/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_journeys_partial_update",
@@ -7236,7 +7236,7 @@ OPERATIONS = [
         "action": "api_journeys_partial_update",
         "http": "PATCH",
         "path": "/api/journeys/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_journeys_destroy",
@@ -7245,7 +7245,7 @@ OPERATIONS = [
         "action": "api_journeys_delete",
         "http": "DELETE",
         "path": "/api/journeys/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_journeys_cascade_info_retrieve",
@@ -7254,7 +7254,7 @@ OPERATIONS = [
         "action": "api_journeys_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/journeys/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_journeys_dashboard_retrieve",
@@ -7263,7 +7263,7 @@ OPERATIONS = [
         "action": "api_journeys_dashboard_retrieve",
         "http": "GET",
         "path": "/api/journeys/{id}/dashboard/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_journeys_object_retrieve",
@@ -7272,7 +7272,7 @@ OPERATIONS = [
         "action": "api_journeys_object_retrieve",
         "http": "GET",
         "path": "/api/journeys/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_journeys_rename_create",
@@ -7281,7 +7281,7 @@ OPERATIONS = [
         "action": "api_journeys_rename_create",
         "http": "POST",
         "path": "/api/journeys/{id}/rename/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_journeys_upgrade_create",
@@ -7290,7 +7290,7 @@ OPERATIONS = [
         "action": "api_journeys_upgrade_create",
         "http": "POST",
         "path": "/api/journeys/{id}/upgrade/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_journeys_batch_action_create",
@@ -7299,7 +7299,7 @@ OPERATIONS = [
         "action": "api_journeys_batch_action_create",
         "http": "POST",
         "path": "/api/journeys/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_organisation_issues_list",
@@ -7308,7 +7308,7 @@ OPERATIONS = [
         "action": "api_organisation_issues_list",
         "http": "GET",
         "path": "/api/organisation-issues/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_organisation_issues_create",
@@ -7317,7 +7317,7 @@ OPERATIONS = [
         "action": "api_organisation_issues_create",
         "http": "POST",
         "path": "/api/organisation-issues/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_organisation_issues_retrieve",
@@ -7326,7 +7326,7 @@ OPERATIONS = [
         "action": "api_organisation_issues_retrieve",
         "http": "GET",
         "path": "/api/organisation-issues/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_organisation_issues_update",
@@ -7335,7 +7335,7 @@ OPERATIONS = [
         "action": "api_organisation_issues_update",
         "http": "PUT",
         "path": "/api/organisation-issues/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_organisation_issues_partial_update",
@@ -7344,7 +7344,7 @@ OPERATIONS = [
         "action": "api_organisation_issues_partial_update",
         "http": "PATCH",
         "path": "/api/organisation-issues/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_organisation_issues_destroy",
@@ -7353,7 +7353,7 @@ OPERATIONS = [
         "action": "api_organisation_issues_delete",
         "http": "DELETE",
         "path": "/api/organisation-issues/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_organisation_issues_cascade_info_retrieve",
@@ -7362,7 +7362,7 @@ OPERATIONS = [
         "action": "api_organisation_issues_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/organisation-issues/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_organisation_issues_object_retrieve",
@@ -7371,7 +7371,7 @@ OPERATIONS = [
         "action": "api_organisation_issues_object_retrieve",
         "http": "GET",
         "path": "/api/organisation-issues/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_organisation_issues_batch_action_create",
@@ -7380,7 +7380,7 @@ OPERATIONS = [
         "action": "api_organisation_issues_batch_action_create",
         "http": "POST",
         "path": "/api/organisation-issues/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_organisation_issues_category_retrieve",
@@ -7389,7 +7389,7 @@ OPERATIONS = [
         "action": "api_organisation_issues_category_retrieve",
         "http": "GET",
         "path": "/api/organisation-issues/category/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_organisation_issues_origin_retrieve",
@@ -7398,7 +7398,7 @@ OPERATIONS = [
         "action": "api_organisation_issues_origin_retrieve",
         "http": "GET",
         "path": "/api/organisation-issues/origin/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_organisation_issues_status_retrieve",
@@ -7407,7 +7407,7 @@ OPERATIONS = [
         "action": "api_organisation_issues_status_retrieve",
         "http": "GET",
         "path": "/api/organisation-issues/status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_organisation_objectives_list",
@@ -7416,7 +7416,7 @@ OPERATIONS = [
         "action": "api_organisation_objectives_list",
         "http": "GET",
         "path": "/api/organisation-objectives/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_organisation_objectives_create",
@@ -7425,7 +7425,7 @@ OPERATIONS = [
         "action": "api_organisation_objectives_create",
         "http": "POST",
         "path": "/api/organisation-objectives/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_organisation_objectives_retrieve",
@@ -7434,7 +7434,7 @@ OPERATIONS = [
         "action": "api_organisation_objectives_retrieve",
         "http": "GET",
         "path": "/api/organisation-objectives/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_organisation_objectives_update",
@@ -7443,7 +7443,7 @@ OPERATIONS = [
         "action": "api_organisation_objectives_update",
         "http": "PUT",
         "path": "/api/organisation-objectives/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_organisation_objectives_partial_update",
@@ -7452,7 +7452,7 @@ OPERATIONS = [
         "action": "api_organisation_objectives_partial_update",
         "http": "PATCH",
         "path": "/api/organisation-objectives/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_organisation_objectives_destroy",
@@ -7461,7 +7461,7 @@ OPERATIONS = [
         "action": "api_organisation_objectives_delete",
         "http": "DELETE",
         "path": "/api/organisation-objectives/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_organisation_objectives_cascade_info_retrieve",
@@ -7470,7 +7470,7 @@ OPERATIONS = [
         "action": "api_organisation_objectives_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/organisation-objectives/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_organisation_objectives_duplicate_create",
@@ -7479,7 +7479,7 @@ OPERATIONS = [
         "action": "api_organisation_objectives_duplicate_create",
         "http": "POST",
         "path": "/api/organisation-objectives/{id}/duplicate/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_organisation_objectives_object_retrieve",
@@ -7488,7 +7488,7 @@ OPERATIONS = [
         "action": "api_organisation_objectives_object_retrieve",
         "http": "GET",
         "path": "/api/organisation-objectives/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_organisation_objectives_batch_action_create",
@@ -7497,7 +7497,7 @@ OPERATIONS = [
         "action": "api_organisation_objectives_batch_action_create",
         "http": "POST",
         "path": "/api/organisation-objectives/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_organisation_objectives_health_retrieve",
@@ -7506,7 +7506,7 @@ OPERATIONS = [
         "action": "api_organisation_objectives_health_retrieve",
         "http": "GET",
         "path": "/api/organisation-objectives/health/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_organisation_objectives_is_active_retrieve",
@@ -7515,7 +7515,7 @@ OPERATIONS = [
         "action": "api_organisation_objectives_is_active_retrieve",
         "http": "GET",
         "path": "/api/organisation-objectives/is_active/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_organisation_objectives_status_retrieve",
@@ -7524,7 +7524,7 @@ OPERATIONS = [
         "action": "api_organisation_objectives_status_retrieve",
         "http": "GET",
         "path": "/api/organisation-objectives/status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_perimeters_list",
@@ -7533,7 +7533,7 @@ OPERATIONS = [
         "action": "api_perimeters_list",
         "http": "GET",
         "path": "/api/perimeters/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_perimeters_create",
@@ -7542,7 +7542,7 @@ OPERATIONS = [
         "action": "api_perimeters_create",
         "http": "POST",
         "path": "/api/perimeters/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_perimeters_retrieve",
@@ -7551,7 +7551,7 @@ OPERATIONS = [
         "action": "api_perimeters_retrieve",
         "http": "GET",
         "path": "/api/perimeters/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_perimeters_update",
@@ -7560,7 +7560,7 @@ OPERATIONS = [
         "action": "api_perimeters_update",
         "http": "PUT",
         "path": "/api/perimeters/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_perimeters_partial_update",
@@ -7569,7 +7569,7 @@ OPERATIONS = [
         "action": "api_perimeters_partial_update",
         "http": "PATCH",
         "path": "/api/perimeters/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_perimeters_destroy",
@@ -7578,7 +7578,7 @@ OPERATIONS = [
         "action": "api_perimeters_delete",
         "http": "DELETE",
         "path": "/api/perimeters/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_perimeters_cascade_info_retrieve",
@@ -7587,7 +7587,7 @@ OPERATIONS = [
         "action": "api_perimeters_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/perimeters/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_perimeters_object_retrieve",
@@ -7596,7 +7596,7 @@ OPERATIONS = [
         "action": "api_perimeters_object_retrieve",
         "http": "GET",
         "path": "/api/perimeters/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_perimeters_quality_check_retrieve_2",
@@ -7605,7 +7605,7 @@ OPERATIONS = [
         "action": "api_perimeters_quality_check_retrieve_2",
         "http": "GET",
         "path": "/api/perimeters/{id}/quality_check/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_perimeters_batch_action_create",
@@ -7614,7 +7614,7 @@ OPERATIONS = [
         "action": "api_perimeters_batch_action_create",
         "http": "POST",
         "path": "/api/perimeters/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_perimeters_ids_retrieve",
@@ -7623,7 +7623,7 @@ OPERATIONS = [
         "action": "api_perimeters_ids_retrieve",
         "http": "GET",
         "path": "/api/perimeters/ids/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_perimeters_lc_status_retrieve",
@@ -7632,7 +7632,7 @@ OPERATIONS = [
         "action": "api_perimeters_lc_status_retrieve",
         "http": "GET",
         "path": "/api/perimeters/lc_status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_perimeters_names_retrieve",
@@ -7641,7 +7641,7 @@ OPERATIONS = [
         "action": "api_perimeters_names_retrieve",
         "http": "GET",
         "path": "/api/perimeters/names/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_perimeters_quality_check_retrieve",
@@ -7650,7 +7650,7 @@ OPERATIONS = [
         "action": "api_perimeters_quality_check_retrieve",
         "http": "GET",
         "path": "/api/perimeters/quality_check/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_quick_start_create",
@@ -7659,7 +7659,7 @@ OPERATIONS = [
         "action": "api_quick_start_create",
         "http": "POST",
         "path": "/api/quick-start/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_validation_flows_list",
@@ -7668,7 +7668,7 @@ OPERATIONS = [
         "action": "api_validation_flows_list",
         "http": "GET",
         "path": "/api/validation-flows/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_validation_flows_create",
@@ -7677,7 +7677,7 @@ OPERATIONS = [
         "action": "api_validation_flows_create",
         "http": "POST",
         "path": "/api/validation-flows/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_validation_flows_retrieve",
@@ -7686,7 +7686,7 @@ OPERATIONS = [
         "action": "api_validation_flows_retrieve",
         "http": "GET",
         "path": "/api/validation-flows/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_validation_flows_update",
@@ -7695,7 +7695,7 @@ OPERATIONS = [
         "action": "api_validation_flows_update",
         "http": "PUT",
         "path": "/api/validation-flows/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_validation_flows_partial_update",
@@ -7704,7 +7704,7 @@ OPERATIONS = [
         "action": "api_validation_flows_partial_update",
         "http": "PATCH",
         "path": "/api/validation-flows/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_validation_flows_destroy",
@@ -7713,7 +7713,7 @@ OPERATIONS = [
         "action": "api_validation_flows_delete",
         "http": "DELETE",
         "path": "/api/validation-flows/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_validation_flows_cascade_info_retrieve",
@@ -7722,7 +7722,7 @@ OPERATIONS = [
         "action": "api_validation_flows_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/validation-flows/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_validation_flows_object_retrieve",
@@ -7731,7 +7731,7 @@ OPERATIONS = [
         "action": "api_validation_flows_object_retrieve",
         "http": "GET",
         "path": "/api/validation-flows/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_validation_flows_batch_action_create",
@@ -7740,7 +7740,7 @@ OPERATIONS = [
         "action": "api_validation_flows_batch_action_create",
         "http": "POST",
         "path": "/api/validation-flows/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_validation_flows_default_ref_id_retrieve",
@@ -7749,7 +7749,7 @@ OPERATIONS = [
         "action": "api_validation_flows_default_ref_id_retrieve",
         "http": "GET",
         "path": "/api/validation-flows/default_ref_id/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_validation_flows_linked_models_retrieve",
@@ -7758,7 +7758,7 @@ OPERATIONS = [
         "action": "api_validation_flows_linked_models_retrieve",
         "http": "GET",
         "path": "/api/validation-flows/linked_models/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_validation_flows_status_retrieve",
@@ -7767,7 +7767,7 @@ OPERATIONS = [
         "action": "api_validation_flows_status_retrieve",
         "http": "GET",
         "path": "/api/validation-flows/status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_incidents_list",
@@ -7776,7 +7776,7 @@ OPERATIONS = [
         "action": "api_incidents_list",
         "http": "GET",
         "path": "/api/incidents/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_incidents_create",
@@ -7785,7 +7785,7 @@ OPERATIONS = [
         "action": "api_incidents_create",
         "http": "POST",
         "path": "/api/incidents/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_incidents_retrieve",
@@ -7794,7 +7794,7 @@ OPERATIONS = [
         "action": "api_incidents_retrieve",
         "http": "GET",
         "path": "/api/incidents/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_incidents_update",
@@ -7803,7 +7803,7 @@ OPERATIONS = [
         "action": "api_incidents_update",
         "http": "PUT",
         "path": "/api/incidents/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_incidents_partial_update",
@@ -7812,7 +7812,7 @@ OPERATIONS = [
         "action": "api_incidents_partial_update",
         "http": "PATCH",
         "path": "/api/incidents/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_incidents_destroy",
@@ -7821,7 +7821,7 @@ OPERATIONS = [
         "action": "api_incidents_delete",
         "http": "DELETE",
         "path": "/api/incidents/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_incidents_cascade_info_retrieve",
@@ -7830,7 +7830,7 @@ OPERATIONS = [
         "action": "api_incidents_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/incidents/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_incidents_md_retrieve",
@@ -7839,7 +7839,7 @@ OPERATIONS = [
         "action": "api_incidents_md_retrieve",
         "http": "GET",
         "path": "/api/incidents/{id}/md/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_incidents_object_retrieve",
@@ -7848,7 +7848,7 @@ OPERATIONS = [
         "action": "api_incidents_object_retrieve",
         "http": "GET",
         "path": "/api/incidents/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_incidents_pdf_retrieve",
@@ -7857,7 +7857,7 @@ OPERATIONS = [
         "action": "api_incidents_pdf_retrieve",
         "http": "GET",
         "path": "/api/incidents/{id}/pdf/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_incidents_batch_action_create",
@@ -7866,7 +7866,7 @@ OPERATIONS = [
         "action": "api_incidents_batch_action_create",
         "http": "POST",
         "path": "/api/incidents/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_incidents_detection_retrieve",
@@ -7875,7 +7875,7 @@ OPERATIONS = [
         "action": "api_incidents_detection_retrieve",
         "http": "GET",
         "path": "/api/incidents/detection/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_incidents_detection_breakdown_retrieve",
@@ -7884,7 +7884,7 @@ OPERATIONS = [
         "action": "api_incidents_detection_breakdown_retrieve",
         "http": "GET",
         "path": "/api/incidents/detection_breakdown/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_incidents_export_csv_retrieve",
@@ -7893,7 +7893,7 @@ OPERATIONS = [
         "action": "api_incidents_export_csv_retrieve",
         "http": "GET",
         "path": "/api/incidents/export_csv/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_incidents_export_xlsx_retrieve",
@@ -7902,7 +7902,7 @@ OPERATIONS = [
         "action": "api_incidents_export_xlsx_retrieve",
         "http": "GET",
         "path": "/api/incidents/export_xlsx/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_incidents_monthly_metrics_retrieve",
@@ -7911,7 +7911,7 @@ OPERATIONS = [
         "action": "api_incidents_monthly_metrics_retrieve",
         "http": "GET",
         "path": "/api/incidents/monthly_metrics/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_incidents_qualifications_breakdown_retrieve",
@@ -7920,7 +7920,7 @@ OPERATIONS = [
         "action": "api_incidents_qualifications_breakdown_retrieve",
         "http": "GET",
         "path": "/api/incidents/qualifications_breakdown/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_incidents_severity_retrieve",
@@ -7929,7 +7929,7 @@ OPERATIONS = [
         "action": "api_incidents_severity_retrieve",
         "http": "GET",
         "path": "/api/incidents/severity/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_incidents_severity_breakdown_retrieve",
@@ -7938,7 +7938,7 @@ OPERATIONS = [
         "action": "api_incidents_severity_breakdown_retrieve",
         "http": "GET",
         "path": "/api/incidents/severity_breakdown/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_incidents_status_retrieve",
@@ -7947,7 +7947,7 @@ OPERATIONS = [
         "action": "api_incidents_status_retrieve",
         "http": "GET",
         "path": "/api/incidents/status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_incidents_summary_stats_retrieve",
@@ -7956,7 +7956,7 @@ OPERATIONS = [
         "action": "api_incidents_summary_stats_retrieve",
         "http": "GET",
         "path": "/api/incidents/summary_stats/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_timeline_entries_list",
@@ -7965,7 +7965,7 @@ OPERATIONS = [
         "action": "api_timeline_entries_list",
         "http": "GET",
         "path": "/api/timeline-entries/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_timeline_entries_create",
@@ -7974,7 +7974,7 @@ OPERATIONS = [
         "action": "api_timeline_entries_create",
         "http": "POST",
         "path": "/api/timeline-entries/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_timeline_entries_retrieve",
@@ -7983,7 +7983,7 @@ OPERATIONS = [
         "action": "api_timeline_entries_retrieve",
         "http": "GET",
         "path": "/api/timeline-entries/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_timeline_entries_update",
@@ -7992,7 +7992,7 @@ OPERATIONS = [
         "action": "api_timeline_entries_update",
         "http": "PUT",
         "path": "/api/timeline-entries/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_timeline_entries_partial_update",
@@ -8001,7 +8001,7 @@ OPERATIONS = [
         "action": "api_timeline_entries_partial_update",
         "http": "PATCH",
         "path": "/api/timeline-entries/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_timeline_entries_destroy",
@@ -8010,7 +8010,7 @@ OPERATIONS = [
         "action": "api_timeline_entries_delete",
         "http": "DELETE",
         "path": "/api/timeline-entries/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_timeline_entries_cascade_info_retrieve",
@@ -8019,7 +8019,7 @@ OPERATIONS = [
         "action": "api_timeline_entries_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/timeline-entries/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_timeline_entries_object_retrieve",
@@ -8028,7 +8028,7 @@ OPERATIONS = [
         "action": "api_timeline_entries_object_retrieve",
         "http": "GET",
         "path": "/api/timeline-entries/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_timeline_entries_batch_action_create",
@@ -8037,7 +8037,7 @@ OPERATIONS = [
         "action": "api_timeline_entries_batch_action_create",
         "http": "POST",
         "path": "/api/timeline-entries/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_timeline_entries_entry_type_retrieve",
@@ -8046,7 +8046,7 @@ OPERATIONS = [
         "action": "api_timeline_entries_entry_type_retrieve",
         "http": "GET",
         "path": "/api/timeline-entries/entry_type/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_build_retrieve",
@@ -8055,7 +8055,7 @@ OPERATIONS = [
         "action": "api_build_retrieve",
         "http": "GET",
         "path": "/api/build/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_content_types_retrieve",
@@ -8064,7 +8064,7 @@ OPERATIONS = [
         "action": "api_content_types_retrieve",
         "http": "GET",
         "path": "/api/content-types/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_data_wizard_load_file_create",
@@ -8073,7 +8073,7 @@ OPERATIONS = [
         "action": "api_data_wizard_load_file_create",
         "http": "POST",
         "path": "/api/data-wizard/load-file/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_health_retrieve",
@@ -8082,7 +8082,7 @@ OPERATIONS = [
         "action": "api_health_retrieve",
         "http": "GET",
         "path": "/api/health/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_integrations_configs_list",
@@ -8091,7 +8091,7 @@ OPERATIONS = [
         "action": "api_integrations_configs_list",
         "http": "GET",
         "path": "/api/integrations/configs/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_integrations_configs_create",
@@ -8100,7 +8100,7 @@ OPERATIONS = [
         "action": "api_integrations_configs_create",
         "http": "POST",
         "path": "/api/integrations/configs/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_integrations_configs_retrieve",
@@ -8109,7 +8109,7 @@ OPERATIONS = [
         "action": "api_integrations_configs_retrieve",
         "http": "GET",
         "path": "/api/integrations/configs/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_integrations_configs_update",
@@ -8118,7 +8118,7 @@ OPERATIONS = [
         "action": "api_integrations_configs_update",
         "http": "PUT",
         "path": "/api/integrations/configs/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_integrations_configs_partial_update",
@@ -8127,7 +8127,7 @@ OPERATIONS = [
         "action": "api_integrations_configs_partial_update",
         "http": "PATCH",
         "path": "/api/integrations/configs/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_integrations_configs_destroy",
@@ -8136,7 +8136,7 @@ OPERATIONS = [
         "action": "api_integrations_configs_delete",
         "http": "DELETE",
         "path": "/api/integrations/configs/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_integrations_configs_cascade_info_retrieve",
@@ -8145,7 +8145,7 @@ OPERATIONS = [
         "action": "api_integrations_configs_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/integrations/configs/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_integrations_configs_object_retrieve",
@@ -8154,7 +8154,7 @@ OPERATIONS = [
         "action": "api_integrations_configs_object_retrieve",
         "http": "GET",
         "path": "/api/integrations/configs/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_integrations_configs_remote_objects_retrieve",
@@ -8163,7 +8163,7 @@ OPERATIONS = [
         "action": "api_integrations_configs_remote_objects_retrieve",
         "http": "GET",
         "path": "/api/integrations/configs/{id}/remote-objects/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_integrations_configs_rpc_create",
@@ -8172,7 +8172,7 @@ OPERATIONS = [
         "action": "api_integrations_configs_rpc_create",
         "http": "POST",
         "path": "/api/integrations/configs/{id}/rpc/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_integrations_configs_test_connection_create",
@@ -8181,7 +8181,7 @@ OPERATIONS = [
         "action": "api_integrations_configs_test_connection_create",
         "http": "POST",
         "path": "/api/integrations/configs/{id}/test-connection/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_integrations_configs_batch_action_create",
@@ -8190,7 +8190,7 @@ OPERATIONS = [
         "action": "api_integrations_configs_batch_action_create",
         "http": "POST",
         "path": "/api/integrations/configs/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_integrations_providers_list",
@@ -8199,7 +8199,7 @@ OPERATIONS = [
         "action": "api_integrations_providers_list",
         "http": "GET",
         "path": "/api/integrations/providers/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_integrations_sync_mappings_destroy",
@@ -8208,7 +8208,7 @@ OPERATIONS = [
         "action": "api_integrations_sync_mappings_delete",
         "http": "DELETE",
         "path": "/api/integrations/sync-mappings/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_integrations_test_connection_create",
@@ -8217,7 +8217,7 @@ OPERATIONS = [
         "action": "api_integrations_test_connection_create",
         "http": "POST",
         "path": "/api/integrations/test-connection/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_search_retrieve",
@@ -8226,7 +8226,7 @@ OPERATIONS = [
         "action": "api_search_retrieve",
         "http": "GET",
         "path": "/api/search/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_serdes_attachment_metadata_retrieve",
@@ -8235,7 +8235,7 @@ OPERATIONS = [
         "action": "api_serdes_attachment_metadata_retrieve",
         "http": "GET",
         "path": "/api/serdes/attachment-metadata/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_serdes_batch_download_attachments_create",
@@ -8244,7 +8244,7 @@ OPERATIONS = [
         "action": "api_serdes_batch_download_attachments_create",
         "http": "POST",
         "path": "/api/serdes/batch-download-attachments/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_serdes_batch_upload_attachments_create",
@@ -8253,7 +8253,7 @@ OPERATIONS = [
         "action": "api_serdes_batch_upload_attachments_create",
         "http": "POST",
         "path": "/api/serdes/batch-upload-attachments/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_serdes_dump_db_retrieve",
@@ -8262,7 +8262,7 @@ OPERATIONS = [
         "action": "api_serdes_dump_db_retrieve",
         "http": "GET",
         "path": "/api/serdes/dump-db/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_serdes_full_restore_create",
@@ -8271,7 +8271,7 @@ OPERATIONS = [
         "action": "api_serdes_full_restore_create",
         "http": "POST",
         "path": "/api/serdes/full-restore/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_serdes_load_backup_create",
@@ -8280,7 +8280,7 @@ OPERATIONS = [
         "action": "api_serdes_load_backup_create",
         "http": "POST",
         "path": "/api/serdes/load-backup/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_webhooks_audit_sinks_list",
@@ -8289,7 +8289,7 @@ OPERATIONS = [
         "action": "api_webhooks_audit_sinks_list",
         "http": "GET",
         "path": "/api/webhooks/audit-sinks/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_webhooks_audit_sinks_create",
@@ -8298,7 +8298,7 @@ OPERATIONS = [
         "action": "api_webhooks_audit_sinks_create",
         "http": "POST",
         "path": "/api/webhooks/audit-sinks/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_webhooks_audit_sinks_retrieve",
@@ -8307,7 +8307,7 @@ OPERATIONS = [
         "action": "api_webhooks_audit_sinks_retrieve",
         "http": "GET",
         "path": "/api/webhooks/audit-sinks/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_webhooks_audit_sinks_update",
@@ -8316,7 +8316,7 @@ OPERATIONS = [
         "action": "api_webhooks_audit_sinks_update",
         "http": "PUT",
         "path": "/api/webhooks/audit-sinks/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_webhooks_audit_sinks_partial_update",
@@ -8325,7 +8325,7 @@ OPERATIONS = [
         "action": "api_webhooks_audit_sinks_partial_update",
         "http": "PATCH",
         "path": "/api/webhooks/audit-sinks/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_webhooks_audit_sinks_destroy",
@@ -8334,7 +8334,7 @@ OPERATIONS = [
         "action": "api_webhooks_audit_sinks_delete",
         "http": "DELETE",
         "path": "/api/webhooks/audit-sinks/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_webhooks_audit_sinks_cascade_info_retrieve",
@@ -8343,7 +8343,7 @@ OPERATIONS = [
         "action": "api_webhooks_audit_sinks_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/webhooks/audit-sinks/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_webhooks_audit_sinks_object_retrieve",
@@ -8352,7 +8352,7 @@ OPERATIONS = [
         "action": "api_webhooks_audit_sinks_object_retrieve",
         "http": "GET",
         "path": "/api/webhooks/audit-sinks/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_webhooks_audit_sinks_replay_create",
@@ -8361,7 +8361,7 @@ OPERATIONS = [
         "action": "api_webhooks_audit_sinks_replay_create",
         "http": "POST",
         "path": "/api/webhooks/audit-sinks/{id}/replay/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_webhooks_audit_sinks_batch_action_create",
@@ -8370,7 +8370,7 @@ OPERATIONS = [
         "action": "api_webhooks_audit_sinks_batch_action_create",
         "http": "POST",
         "path": "/api/webhooks/audit-sinks/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_webhooks_endpoints_list",
@@ -8379,7 +8379,7 @@ OPERATIONS = [
         "action": "api_webhooks_endpoints_list",
         "http": "GET",
         "path": "/api/webhooks/endpoints/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_webhooks_endpoints_create",
@@ -8388,7 +8388,7 @@ OPERATIONS = [
         "action": "api_webhooks_endpoints_create",
         "http": "POST",
         "path": "/api/webhooks/endpoints/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_webhooks_endpoints_retrieve",
@@ -8397,7 +8397,7 @@ OPERATIONS = [
         "action": "api_webhooks_endpoints_retrieve",
         "http": "GET",
         "path": "/api/webhooks/endpoints/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_webhooks_endpoints_update",
@@ -8406,7 +8406,7 @@ OPERATIONS = [
         "action": "api_webhooks_endpoints_update",
         "http": "PUT",
         "path": "/api/webhooks/endpoints/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_webhooks_endpoints_partial_update",
@@ -8415,7 +8415,7 @@ OPERATIONS = [
         "action": "api_webhooks_endpoints_partial_update",
         "http": "PATCH",
         "path": "/api/webhooks/endpoints/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_webhooks_endpoints_destroy",
@@ -8424,7 +8424,7 @@ OPERATIONS = [
         "action": "api_webhooks_endpoints_delete",
         "http": "DELETE",
         "path": "/api/webhooks/endpoints/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_webhooks_endpoints_cascade_info_retrieve",
@@ -8433,7 +8433,7 @@ OPERATIONS = [
         "action": "api_webhooks_endpoints_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/webhooks/endpoints/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_webhooks_endpoints_object_retrieve",
@@ -8442,7 +8442,7 @@ OPERATIONS = [
         "action": "api_webhooks_endpoints_object_retrieve",
         "http": "GET",
         "path": "/api/webhooks/endpoints/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_webhooks_endpoints_batch_action_create",
@@ -8451,7 +8451,7 @@ OPERATIONS = [
         "action": "api_webhooks_endpoints_batch_action_create",
         "http": "POST",
         "path": "/api/webhooks/endpoints/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_webhooks_event_types_retrieve",
@@ -8460,7 +8460,7 @@ OPERATIONS = [
         "action": "api_webhooks_event_types_retrieve",
         "http": "GET",
         "path": "/api/webhooks/event-types/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "serdes_attachment_metadata_retrieve",
@@ -8469,7 +8469,7 @@ OPERATIONS = [
         "action": "serdes_attachment_metadata_retrieve",
         "http": "GET",
         "path": "/serdes/attachment-metadata/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "serdes_batch_download_attachments_create",
@@ -8478,7 +8478,7 @@ OPERATIONS = [
         "action": "serdes_batch_download_attachments_create",
         "http": "POST",
         "path": "/serdes/batch-download-attachments/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "serdes_batch_upload_attachments_create",
@@ -8487,7 +8487,7 @@ OPERATIONS = [
         "action": "serdes_batch_upload_attachments_create",
         "http": "POST",
         "path": "/serdes/batch-upload-attachments/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "serdes_dump_db_retrieve",
@@ -8496,7 +8496,7 @@ OPERATIONS = [
         "action": "serdes_dump_db_retrieve",
         "http": "GET",
         "path": "/serdes/dump-db/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "serdes_full_restore_create",
@@ -8505,7 +8505,7 @@ OPERATIONS = [
         "action": "serdes_full_restore_create",
         "http": "POST",
         "path": "/serdes/full-restore/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "serdes_load_backup_create",
@@ -8514,7 +8514,7 @@ OPERATIONS = [
         "action": "serdes_load_backup_create",
         "http": "POST",
         "path": "/serdes/load-backup/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_breaches_list",
@@ -8523,7 +8523,7 @@ OPERATIONS = [
         "action": "api_privacy_data_breaches_list",
         "http": "GET",
         "path": "/api/privacy/data-breaches/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_privacy_data_breaches_create",
@@ -8532,7 +8532,7 @@ OPERATIONS = [
         "action": "api_privacy_data_breaches_create",
         "http": "POST",
         "path": "/api/privacy/data-breaches/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_breaches_retrieve",
@@ -8541,7 +8541,7 @@ OPERATIONS = [
         "action": "api_privacy_data_breaches_retrieve",
         "http": "GET",
         "path": "/api/privacy/data-breaches/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_breaches_update",
@@ -8550,7 +8550,7 @@ OPERATIONS = [
         "action": "api_privacy_data_breaches_update",
         "http": "PUT",
         "path": "/api/privacy/data-breaches/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_breaches_partial_update",
@@ -8559,7 +8559,7 @@ OPERATIONS = [
         "action": "api_privacy_data_breaches_partial_update",
         "http": "PATCH",
         "path": "/api/privacy/data-breaches/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_breaches_destroy",
@@ -8568,7 +8568,7 @@ OPERATIONS = [
         "action": "api_privacy_data_breaches_delete",
         "http": "DELETE",
         "path": "/api/privacy/data-breaches/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_breaches_cascade_info_retrieve",
@@ -8577,7 +8577,7 @@ OPERATIONS = [
         "action": "api_privacy_data_breaches_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/privacy/data-breaches/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_breaches_object_retrieve",
@@ -8586,7 +8586,7 @@ OPERATIONS = [
         "action": "api_privacy_data_breaches_object_retrieve",
         "http": "GET",
         "path": "/api/privacy/data-breaches/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_breaches_batch_action_create",
@@ -8595,7 +8595,7 @@ OPERATIONS = [
         "action": "api_privacy_data_breaches_batch_action_create",
         "http": "POST",
         "path": "/api/privacy/data-breaches/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_breaches_breach_type_retrieve",
@@ -8604,7 +8604,7 @@ OPERATIONS = [
         "action": "api_privacy_data_breaches_breach_type_retrieve",
         "http": "GET",
         "path": "/api/privacy/data-breaches/breach_type/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_breaches_risk_level_retrieve",
@@ -8613,7 +8613,7 @@ OPERATIONS = [
         "action": "api_privacy_data_breaches_risk_level_retrieve",
         "http": "GET",
         "path": "/api/privacy/data-breaches/risk_level/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_breaches_status_retrieve",
@@ -8622,7 +8622,7 @@ OPERATIONS = [
         "action": "api_privacy_data_breaches_status_retrieve",
         "http": "GET",
         "path": "/api/privacy/data-breaches/status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_contractors_list",
@@ -8631,7 +8631,7 @@ OPERATIONS = [
         "action": "api_privacy_data_contractors_list",
         "http": "GET",
         "path": "/api/privacy/data-contractors/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_privacy_data_contractors_create",
@@ -8640,7 +8640,7 @@ OPERATIONS = [
         "action": "api_privacy_data_contractors_create",
         "http": "POST",
         "path": "/api/privacy/data-contractors/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_contractors_retrieve",
@@ -8649,7 +8649,7 @@ OPERATIONS = [
         "action": "api_privacy_data_contractors_retrieve",
         "http": "GET",
         "path": "/api/privacy/data-contractors/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_contractors_update",
@@ -8658,7 +8658,7 @@ OPERATIONS = [
         "action": "api_privacy_data_contractors_update",
         "http": "PUT",
         "path": "/api/privacy/data-contractors/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_contractors_partial_update",
@@ -8667,7 +8667,7 @@ OPERATIONS = [
         "action": "api_privacy_data_contractors_partial_update",
         "http": "PATCH",
         "path": "/api/privacy/data-contractors/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_contractors_destroy",
@@ -8676,7 +8676,7 @@ OPERATIONS = [
         "action": "api_privacy_data_contractors_delete",
         "http": "DELETE",
         "path": "/api/privacy/data-contractors/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_contractors_cascade_info_retrieve",
@@ -8685,7 +8685,7 @@ OPERATIONS = [
         "action": "api_privacy_data_contractors_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/privacy/data-contractors/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_contractors_object_retrieve",
@@ -8694,7 +8694,7 @@ OPERATIONS = [
         "action": "api_privacy_data_contractors_object_retrieve",
         "http": "GET",
         "path": "/api/privacy/data-contractors/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_contractors_batch_action_create",
@@ -8703,7 +8703,7 @@ OPERATIONS = [
         "action": "api_privacy_data_contractors_batch_action_create",
         "http": "POST",
         "path": "/api/privacy/data-contractors/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_contractors_country_retrieve",
@@ -8712,7 +8712,7 @@ OPERATIONS = [
         "action": "api_privacy_data_contractors_country_retrieve",
         "http": "GET",
         "path": "/api/privacy/data-contractors/country/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_contractors_relationship_type_retrieve",
@@ -8721,7 +8721,7 @@ OPERATIONS = [
         "action": "api_privacy_data_contractors_relationship_type_retrieve",
         "http": "GET",
         "path": "/api/privacy/data-contractors/relationship_type/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_recipients_list",
@@ -8730,7 +8730,7 @@ OPERATIONS = [
         "action": "api_privacy_data_recipients_list",
         "http": "GET",
         "path": "/api/privacy/data-recipients/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_privacy_data_recipients_create",
@@ -8739,7 +8739,7 @@ OPERATIONS = [
         "action": "api_privacy_data_recipients_create",
         "http": "POST",
         "path": "/api/privacy/data-recipients/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_recipients_retrieve",
@@ -8748,7 +8748,7 @@ OPERATIONS = [
         "action": "api_privacy_data_recipients_retrieve",
         "http": "GET",
         "path": "/api/privacy/data-recipients/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_recipients_update",
@@ -8757,7 +8757,7 @@ OPERATIONS = [
         "action": "api_privacy_data_recipients_update",
         "http": "PUT",
         "path": "/api/privacy/data-recipients/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_recipients_partial_update",
@@ -8766,7 +8766,7 @@ OPERATIONS = [
         "action": "api_privacy_data_recipients_partial_update",
         "http": "PATCH",
         "path": "/api/privacy/data-recipients/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_recipients_destroy",
@@ -8775,7 +8775,7 @@ OPERATIONS = [
         "action": "api_privacy_data_recipients_delete",
         "http": "DELETE",
         "path": "/api/privacy/data-recipients/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_recipients_cascade_info_retrieve",
@@ -8784,7 +8784,7 @@ OPERATIONS = [
         "action": "api_privacy_data_recipients_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/privacy/data-recipients/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_recipients_object_retrieve",
@@ -8793,7 +8793,7 @@ OPERATIONS = [
         "action": "api_privacy_data_recipients_object_retrieve",
         "http": "GET",
         "path": "/api/privacy/data-recipients/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_recipients_batch_action_create",
@@ -8802,7 +8802,7 @@ OPERATIONS = [
         "action": "api_privacy_data_recipients_batch_action_create",
         "http": "POST",
         "path": "/api/privacy/data-recipients/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_recipients_category_retrieve",
@@ -8811,7 +8811,7 @@ OPERATIONS = [
         "action": "api_privacy_data_recipients_category_retrieve",
         "http": "GET",
         "path": "/api/privacy/data-recipients/category/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_subjects_list",
@@ -8820,7 +8820,7 @@ OPERATIONS = [
         "action": "api_privacy_data_subjects_list",
         "http": "GET",
         "path": "/api/privacy/data-subjects/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_privacy_data_subjects_create",
@@ -8829,7 +8829,7 @@ OPERATIONS = [
         "action": "api_privacy_data_subjects_create",
         "http": "POST",
         "path": "/api/privacy/data-subjects/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_subjects_retrieve",
@@ -8838,7 +8838,7 @@ OPERATIONS = [
         "action": "api_privacy_data_subjects_retrieve",
         "http": "GET",
         "path": "/api/privacy/data-subjects/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_subjects_update",
@@ -8847,7 +8847,7 @@ OPERATIONS = [
         "action": "api_privacy_data_subjects_update",
         "http": "PUT",
         "path": "/api/privacy/data-subjects/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_subjects_partial_update",
@@ -8856,7 +8856,7 @@ OPERATIONS = [
         "action": "api_privacy_data_subjects_partial_update",
         "http": "PATCH",
         "path": "/api/privacy/data-subjects/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_subjects_destroy",
@@ -8865,7 +8865,7 @@ OPERATIONS = [
         "action": "api_privacy_data_subjects_delete",
         "http": "DELETE",
         "path": "/api/privacy/data-subjects/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_subjects_cascade_info_retrieve",
@@ -8874,7 +8874,7 @@ OPERATIONS = [
         "action": "api_privacy_data_subjects_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/privacy/data-subjects/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_subjects_object_retrieve",
@@ -8883,7 +8883,7 @@ OPERATIONS = [
         "action": "api_privacy_data_subjects_object_retrieve",
         "http": "GET",
         "path": "/api/privacy/data-subjects/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_subjects_batch_action_create",
@@ -8892,7 +8892,7 @@ OPERATIONS = [
         "action": "api_privacy_data_subjects_batch_action_create",
         "http": "POST",
         "path": "/api/privacy/data-subjects/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_subjects_category_retrieve",
@@ -8901,7 +8901,7 @@ OPERATIONS = [
         "action": "api_privacy_data_subjects_category_retrieve",
         "http": "GET",
         "path": "/api/privacy/data-subjects/category/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_transfers_list",
@@ -8910,7 +8910,7 @@ OPERATIONS = [
         "action": "api_privacy_data_transfers_list",
         "http": "GET",
         "path": "/api/privacy/data-transfers/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_privacy_data_transfers_create",
@@ -8919,7 +8919,7 @@ OPERATIONS = [
         "action": "api_privacy_data_transfers_create",
         "http": "POST",
         "path": "/api/privacy/data-transfers/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_transfers_retrieve",
@@ -8928,7 +8928,7 @@ OPERATIONS = [
         "action": "api_privacy_data_transfers_retrieve",
         "http": "GET",
         "path": "/api/privacy/data-transfers/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_transfers_update",
@@ -8937,7 +8937,7 @@ OPERATIONS = [
         "action": "api_privacy_data_transfers_update",
         "http": "PUT",
         "path": "/api/privacy/data-transfers/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_transfers_partial_update",
@@ -8946,7 +8946,7 @@ OPERATIONS = [
         "action": "api_privacy_data_transfers_partial_update",
         "http": "PATCH",
         "path": "/api/privacy/data-transfers/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_transfers_destroy",
@@ -8955,7 +8955,7 @@ OPERATIONS = [
         "action": "api_privacy_data_transfers_delete",
         "http": "DELETE",
         "path": "/api/privacy/data-transfers/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_transfers_cascade_info_retrieve",
@@ -8964,7 +8964,7 @@ OPERATIONS = [
         "action": "api_privacy_data_transfers_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/privacy/data-transfers/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_transfers_object_retrieve",
@@ -8973,7 +8973,7 @@ OPERATIONS = [
         "action": "api_privacy_data_transfers_object_retrieve",
         "http": "GET",
         "path": "/api/privacy/data-transfers/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_transfers_batch_action_create",
@@ -8982,7 +8982,7 @@ OPERATIONS = [
         "action": "api_privacy_data_transfers_batch_action_create",
         "http": "POST",
         "path": "/api/privacy/data-transfers/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_transfers_country_retrieve",
@@ -8991,7 +8991,7 @@ OPERATIONS = [
         "action": "api_privacy_data_transfers_country_retrieve",
         "http": "GET",
         "path": "/api/privacy/data-transfers/country/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_data_transfers_transfer_mechanism_retrieve",
@@ -9000,7 +9000,7 @@ OPERATIONS = [
         "action": "api_privacy_data_transfers_transfer_mechanism_retrieve",
         "http": "GET",
         "path": "/api/privacy/data-transfers/transfer_mechanism/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_personal_data_list",
@@ -9009,7 +9009,7 @@ OPERATIONS = [
         "action": "api_privacy_personal_data_list",
         "http": "GET",
         "path": "/api/privacy/personal-data/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_privacy_personal_data_create",
@@ -9018,7 +9018,7 @@ OPERATIONS = [
         "action": "api_privacy_personal_data_create",
         "http": "POST",
         "path": "/api/privacy/personal-data/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_personal_data_retrieve",
@@ -9027,7 +9027,7 @@ OPERATIONS = [
         "action": "api_privacy_personal_data_retrieve",
         "http": "GET",
         "path": "/api/privacy/personal-data/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_personal_data_update",
@@ -9036,7 +9036,7 @@ OPERATIONS = [
         "action": "api_privacy_personal_data_update",
         "http": "PUT",
         "path": "/api/privacy/personal-data/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_personal_data_partial_update",
@@ -9045,7 +9045,7 @@ OPERATIONS = [
         "action": "api_privacy_personal_data_partial_update",
         "http": "PATCH",
         "path": "/api/privacy/personal-data/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_personal_data_destroy",
@@ -9054,7 +9054,7 @@ OPERATIONS = [
         "action": "api_privacy_personal_data_delete",
         "http": "DELETE",
         "path": "/api/privacy/personal-data/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_personal_data_cascade_info_retrieve",
@@ -9063,7 +9063,7 @@ OPERATIONS = [
         "action": "api_privacy_personal_data_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/privacy/personal-data/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_personal_data_object_retrieve",
@@ -9072,7 +9072,7 @@ OPERATIONS = [
         "action": "api_privacy_personal_data_object_retrieve",
         "http": "GET",
         "path": "/api/privacy/personal-data/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_personal_data_batch_action_create",
@@ -9081,7 +9081,7 @@ OPERATIONS = [
         "action": "api_privacy_personal_data_batch_action_create",
         "http": "POST",
         "path": "/api/privacy/personal-data/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_personal_data_batch_create_create",
@@ -9090,7 +9090,7 @@ OPERATIONS = [
         "action": "api_privacy_personal_data_batch_create_create",
         "http": "POST",
         "path": "/api/privacy/personal-data/batch-create/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_personal_data_category_retrieve",
@@ -9099,7 +9099,7 @@ OPERATIONS = [
         "action": "api_privacy_personal_data_category_retrieve",
         "http": "GET",
         "path": "/api/privacy/personal-data/category/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_personal_data_deletion_policy_retrieve",
@@ -9108,7 +9108,7 @@ OPERATIONS = [
         "action": "api_privacy_personal_data_deletion_policy_retrieve",
         "http": "GET",
         "path": "/api/privacy/personal-data/deletion_policy/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_personal_data_is_sensitive_retrieve",
@@ -9117,7 +9117,7 @@ OPERATIONS = [
         "action": "api_privacy_personal_data_is_sensitive_retrieve",
         "http": "GET",
         "path": "/api/privacy/personal-data/is_sensitive/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_processing_natures_list",
@@ -9126,7 +9126,7 @@ OPERATIONS = [
         "action": "api_privacy_processing_natures_list",
         "http": "GET",
         "path": "/api/privacy/processing-natures/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_privacy_processing_natures_create",
@@ -9135,7 +9135,7 @@ OPERATIONS = [
         "action": "api_privacy_processing_natures_create",
         "http": "POST",
         "path": "/api/privacy/processing-natures/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_processing_natures_retrieve",
@@ -9144,7 +9144,7 @@ OPERATIONS = [
         "action": "api_privacy_processing_natures_retrieve",
         "http": "GET",
         "path": "/api/privacy/processing-natures/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_processing_natures_update",
@@ -9153,7 +9153,7 @@ OPERATIONS = [
         "action": "api_privacy_processing_natures_update",
         "http": "PUT",
         "path": "/api/privacy/processing-natures/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_processing_natures_partial_update",
@@ -9162,7 +9162,7 @@ OPERATIONS = [
         "action": "api_privacy_processing_natures_partial_update",
         "http": "PATCH",
         "path": "/api/privacy/processing-natures/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_processing_natures_destroy",
@@ -9171,7 +9171,7 @@ OPERATIONS = [
         "action": "api_privacy_processing_natures_delete",
         "http": "DELETE",
         "path": "/api/privacy/processing-natures/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_processing_natures_cascade_info_retrieve",
@@ -9180,7 +9180,7 @@ OPERATIONS = [
         "action": "api_privacy_processing_natures_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/privacy/processing-natures/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_processing_natures_object_retrieve",
@@ -9189,7 +9189,7 @@ OPERATIONS = [
         "action": "api_privacy_processing_natures_object_retrieve",
         "http": "GET",
         "path": "/api/privacy/processing-natures/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_processing_natures_batch_action_create",
@@ -9198,7 +9198,7 @@ OPERATIONS = [
         "action": "api_privacy_processing_natures_batch_action_create",
         "http": "POST",
         "path": "/api/privacy/processing-natures/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_processings_list",
@@ -9207,7 +9207,7 @@ OPERATIONS = [
         "action": "api_privacy_processings_list",
         "http": "GET",
         "path": "/api/privacy/processings/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_privacy_processings_create",
@@ -9216,7 +9216,7 @@ OPERATIONS = [
         "action": "api_privacy_processings_create",
         "http": "POST",
         "path": "/api/privacy/processings/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_processings_retrieve",
@@ -9225,7 +9225,7 @@ OPERATIONS = [
         "action": "api_privacy_processings_retrieve",
         "http": "GET",
         "path": "/api/privacy/processings/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_processings_update",
@@ -9234,7 +9234,7 @@ OPERATIONS = [
         "action": "api_privacy_processings_update",
         "http": "PUT",
         "path": "/api/privacy/processings/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_processings_partial_update",
@@ -9243,7 +9243,7 @@ OPERATIONS = [
         "action": "api_privacy_processings_partial_update",
         "http": "PATCH",
         "path": "/api/privacy/processings/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_processings_destroy",
@@ -9252,7 +9252,7 @@ OPERATIONS = [
         "action": "api_privacy_processings_delete",
         "http": "DELETE",
         "path": "/api/privacy/processings/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_processings_cascade_info_retrieve",
@@ -9261,7 +9261,7 @@ OPERATIONS = [
         "action": "api_privacy_processings_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/privacy/processings/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_processings_object_retrieve",
@@ -9270,7 +9270,7 @@ OPERATIONS = [
         "action": "api_privacy_processings_object_retrieve",
         "http": "GET",
         "path": "/api/privacy/processings/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_processings_agg_metrics_retrieve",
@@ -9279,7 +9279,7 @@ OPERATIONS = [
         "action": "api_privacy_processings_agg_metrics_retrieve",
         "http": "GET",
         "path": "/api/privacy/processings/agg_metrics/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_processings_assigned_to_retrieve",
@@ -9288,7 +9288,7 @@ OPERATIONS = [
         "action": "api_privacy_processings_assigned_to_retrieve",
         "http": "GET",
         "path": "/api/privacy/processings/assigned_to/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_processings_batch_action_create",
@@ -9297,7 +9297,7 @@ OPERATIONS = [
         "action": "api_privacy_processings_batch_action_create",
         "http": "POST",
         "path": "/api/privacy/processings/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_processings_export_csv_retrieve",
@@ -9306,7 +9306,7 @@ OPERATIONS = [
         "action": "api_privacy_processings_export_csv_retrieve",
         "http": "GET",
         "path": "/api/privacy/processings/export_csv/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_processings_export_xlsx_retrieve",
@@ -9315,7 +9315,7 @@ OPERATIONS = [
         "action": "api_privacy_processings_export_xlsx_retrieve",
         "http": "GET",
         "path": "/api/privacy/processings/export_xlsx/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_processings_metrics_retrieve",
@@ -9324,7 +9324,7 @@ OPERATIONS = [
         "action": "api_privacy_processings_metrics_retrieve",
         "http": "GET",
         "path": "/api/privacy/processings/metrics/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_processings_status_retrieve",
@@ -9333,7 +9333,7 @@ OPERATIONS = [
         "action": "api_privacy_processings_status_retrieve",
         "http": "GET",
         "path": "/api/privacy/processings/status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_purposes_list",
@@ -9342,7 +9342,7 @@ OPERATIONS = [
         "action": "api_privacy_purposes_list",
         "http": "GET",
         "path": "/api/privacy/purposes/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_privacy_purposes_create",
@@ -9351,7 +9351,7 @@ OPERATIONS = [
         "action": "api_privacy_purposes_create",
         "http": "POST",
         "path": "/api/privacy/purposes/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_purposes_retrieve",
@@ -9360,7 +9360,7 @@ OPERATIONS = [
         "action": "api_privacy_purposes_retrieve",
         "http": "GET",
         "path": "/api/privacy/purposes/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_purposes_update",
@@ -9369,7 +9369,7 @@ OPERATIONS = [
         "action": "api_privacy_purposes_update",
         "http": "PUT",
         "path": "/api/privacy/purposes/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_purposes_partial_update",
@@ -9378,7 +9378,7 @@ OPERATIONS = [
         "action": "api_privacy_purposes_partial_update",
         "http": "PATCH",
         "path": "/api/privacy/purposes/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_purposes_destroy",
@@ -9387,7 +9387,7 @@ OPERATIONS = [
         "action": "api_privacy_purposes_delete",
         "http": "DELETE",
         "path": "/api/privacy/purposes/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_purposes_cascade_info_retrieve",
@@ -9396,7 +9396,7 @@ OPERATIONS = [
         "action": "api_privacy_purposes_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/privacy/purposes/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_purposes_object_retrieve",
@@ -9405,7 +9405,7 @@ OPERATIONS = [
         "action": "api_privacy_purposes_object_retrieve",
         "http": "GET",
         "path": "/api/privacy/purposes/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_purposes_article_9_condition_retrieve",
@@ -9414,7 +9414,7 @@ OPERATIONS = [
         "action": "api_privacy_purposes_article_9_condition_retrieve",
         "http": "GET",
         "path": "/api/privacy/purposes/article_9_condition/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_purposes_batch_action_create",
@@ -9423,7 +9423,7 @@ OPERATIONS = [
         "action": "api_privacy_purposes_batch_action_create",
         "http": "POST",
         "path": "/api/privacy/purposes/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_purposes_legal_basis_retrieve",
@@ -9432,7 +9432,7 @@ OPERATIONS = [
         "action": "api_privacy_purposes_legal_basis_retrieve",
         "http": "GET",
         "path": "/api/privacy/purposes/legal_basis/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_right_requests_list",
@@ -9441,7 +9441,7 @@ OPERATIONS = [
         "action": "api_privacy_right_requests_list",
         "http": "GET",
         "path": "/api/privacy/right-requests/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_privacy_right_requests_create",
@@ -9450,7 +9450,7 @@ OPERATIONS = [
         "action": "api_privacy_right_requests_create",
         "http": "POST",
         "path": "/api/privacy/right-requests/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_right_requests_retrieve",
@@ -9459,7 +9459,7 @@ OPERATIONS = [
         "action": "api_privacy_right_requests_retrieve",
         "http": "GET",
         "path": "/api/privacy/right-requests/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_right_requests_update",
@@ -9468,7 +9468,7 @@ OPERATIONS = [
         "action": "api_privacy_right_requests_update",
         "http": "PUT",
         "path": "/api/privacy/right-requests/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_right_requests_partial_update",
@@ -9477,7 +9477,7 @@ OPERATIONS = [
         "action": "api_privacy_right_requests_partial_update",
         "http": "PATCH",
         "path": "/api/privacy/right-requests/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_right_requests_destroy",
@@ -9486,7 +9486,7 @@ OPERATIONS = [
         "action": "api_privacy_right_requests_delete",
         "http": "DELETE",
         "path": "/api/privacy/right-requests/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_right_requests_cascade_info_retrieve",
@@ -9495,7 +9495,7 @@ OPERATIONS = [
         "action": "api_privacy_right_requests_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/privacy/right-requests/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_right_requests_object_retrieve",
@@ -9504,7 +9504,7 @@ OPERATIONS = [
         "action": "api_privacy_right_requests_object_retrieve",
         "http": "GET",
         "path": "/api/privacy/right-requests/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_right_requests_batch_action_create",
@@ -9513,7 +9513,7 @@ OPERATIONS = [
         "action": "api_privacy_right_requests_batch_action_create",
         "http": "POST",
         "path": "/api/privacy/right-requests/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_right_requests_owner_retrieve",
@@ -9522,7 +9522,7 @@ OPERATIONS = [
         "action": "api_privacy_right_requests_owner_retrieve",
         "http": "GET",
         "path": "/api/privacy/right-requests/owner/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_right_requests_request_type_retrieve",
@@ -9531,7 +9531,7 @@ OPERATIONS = [
         "action": "api_privacy_right_requests_request_type_retrieve",
         "http": "GET",
         "path": "/api/privacy/right-requests/request_type/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_privacy_right_requests_status_retrieve",
@@ -9540,7 +9540,7 @@ OPERATIONS = [
         "action": "api_privacy_right_requests_status_retrieve",
         "http": "GET",
         "path": "/api/privacy/right-requests/status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_accreditations_list",
@@ -9549,7 +9549,7 @@ OPERATIONS = [
         "action": "api_pmbok_accreditations_list",
         "http": "GET",
         "path": "/api/pmbok/accreditations/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_pmbok_accreditations_create",
@@ -9558,7 +9558,7 @@ OPERATIONS = [
         "action": "api_pmbok_accreditations_create",
         "http": "POST",
         "path": "/api/pmbok/accreditations/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_accreditations_retrieve",
@@ -9567,7 +9567,7 @@ OPERATIONS = [
         "action": "api_pmbok_accreditations_retrieve",
         "http": "GET",
         "path": "/api/pmbok/accreditations/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_accreditations_update",
@@ -9576,7 +9576,7 @@ OPERATIONS = [
         "action": "api_pmbok_accreditations_update",
         "http": "PUT",
         "path": "/api/pmbok/accreditations/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_accreditations_partial_update",
@@ -9585,7 +9585,7 @@ OPERATIONS = [
         "action": "api_pmbok_accreditations_partial_update",
         "http": "PATCH",
         "path": "/api/pmbok/accreditations/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_accreditations_destroy",
@@ -9594,7 +9594,7 @@ OPERATIONS = [
         "action": "api_pmbok_accreditations_delete",
         "http": "DELETE",
         "path": "/api/pmbok/accreditations/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_accreditations_cascade_info_retrieve",
@@ -9603,7 +9603,7 @@ OPERATIONS = [
         "action": "api_pmbok_accreditations_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/pmbok/accreditations/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_accreditations_object_retrieve",
@@ -9612,7 +9612,7 @@ OPERATIONS = [
         "action": "api_pmbok_accreditations_object_retrieve",
         "http": "GET",
         "path": "/api/pmbok/accreditations/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_accreditations_batch_action_create",
@@ -9621,7 +9621,7 @@ OPERATIONS = [
         "action": "api_pmbok_accreditations_batch_action_create",
         "http": "POST",
         "path": "/api/pmbok/accreditations/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_accreditations_category_retrieve",
@@ -9630,7 +9630,7 @@ OPERATIONS = [
         "action": "api_pmbok_accreditations_category_retrieve",
         "http": "GET",
         "path": "/api/pmbok/accreditations/category/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_accreditations_status_retrieve",
@@ -9639,7 +9639,7 @@ OPERATIONS = [
         "action": "api_pmbok_accreditations_status_retrieve",
         "http": "GET",
         "path": "/api/pmbok/accreditations/status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_generic_collections_list",
@@ -9648,7 +9648,7 @@ OPERATIONS = [
         "action": "api_pmbok_generic_collections_list",
         "http": "GET",
         "path": "/api/pmbok/generic-collections/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_pmbok_generic_collections_create",
@@ -9657,7 +9657,7 @@ OPERATIONS = [
         "action": "api_pmbok_generic_collections_create",
         "http": "POST",
         "path": "/api/pmbok/generic-collections/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_generic_collections_retrieve",
@@ -9666,7 +9666,7 @@ OPERATIONS = [
         "action": "api_pmbok_generic_collections_retrieve",
         "http": "GET",
         "path": "/api/pmbok/generic-collections/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_generic_collections_update",
@@ -9675,7 +9675,7 @@ OPERATIONS = [
         "action": "api_pmbok_generic_collections_update",
         "http": "PUT",
         "path": "/api/pmbok/generic-collections/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_generic_collections_partial_update",
@@ -9684,7 +9684,7 @@ OPERATIONS = [
         "action": "api_pmbok_generic_collections_partial_update",
         "http": "PATCH",
         "path": "/api/pmbok/generic-collections/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_generic_collections_destroy",
@@ -9693,7 +9693,7 @@ OPERATIONS = [
         "action": "api_pmbok_generic_collections_delete",
         "http": "DELETE",
         "path": "/api/pmbok/generic-collections/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_generic_collections_cascade_info_retrieve",
@@ -9702,7 +9702,7 @@ OPERATIONS = [
         "action": "api_pmbok_generic_collections_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/pmbok/generic-collections/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_generic_collections_object_retrieve",
@@ -9711,7 +9711,7 @@ OPERATIONS = [
         "action": "api_pmbok_generic_collections_object_retrieve",
         "http": "GET",
         "path": "/api/pmbok/generic-collections/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_generic_collections_batch_action_create",
@@ -9720,7 +9720,7 @@ OPERATIONS = [
         "action": "api_pmbok_generic_collections_batch_action_create",
         "http": "POST",
         "path": "/api/pmbok/generic-collections/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_generic_collections_status_retrieve",
@@ -9729,7 +9729,7 @@ OPERATIONS = [
         "action": "api_pmbok_generic_collections_status_retrieve",
         "http": "GET",
         "path": "/api/pmbok/generic-collections/status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_projects_list",
@@ -9738,7 +9738,7 @@ OPERATIONS = [
         "action": "api_pmbok_projects_list",
         "http": "GET",
         "path": "/api/pmbok/projects/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_pmbok_projects_create",
@@ -9747,7 +9747,7 @@ OPERATIONS = [
         "action": "api_pmbok_projects_create",
         "http": "POST",
         "path": "/api/pmbok/projects/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_projects_retrieve",
@@ -9756,7 +9756,7 @@ OPERATIONS = [
         "action": "api_pmbok_projects_retrieve",
         "http": "GET",
         "path": "/api/pmbok/projects/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_projects_update",
@@ -9765,7 +9765,7 @@ OPERATIONS = [
         "action": "api_pmbok_projects_update",
         "http": "PUT",
         "path": "/api/pmbok/projects/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_projects_partial_update",
@@ -9774,7 +9774,7 @@ OPERATIONS = [
         "action": "api_pmbok_projects_partial_update",
         "http": "PATCH",
         "path": "/api/pmbok/projects/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_projects_destroy",
@@ -9783,7 +9783,7 @@ OPERATIONS = [
         "action": "api_pmbok_projects_delete",
         "http": "DELETE",
         "path": "/api/pmbok/projects/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_projects_cascade_info_retrieve",
@@ -9792,7 +9792,7 @@ OPERATIONS = [
         "action": "api_pmbok_projects_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/pmbok/projects/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_projects_object_retrieve",
@@ -9801,7 +9801,7 @@ OPERATIONS = [
         "action": "api_pmbok_projects_object_retrieve",
         "http": "GET",
         "path": "/api/pmbok/projects/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_projects_batch_action_create",
@@ -9810,7 +9810,7 @@ OPERATIONS = [
         "action": "api_pmbok_projects_batch_action_create",
         "http": "POST",
         "path": "/api/pmbok/projects/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_projects_currencies_retrieve",
@@ -9819,7 +9819,7 @@ OPERATIONS = [
         "action": "api_pmbok_projects_currencies_retrieve",
         "http": "GET",
         "path": "/api/pmbok/projects/currencies/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_projects_kind_retrieve",
@@ -9828,7 +9828,7 @@ OPERATIONS = [
         "action": "api_pmbok_projects_kind_retrieve",
         "http": "GET",
         "path": "/api/pmbok/projects/kind/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_projects_priority_retrieve",
@@ -9837,7 +9837,7 @@ OPERATIONS = [
         "action": "api_pmbok_projects_priority_retrieve",
         "http": "GET",
         "path": "/api/pmbok/projects/priority/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_responsibility_assignments_list",
@@ -9846,7 +9846,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_assignments_list",
         "http": "GET",
         "path": "/api/pmbok/responsibility-assignments/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_pmbok_responsibility_assignments_retrieve",
@@ -9855,7 +9855,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_assignments_retrieve",
         "http": "GET",
         "path": "/api/pmbok/responsibility-assignments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_responsibility_assignments_cascade_info_retrieve",
@@ -9864,7 +9864,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_assignments_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/pmbok/responsibility-assignments/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_responsibility_assignments_object_retrieve",
@@ -9873,7 +9873,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_assignments_object_retrieve",
         "http": "GET",
         "path": "/api/pmbok/responsibility-assignments/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_responsibility_matrices_list",
@@ -9882,7 +9882,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_matrices_list",
         "http": "GET",
         "path": "/api/pmbok/responsibility-matrices/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_pmbok_responsibility_matrices_create",
@@ -9891,7 +9891,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_matrices_create",
         "http": "POST",
         "path": "/api/pmbok/responsibility-matrices/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_responsibility_matrices_retrieve",
@@ -9900,7 +9900,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_matrices_retrieve",
         "http": "GET",
         "path": "/api/pmbok/responsibility-matrices/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_responsibility_matrices_update",
@@ -9909,7 +9909,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_matrices_update",
         "http": "PUT",
         "path": "/api/pmbok/responsibility-matrices/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_responsibility_matrices_partial_update",
@@ -9918,7 +9918,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_matrices_partial_update",
         "http": "PATCH",
         "path": "/api/pmbok/responsibility-matrices/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_responsibility_matrices_destroy",
@@ -9927,7 +9927,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_matrices_delete",
         "http": "DELETE",
         "path": "/api/pmbok/responsibility-matrices/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_responsibility_matrices_cascade_info_retrieve",
@@ -9936,7 +9936,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_matrices_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/pmbok/responsibility-matrices/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_responsibility_matrices_cycle_cell_create",
@@ -9945,7 +9945,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_matrices_cycle_cell_create",
         "http": "POST",
         "path": "/api/pmbok/responsibility-matrices/{id}/cycle-cell/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_responsibility_matrices_object_retrieve",
@@ -9954,7 +9954,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_matrices_object_retrieve",
         "http": "GET",
         "path": "/api/pmbok/responsibility-matrices/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_responsibility_matrices_reorder_activities_create",
@@ -9963,7 +9963,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_matrices_reorder_activities_create",
         "http": "POST",
         "path": "/api/pmbok/responsibility-matrices/{id}/reorder-activities/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_responsibility_matrices_reorder_actors_create",
@@ -9972,7 +9972,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_matrices_reorder_actors_create",
         "http": "POST",
         "path": "/api/pmbok/responsibility-matrices/{id}/reorder-actors/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_responsibility_matrices_batch_action_create",
@@ -9981,7 +9981,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_matrices_batch_action_create",
         "http": "POST",
         "path": "/api/pmbok/responsibility-matrices/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_responsibility_matrices_preset_retrieve",
@@ -9990,7 +9990,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_matrices_preset_retrieve",
         "http": "GET",
         "path": "/api/pmbok/responsibility-matrices/preset/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_responsibility_matrix_activities_list",
@@ -9999,7 +9999,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_matrix_activities_list",
         "http": "GET",
         "path": "/api/pmbok/responsibility-matrix-activities/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_pmbok_responsibility_matrix_activities_create",
@@ -10008,7 +10008,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_matrix_activities_create",
         "http": "POST",
         "path": "/api/pmbok/responsibility-matrix-activities/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_responsibility_matrix_activities_retrieve",
@@ -10017,7 +10017,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_matrix_activities_retrieve",
         "http": "GET",
         "path": "/api/pmbok/responsibility-matrix-activities/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_responsibility_matrix_activities_update",
@@ -10026,7 +10026,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_matrix_activities_update",
         "http": "PUT",
         "path": "/api/pmbok/responsibility-matrix-activities/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_responsibility_matrix_activities_partial_update",
@@ -10035,7 +10035,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_matrix_activities_partial_update",
         "http": "PATCH",
         "path": "/api/pmbok/responsibility-matrix-activities/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_responsibility_matrix_activities_destroy",
@@ -10044,7 +10044,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_matrix_activities_delete",
         "http": "DELETE",
         "path": "/api/pmbok/responsibility-matrix-activities/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_responsibility_matrix_activities_cascade_info_retrieve",
@@ -10053,7 +10053,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_matrix_activities_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/pmbok/responsibility-matrix-activities/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_responsibility_matrix_activities_object_retrieve",
@@ -10062,7 +10062,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_matrix_activities_object_retrieve",
         "http": "GET",
         "path": "/api/pmbok/responsibility-matrix-activities/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_responsibility_matrix_activities_batch_action_create",
@@ -10071,7 +10071,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_matrix_activities_batch_action_create",
         "http": "POST",
         "path": "/api/pmbok/responsibility-matrix-activities/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_responsibility_matrix_actors_list",
@@ -10080,7 +10080,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_matrix_actors_list",
         "http": "GET",
         "path": "/api/pmbok/responsibility-matrix-actors/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_pmbok_responsibility_matrix_actors_create",
@@ -10089,7 +10089,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_matrix_actors_create",
         "http": "POST",
         "path": "/api/pmbok/responsibility-matrix-actors/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_responsibility_matrix_actors_retrieve",
@@ -10098,7 +10098,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_matrix_actors_retrieve",
         "http": "GET",
         "path": "/api/pmbok/responsibility-matrix-actors/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_responsibility_matrix_actors_update",
@@ -10107,7 +10107,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_matrix_actors_update",
         "http": "PUT",
         "path": "/api/pmbok/responsibility-matrix-actors/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_responsibility_matrix_actors_partial_update",
@@ -10116,7 +10116,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_matrix_actors_partial_update",
         "http": "PATCH",
         "path": "/api/pmbok/responsibility-matrix-actors/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_responsibility_matrix_actors_destroy",
@@ -10125,7 +10125,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_matrix_actors_delete",
         "http": "DELETE",
         "path": "/api/pmbok/responsibility-matrix-actors/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_responsibility_matrix_actors_cascade_info_retrieve",
@@ -10134,7 +10134,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_matrix_actors_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/pmbok/responsibility-matrix-actors/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_responsibility_matrix_actors_object_retrieve",
@@ -10143,7 +10143,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_matrix_actors_object_retrieve",
         "http": "GET",
         "path": "/api/pmbok/responsibility-matrix-actors/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_responsibility_matrix_actors_batch_action_create",
@@ -10152,7 +10152,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_matrix_actors_batch_action_create",
         "http": "POST",
         "path": "/api/pmbok/responsibility-matrix-actors/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_responsibility_roles_list",
@@ -10161,7 +10161,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_roles_list",
         "http": "GET",
         "path": "/api/pmbok/responsibility-roles/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_pmbok_responsibility_roles_retrieve",
@@ -10170,7 +10170,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_roles_retrieve",
         "http": "GET",
         "path": "/api/pmbok/responsibility-roles/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_responsibility_roles_cascade_info_retrieve",
@@ -10179,7 +10179,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_roles_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/pmbok/responsibility-roles/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_responsibility_roles_object_retrieve",
@@ -10188,7 +10188,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_roles_object_retrieve",
         "http": "GET",
         "path": "/api/pmbok/responsibility-roles/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_pmbok_responsibility_roles_taxonomy_retrieve",
@@ -10197,7 +10197,7 @@ OPERATIONS = [
         "action": "api_pmbok_responsibility_roles_taxonomy_retrieve",
         "http": "GET",
         "path": "/api/pmbok/responsibility-roles/taxonomy/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_asset_assessments_list",
@@ -10206,7 +10206,7 @@ OPERATIONS = [
         "action": "api_resilience_asset_assessments_list",
         "http": "GET",
         "path": "/api/resilience/asset-assessments/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_resilience_asset_assessments_create",
@@ -10215,7 +10215,7 @@ OPERATIONS = [
         "action": "api_resilience_asset_assessments_create",
         "http": "POST",
         "path": "/api/resilience/asset-assessments/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_asset_assessments_retrieve",
@@ -10224,7 +10224,7 @@ OPERATIONS = [
         "action": "api_resilience_asset_assessments_retrieve",
         "http": "GET",
         "path": "/api/resilience/asset-assessments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_asset_assessments_update",
@@ -10233,7 +10233,7 @@ OPERATIONS = [
         "action": "api_resilience_asset_assessments_update",
         "http": "PUT",
         "path": "/api/resilience/asset-assessments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_asset_assessments_partial_update",
@@ -10242,7 +10242,7 @@ OPERATIONS = [
         "action": "api_resilience_asset_assessments_partial_update",
         "http": "PATCH",
         "path": "/api/resilience/asset-assessments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_asset_assessments_destroy",
@@ -10251,7 +10251,7 @@ OPERATIONS = [
         "action": "api_resilience_asset_assessments_delete",
         "http": "DELETE",
         "path": "/api/resilience/asset-assessments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_asset_assessments_cascade_info_retrieve",
@@ -10260,7 +10260,7 @@ OPERATIONS = [
         "action": "api_resilience_asset_assessments_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/resilience/asset-assessments/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_asset_assessments_dependency_graph_retrieve",
@@ -10269,7 +10269,7 @@ OPERATIONS = [
         "action": "api_resilience_asset_assessments_dependency_graph_retrieve",
         "http": "GET",
         "path": "/api/resilience/asset-assessments/{id}/dependency-graph/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_asset_assessments_metrics_retrieve",
@@ -10278,7 +10278,7 @@ OPERATIONS = [
         "action": "api_resilience_asset_assessments_metrics_retrieve",
         "http": "GET",
         "path": "/api/resilience/asset-assessments/{id}/metrics/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_asset_assessments_object_retrieve",
@@ -10287,7 +10287,7 @@ OPERATIONS = [
         "action": "api_resilience_asset_assessments_object_retrieve",
         "http": "GET",
         "path": "/api/resilience/asset-assessments/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_asset_assessments_quali_impact_retrieve",
@@ -10296,7 +10296,7 @@ OPERATIONS = [
         "action": "api_resilience_asset_assessments_quali_impact_retrieve",
         "http": "GET",
         "path": "/api/resilience/asset-assessments/{id}/quali_impact/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_asset_assessments_risk_matrix_retrieve",
@@ -10305,7 +10305,7 @@ OPERATIONS = [
         "action": "api_resilience_asset_assessments_risk_matrix_retrieve",
         "http": "GET",
         "path": "/api/resilience/asset-assessments/{id}/risk-matrix/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_asset_assessments_batch_action_create",
@@ -10314,7 +10314,7 @@ OPERATIONS = [
         "action": "api_resilience_asset_assessments_batch_action_create",
         "http": "POST",
         "path": "/api/resilience/asset-assessments/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_business_impact_analysis_list",
@@ -10323,7 +10323,7 @@ OPERATIONS = [
         "action": "api_resilience_business_impact_analysis_list",
         "http": "GET",
         "path": "/api/resilience/business-impact-analysis/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_resilience_business_impact_analysis_create",
@@ -10332,7 +10332,7 @@ OPERATIONS = [
         "action": "api_resilience_business_impact_analysis_create",
         "http": "POST",
         "path": "/api/resilience/business-impact-analysis/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_business_impact_analysis_retrieve",
@@ -10341,7 +10341,7 @@ OPERATIONS = [
         "action": "api_resilience_business_impact_analysis_retrieve",
         "http": "GET",
         "path": "/api/resilience/business-impact-analysis/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_business_impact_analysis_update",
@@ -10350,7 +10350,7 @@ OPERATIONS = [
         "action": "api_resilience_business_impact_analysis_update",
         "http": "PUT",
         "path": "/api/resilience/business-impact-analysis/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_business_impact_analysis_partial_update",
@@ -10359,7 +10359,7 @@ OPERATIONS = [
         "action": "api_resilience_business_impact_analysis_partial_update",
         "http": "PATCH",
         "path": "/api/resilience/business-impact-analysis/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_business_impact_analysis_destroy",
@@ -10368,7 +10368,7 @@ OPERATIONS = [
         "action": "api_resilience_business_impact_analysis_delete",
         "http": "DELETE",
         "path": "/api/resilience/business-impact-analysis/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_business_impact_analysis_build_table_retrieve",
@@ -10377,7 +10377,7 @@ OPERATIONS = [
         "action": "api_resilience_business_impact_analysis_build_table_retrieve",
         "http": "GET",
         "path": "/api/resilience/business-impact-analysis/{id}/build-table/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_business_impact_analysis_cascade_info_retrieve",
@@ -10386,7 +10386,7 @@ OPERATIONS = [
         "action": "api_resilience_business_impact_analysis_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/resilience/business-impact-analysis/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_business_impact_analysis_metrics_retrieve",
@@ -10395,7 +10395,7 @@ OPERATIONS = [
         "action": "api_resilience_business_impact_analysis_metrics_retrieve",
         "http": "GET",
         "path": "/api/resilience/business-impact-analysis/{id}/metrics/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_business_impact_analysis_object_retrieve",
@@ -10404,7 +10404,7 @@ OPERATIONS = [
         "action": "api_resilience_business_impact_analysis_object_retrieve",
         "http": "GET",
         "path": "/api/resilience/business-impact-analysis/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_business_impact_analysis_xlsx_retrieve",
@@ -10413,7 +10413,7 @@ OPERATIONS = [
         "action": "api_resilience_business_impact_analysis_xlsx_retrieve",
         "http": "GET",
         "path": "/api/resilience/business-impact-analysis/{id}/xlsx/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_business_impact_analysis_batch_action_create",
@@ -10422,7 +10422,7 @@ OPERATIONS = [
         "action": "api_resilience_business_impact_analysis_batch_action_create",
         "http": "POST",
         "path": "/api/resilience/business-impact-analysis/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_business_impact_analysis_export_csv_retrieve",
@@ -10431,7 +10431,7 @@ OPERATIONS = [
         "action": "api_resilience_business_impact_analysis_export_csv_retrieve",
         "http": "GET",
         "path": "/api/resilience/business-impact-analysis/export_csv/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_business_impact_analysis_export_xlsx_retrieve",
@@ -10440,7 +10440,7 @@ OPERATIONS = [
         "action": "api_resilience_business_impact_analysis_export_xlsx_retrieve",
         "http": "GET",
         "path": "/api/resilience/business-impact-analysis/export_xlsx/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_business_impact_analysis_status_retrieve",
@@ -10449,7 +10449,7 @@ OPERATIONS = [
         "action": "api_resilience_business_impact_analysis_status_retrieve",
         "http": "GET",
         "path": "/api/resilience/business-impact-analysis/status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_dora_incident_reports_list",
@@ -10458,7 +10458,7 @@ OPERATIONS = [
         "action": "api_resilience_dora_incident_reports_list",
         "http": "GET",
         "path": "/api/resilience/dora-incident-reports/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_resilience_dora_incident_reports_create",
@@ -10467,7 +10467,7 @@ OPERATIONS = [
         "action": "api_resilience_dora_incident_reports_create",
         "http": "POST",
         "path": "/api/resilience/dora-incident-reports/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_dora_incident_reports_retrieve",
@@ -10476,7 +10476,7 @@ OPERATIONS = [
         "action": "api_resilience_dora_incident_reports_retrieve",
         "http": "GET",
         "path": "/api/resilience/dora-incident-reports/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_dora_incident_reports_update",
@@ -10485,7 +10485,7 @@ OPERATIONS = [
         "action": "api_resilience_dora_incident_reports_update",
         "http": "PUT",
         "path": "/api/resilience/dora-incident-reports/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_dora_incident_reports_partial_update",
@@ -10494,7 +10494,7 @@ OPERATIONS = [
         "action": "api_resilience_dora_incident_reports_partial_update",
         "http": "PATCH",
         "path": "/api/resilience/dora-incident-reports/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_dora_incident_reports_destroy",
@@ -10503,7 +10503,7 @@ OPERATIONS = [
         "action": "api_resilience_dora_incident_reports_delete",
         "http": "DELETE",
         "path": "/api/resilience/dora-incident-reports/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_dora_incident_reports_cascade_info_retrieve",
@@ -10512,7 +10512,7 @@ OPERATIONS = [
         "action": "api_resilience_dora_incident_reports_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/resilience/dora-incident-reports/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_dora_incident_reports_export_json_retrieve",
@@ -10521,7 +10521,7 @@ OPERATIONS = [
         "action": "api_resilience_dora_incident_reports_export_json_retrieve",
         "http": "GET",
         "path": "/api/resilience/dora-incident-reports/{id}/export_json/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_dora_incident_reports_object_retrieve",
@@ -10530,7 +10530,7 @@ OPERATIONS = [
         "action": "api_resilience_dora_incident_reports_object_retrieve",
         "http": "GET",
         "path": "/api/resilience/dora-incident-reports/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_dora_incident_reports_validate_report_retrieve",
@@ -10539,7 +10539,7 @@ OPERATIONS = [
         "action": "api_resilience_dora_incident_reports_validate_report_retrieve",
         "http": "GET",
         "path": "/api/resilience/dora-incident-reports/{id}/validate_report/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_dora_incident_reports_batch_action_create",
@@ -10548,7 +10548,7 @@ OPERATIONS = [
         "action": "api_resilience_dora_incident_reports_batch_action_create",
         "http": "POST",
         "path": "/api/resilience/dora-incident-reports/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_dora_incident_reports_classification_criterion_retrieve",
@@ -10557,7 +10557,7 @@ OPERATIONS = [
         "action": "api_resilience_dora_incident_reports_classification_criterion_retrieve",
         "http": "GET",
         "path": "/api/resilience/dora-incident-reports/classification_criterion/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_dora_incident_reports_incident_classification_retrieve",
@@ -10566,7 +10566,7 @@ OPERATIONS = [
         "action": "api_resilience_dora_incident_reports_incident_classification_retrieve",
         "http": "GET",
         "path": "/api/resilience/dora-incident-reports/incident_classification/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_dora_incident_reports_incident_discovery_retrieve",
@@ -10575,7 +10575,7 @@ OPERATIONS = [
         "action": "api_resilience_dora_incident_reports_incident_discovery_retrieve",
         "http": "GET",
         "path": "/api/resilience/dora-incident-reports/incident_discovery/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_dora_incident_reports_incident_submission_retrieve",
@@ -10584,7 +10584,7 @@ OPERATIONS = [
         "action": "api_resilience_dora_incident_reports_incident_submission_retrieve",
         "http": "GET",
         "path": "/api/resilience/dora-incident-reports/incident_submission/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_dora_incident_reports_info_duration_service_downtime_actual_or_estimate_retrieve",
@@ -10593,7 +10593,7 @@ OPERATIONS = [
         "action": "api_resilience_dora_incident_reports_info_duration_service_downtime_actual_or_estimate_retrieve",
         "http": "GET",
         "path": "/api/resilience/dora-incident-reports/info_duration_service_downtime_actual_or_estimate/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_dora_incident_reports_main_entity_retrieve",
@@ -10602,7 +10602,7 @@ OPERATIONS = [
         "action": "api_resilience_dora_incident_reports_main_entity_retrieve",
         "http": "GET",
         "path": "/api/resilience/dora-incident-reports/main_entity/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_dora_incident_reports_report_currency_retrieve",
@@ -10611,7 +10611,7 @@ OPERATIONS = [
         "action": "api_resilience_dora_incident_reports_report_currency_retrieve",
         "http": "GET",
         "path": "/api/resilience/dora-incident-reports/report_currency/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_dora_incident_reports_reporting_authority_retrieve",
@@ -10620,7 +10620,7 @@ OPERATIONS = [
         "action": "api_resilience_dora_incident_reports_reporting_authority_retrieve",
         "http": "GET",
         "path": "/api/resilience/dora-incident-reports/reporting_authority/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_dora_incident_reports_root_cause_additional_retrieve",
@@ -10629,7 +10629,7 @@ OPERATIONS = [
         "action": "api_resilience_dora_incident_reports_root_cause_additional_retrieve",
         "http": "GET",
         "path": "/api/resilience/dora-incident-reports/root_cause_additional/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_dora_incident_reports_root_cause_detailed_retrieve",
@@ -10638,7 +10638,7 @@ OPERATIONS = [
         "action": "api_resilience_dora_incident_reports_root_cause_detailed_retrieve",
         "http": "GET",
         "path": "/api/resilience/dora-incident-reports/root_cause_detailed/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_dora_incident_reports_root_cause_hl_retrieve",
@@ -10647,7 +10647,7 @@ OPERATIONS = [
         "action": "api_resilience_dora_incident_reports_root_cause_hl_retrieve",
         "http": "GET",
         "path": "/api/resilience/dora-incident-reports/root_cause_hl/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_dora_incident_reports_threat_techniques_retrieve",
@@ -10656,7 +10656,7 @@ OPERATIONS = [
         "action": "api_resilience_dora_incident_reports_threat_techniques_retrieve",
         "http": "GET",
         "path": "/api/resilience/dora-incident-reports/threat_techniques/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_escalation_thresholds_list",
@@ -10665,7 +10665,7 @@ OPERATIONS = [
         "action": "api_resilience_escalation_thresholds_list",
         "http": "GET",
         "path": "/api/resilience/escalation-thresholds/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_resilience_escalation_thresholds_create",
@@ -10674,7 +10674,7 @@ OPERATIONS = [
         "action": "api_resilience_escalation_thresholds_create",
         "http": "POST",
         "path": "/api/resilience/escalation-thresholds/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_escalation_thresholds_retrieve",
@@ -10683,7 +10683,7 @@ OPERATIONS = [
         "action": "api_resilience_escalation_thresholds_retrieve",
         "http": "GET",
         "path": "/api/resilience/escalation-thresholds/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_escalation_thresholds_update",
@@ -10692,7 +10692,7 @@ OPERATIONS = [
         "action": "api_resilience_escalation_thresholds_update",
         "http": "PUT",
         "path": "/api/resilience/escalation-thresholds/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_escalation_thresholds_partial_update",
@@ -10701,7 +10701,7 @@ OPERATIONS = [
         "action": "api_resilience_escalation_thresholds_partial_update",
         "http": "PATCH",
         "path": "/api/resilience/escalation-thresholds/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_escalation_thresholds_destroy",
@@ -10710,7 +10710,7 @@ OPERATIONS = [
         "action": "api_resilience_escalation_thresholds_delete",
         "http": "DELETE",
         "path": "/api/resilience/escalation-thresholds/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_escalation_thresholds_cascade_info_retrieve",
@@ -10719,7 +10719,7 @@ OPERATIONS = [
         "action": "api_resilience_escalation_thresholds_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/resilience/escalation-thresholds/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_escalation_thresholds_object_retrieve",
@@ -10728,7 +10728,7 @@ OPERATIONS = [
         "action": "api_resilience_escalation_thresholds_object_retrieve",
         "http": "GET",
         "path": "/api/resilience/escalation-thresholds/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_escalation_thresholds_quali_impact_retrieve",
@@ -10737,7 +10737,7 @@ OPERATIONS = [
         "action": "api_resilience_escalation_thresholds_quali_impact_retrieve",
         "http": "GET",
         "path": "/api/resilience/escalation-thresholds/{id}/quali_impact/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_escalation_thresholds_risk_matrix_retrieve",
@@ -10746,7 +10746,7 @@ OPERATIONS = [
         "action": "api_resilience_escalation_thresholds_risk_matrix_retrieve",
         "http": "GET",
         "path": "/api/resilience/escalation-thresholds/{id}/risk-matrix/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_escalation_thresholds_batch_action_create",
@@ -10755,7 +10755,7 @@ OPERATIONS = [
         "action": "api_resilience_escalation_thresholds_batch_action_create",
         "http": "POST",
         "path": "/api/resilience/escalation-thresholds/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_resilience_escalation_thresholds_quant_unit_retrieve",
@@ -10764,7 +10764,7 @@ OPERATIONS = [
         "action": "api_resilience_escalation_thresholds_quant_unit_retrieve",
         "http": "GET",
         "path": "/api/resilience/escalation-thresholds/quant_unit/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_cwes_list",
@@ -10773,7 +10773,7 @@ OPERATIONS = [
         "action": "api_cwes_list",
         "http": "GET",
         "path": "/api/cwes/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_cwes_create",
@@ -10782,7 +10782,7 @@ OPERATIONS = [
         "action": "api_cwes_create",
         "http": "POST",
         "path": "/api/cwes/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_cwes_retrieve",
@@ -10791,7 +10791,7 @@ OPERATIONS = [
         "action": "api_cwes_retrieve",
         "http": "GET",
         "path": "/api/cwes/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_cwes_update",
@@ -10800,7 +10800,7 @@ OPERATIONS = [
         "action": "api_cwes_update",
         "http": "PUT",
         "path": "/api/cwes/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_cwes_partial_update",
@@ -10809,7 +10809,7 @@ OPERATIONS = [
         "action": "api_cwes_partial_update",
         "http": "PATCH",
         "path": "/api/cwes/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_cwes_destroy",
@@ -10818,7 +10818,7 @@ OPERATIONS = [
         "action": "api_cwes_delete",
         "http": "DELETE",
         "path": "/api/cwes/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_cwes_cascade_info_retrieve",
@@ -10827,7 +10827,7 @@ OPERATIONS = [
         "action": "api_cwes_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/cwes/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_cwes_object_retrieve",
@@ -10836,7 +10836,7 @@ OPERATIONS = [
         "action": "api_cwes_object_retrieve",
         "http": "GET",
         "path": "/api/cwes/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_cwes_autocomplete_retrieve",
@@ -10845,7 +10845,7 @@ OPERATIONS = [
         "action": "api_cwes_autocomplete_retrieve",
         "http": "GET",
         "path": "/api/cwes/autocomplete/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_cwes_batch_action_create",
@@ -10854,7 +10854,7 @@ OPERATIONS = [
         "action": "api_cwes_batch_action_create",
         "http": "POST",
         "path": "/api/cwes/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_cwes_sync_catalog_create",
@@ -10863,7 +10863,7 @@ OPERATIONS = [
         "action": "api_cwes_sync_catalog_create",
         "http": "POST",
         "path": "/api/cwes/sync-catalog/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_acceptances_list",
@@ -10872,7 +10872,7 @@ OPERATIONS = [
         "action": "api_risk_acceptances_list",
         "http": "GET",
         "path": "/api/risk-acceptances/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_risk_acceptances_create",
@@ -10881,7 +10881,7 @@ OPERATIONS = [
         "action": "api_risk_acceptances_create",
         "http": "POST",
         "path": "/api/risk-acceptances/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_acceptances_retrieve",
@@ -10890,7 +10890,7 @@ OPERATIONS = [
         "action": "api_risk_acceptances_retrieve",
         "http": "GET",
         "path": "/api/risk-acceptances/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_acceptances_update",
@@ -10899,7 +10899,7 @@ OPERATIONS = [
         "action": "api_risk_acceptances_update",
         "http": "PUT",
         "path": "/api/risk-acceptances/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_acceptances_partial_update",
@@ -10908,7 +10908,7 @@ OPERATIONS = [
         "action": "api_risk_acceptances_partial_update",
         "http": "PATCH",
         "path": "/api/risk-acceptances/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_acceptances_destroy",
@@ -10917,7 +10917,7 @@ OPERATIONS = [
         "action": "api_risk_acceptances_delete",
         "http": "DELETE",
         "path": "/api/risk-acceptances/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_acceptances_accept_create",
@@ -10926,7 +10926,7 @@ OPERATIONS = [
         "action": "api_risk_acceptances_accept_create",
         "http": "POST",
         "path": "/api/risk-acceptances/{id}/accept/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_acceptances_cascade_info_retrieve",
@@ -10935,7 +10935,7 @@ OPERATIONS = [
         "action": "api_risk_acceptances_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/risk-acceptances/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_acceptances_draft_create",
@@ -10944,7 +10944,7 @@ OPERATIONS = [
         "action": "api_risk_acceptances_draft_create",
         "http": "POST",
         "path": "/api/risk-acceptances/{id}/draft/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_acceptances_object_retrieve",
@@ -10953,7 +10953,7 @@ OPERATIONS = [
         "action": "api_risk_acceptances_object_retrieve",
         "http": "GET",
         "path": "/api/risk-acceptances/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_acceptances_reject_create",
@@ -10962,7 +10962,7 @@ OPERATIONS = [
         "action": "api_risk_acceptances_reject_create",
         "http": "POST",
         "path": "/api/risk-acceptances/{id}/reject/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_acceptances_revoke_create",
@@ -10971,7 +10971,7 @@ OPERATIONS = [
         "action": "api_risk_acceptances_revoke_create",
         "http": "POST",
         "path": "/api/risk-acceptances/{id}/revoke/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_acceptances_submit_create",
@@ -10980,7 +10980,7 @@ OPERATIONS = [
         "action": "api_risk_acceptances_submit_create",
         "http": "POST",
         "path": "/api/risk-acceptances/{id}/submit/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_acceptances_batch_action_create",
@@ -10989,7 +10989,7 @@ OPERATIONS = [
         "action": "api_risk_acceptances_batch_action_create",
         "http": "POST",
         "path": "/api/risk-acceptances/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_acceptances_state_retrieve",
@@ -10998,7 +10998,7 @@ OPERATIONS = [
         "action": "api_risk_acceptances_state_retrieve",
         "http": "GET",
         "path": "/api/risk-acceptances/state/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_acceptances_to_review_retrieve",
@@ -11007,7 +11007,7 @@ OPERATIONS = [
         "action": "api_risk_acceptances_to_review_retrieve",
         "http": "GET",
         "path": "/api/risk-acceptances/to_review/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_acceptances_waiting_retrieve",
@@ -11016,7 +11016,7 @@ OPERATIONS = [
         "action": "api_risk_acceptances_waiting_retrieve",
         "http": "GET",
         "path": "/api/risk-acceptances/waiting/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_assessments_list",
@@ -11025,7 +11025,7 @@ OPERATIONS = [
         "action": "api_risk_assessments_list",
         "http": "GET",
         "path": "/api/risk-assessments/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_risk_assessments_create",
@@ -11034,7 +11034,7 @@ OPERATIONS = [
         "action": "api_risk_assessments_create",
         "http": "POST",
         "path": "/api/risk-assessments/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_assessments_retrieve",
@@ -11043,7 +11043,7 @@ OPERATIONS = [
         "action": "api_risk_assessments_retrieve",
         "http": "GET",
         "path": "/api/risk-assessments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_assessments_update",
@@ -11052,7 +11052,7 @@ OPERATIONS = [
         "action": "api_risk_assessments_update",
         "http": "PUT",
         "path": "/api/risk-assessments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_assessments_partial_update",
@@ -11061,7 +11061,7 @@ OPERATIONS = [
         "action": "api_risk_assessments_partial_update",
         "http": "PATCH",
         "path": "/api/risk-assessments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_assessments_destroy",
@@ -11070,7 +11070,7 @@ OPERATIONS = [
         "action": "api_risk_assessments_delete",
         "http": "DELETE",
         "path": "/api/risk-assessments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_assessments_action_plan_list",
@@ -11079,7 +11079,7 @@ OPERATIONS = [
         "action": "api_risk_assessments_action_plan_list",
         "http": "GET",
         "path": "/api/risk-assessments/{id}/action-plan/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_risk_assessments_action_plan_budget_overview_list",
@@ -11088,7 +11088,7 @@ OPERATIONS = [
         "action": "api_risk_assessments_action_plan_budget_overview_list",
         "http": "GET",
         "path": "/api/risk-assessments/{id}/action-plan/budget-overview/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_risk_assessments_action_plan_excel_retrieve",
@@ -11097,7 +11097,7 @@ OPERATIONS = [
         "action": "api_risk_assessments_action_plan_excel_retrieve",
         "http": "GET",
         "path": "/api/risk-assessments/{id}/action_plan_excel/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_assessments_action_plan_pdf_retrieve",
@@ -11106,7 +11106,7 @@ OPERATIONS = [
         "action": "api_risk_assessments_action_plan_pdf_retrieve",
         "http": "GET",
         "path": "/api/risk-assessments/{id}/action_plan_pdf/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_assessments_cascade_info_retrieve",
@@ -11115,7 +11115,7 @@ OPERATIONS = [
         "action": "api_risk_assessments_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/risk-assessments/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_assessments_convert_to_quantitative_create",
@@ -11124,7 +11124,7 @@ OPERATIONS = [
         "action": "api_risk_assessments_convert_to_quantitative_create",
         "http": "POST",
         "path": "/api/risk-assessments/{id}/convert_to_quantitative/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_assessments_duplicate_create",
@@ -11133,7 +11133,7 @@ OPERATIONS = [
         "action": "api_risk_assessments_duplicate_create",
         "http": "POST",
         "path": "/api/risk-assessments/{id}/duplicate/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_assessments_object_retrieve",
@@ -11142,7 +11142,7 @@ OPERATIONS = [
         "action": "api_risk_assessments_object_retrieve",
         "http": "GET",
         "path": "/api/risk-assessments/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_assessments_quality_check_retrieve_2",
@@ -11151,7 +11151,7 @@ OPERATIONS = [
         "action": "api_risk_assessments_quality_check_retrieve_2",
         "http": "GET",
         "path": "/api/risk-assessments/{id}/quality_check/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_assessments_risk_analytics_retrieve",
@@ -11160,7 +11160,7 @@ OPERATIONS = [
         "action": "api_risk_assessments_risk_analytics_retrieve",
         "http": "GET",
         "path": "/api/risk-assessments/{id}/risk_analytics/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_assessments_risk_assessment_csv_retrieve",
@@ -11169,7 +11169,7 @@ OPERATIONS = [
         "action": "api_risk_assessments_risk_assessment_csv_retrieve",
         "http": "GET",
         "path": "/api/risk-assessments/{id}/risk_assessment_csv/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_assessments_risk_assessment_pdf_retrieve",
@@ -11178,7 +11178,7 @@ OPERATIONS = [
         "action": "api_risk_assessments_risk_assessment_pdf_retrieve",
         "http": "GET",
         "path": "/api/risk-assessments/{id}/risk_assessment_pdf/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_assessments_risk_assessment_xlsx_retrieve",
@@ -11187,7 +11187,7 @@ OPERATIONS = [
         "action": "api_risk_assessments_risk_assessment_xlsx_retrieve",
         "http": "GET",
         "path": "/api/risk-assessments/{id}/risk_assessment_xlsx/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_assessments_risk_timeline_retrieve",
@@ -11196,7 +11196,7 @@ OPERATIONS = [
         "action": "api_risk_assessments_risk_timeline_retrieve",
         "http": "GET",
         "path": "/api/risk-assessments/{id}/risk_timeline/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_assessments_sync_to_actions_create",
@@ -11205,7 +11205,7 @@ OPERATIONS = [
         "action": "api_risk_assessments_sync_to_actions_create",
         "http": "POST",
         "path": "/api/risk-assessments/{id}/sync-to-actions/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_assessments_sync_from_ebios_rm_create",
@@ -11214,7 +11214,7 @@ OPERATIONS = [
         "action": "api_risk_assessments_sync_from_ebios_rm_create",
         "http": "POST",
         "path": "/api/risk-assessments/{id}/sync_from_ebios_rm/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_assessments_sync_preview_retrieve",
@@ -11223,7 +11223,7 @@ OPERATIONS = [
         "action": "api_risk_assessments_sync_preview_retrieve",
         "http": "GET",
         "path": "/api/risk-assessments/{id}/sync_preview/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_assessments_batch_action_create",
@@ -11232,7 +11232,7 @@ OPERATIONS = [
         "action": "api_risk_assessments_batch_action_create",
         "http": "POST",
         "path": "/api/risk-assessments/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_assessments_per_status_retrieve",
@@ -11241,7 +11241,7 @@ OPERATIONS = [
         "action": "api_risk_assessments_per_status_retrieve",
         "http": "GET",
         "path": "/api/risk-assessments/per_status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_assessments_quality_check_retrieve",
@@ -11250,7 +11250,7 @@ OPERATIONS = [
         "action": "api_risk_assessments_quality_check_retrieve",
         "http": "GET",
         "path": "/api/risk-assessments/quality_check/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_assessments_status_retrieve",
@@ -11259,7 +11259,7 @@ OPERATIONS = [
         "action": "api_risk_assessments_status_retrieve",
         "http": "GET",
         "path": "/api/risk-assessments/status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_matrices_list",
@@ -11268,7 +11268,7 @@ OPERATIONS = [
         "action": "api_risk_matrices_list",
         "http": "GET",
         "path": "/api/risk-matrices/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_risk_matrices_create",
@@ -11277,7 +11277,7 @@ OPERATIONS = [
         "action": "api_risk_matrices_create",
         "http": "POST",
         "path": "/api/risk-matrices/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_matrices_retrieve",
@@ -11286,7 +11286,7 @@ OPERATIONS = [
         "action": "api_risk_matrices_retrieve",
         "http": "GET",
         "path": "/api/risk-matrices/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_matrices_update",
@@ -11295,7 +11295,7 @@ OPERATIONS = [
         "action": "api_risk_matrices_update",
         "http": "PUT",
         "path": "/api/risk-matrices/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_matrices_partial_update",
@@ -11304,7 +11304,7 @@ OPERATIONS = [
         "action": "api_risk_matrices_partial_update",
         "http": "PATCH",
         "path": "/api/risk-matrices/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_matrices_destroy",
@@ -11313,7 +11313,7 @@ OPERATIONS = [
         "action": "api_risk_matrices_delete",
         "http": "DELETE",
         "path": "/api/risk-matrices/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_matrices_cascade_info_retrieve",
@@ -11322,7 +11322,7 @@ OPERATIONS = [
         "action": "api_risk_matrices_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/risk-matrices/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_matrices_create_draft_from_create",
@@ -11331,7 +11331,7 @@ OPERATIONS = [
         "action": "api_risk_matrices_create_draft_from_create",
         "http": "POST",
         "path": "/api/risk-matrices/{id}/create-draft-from/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_matrices_discard_draft_create",
@@ -11340,7 +11340,7 @@ OPERATIONS = [
         "action": "api_risk_matrices_discard_draft_create",
         "http": "POST",
         "path": "/api/risk-matrices/{id}/discard-draft/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_matrices_export_yaml_retrieve",
@@ -11349,7 +11349,7 @@ OPERATIONS = [
         "action": "api_risk_matrices_export_yaml_retrieve",
         "http": "GET",
         "path": "/api/risk-matrices/{id}/export-yaml/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_matrices_object_retrieve",
@@ -11358,7 +11358,7 @@ OPERATIONS = [
         "action": "api_risk_matrices_object_retrieve",
         "http": "GET",
         "path": "/api/risk-matrices/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_matrices_publish_draft_create",
@@ -11367,7 +11367,7 @@ OPERATIONS = [
         "action": "api_risk_matrices_publish_draft_create",
         "http": "POST",
         "path": "/api/risk-matrices/{id}/publish-draft/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_matrices_save_draft_partial_update",
@@ -11376,7 +11376,7 @@ OPERATIONS = [
         "action": "api_risk_matrices_save_draft_partial_update",
         "http": "PATCH",
         "path": "/api/risk-matrices/{id}/save-draft/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_matrices_start_editing_create",
@@ -11385,7 +11385,7 @@ OPERATIONS = [
         "action": "api_risk_matrices_start_editing_create",
         "http": "POST",
         "path": "/api/risk-matrices/{id}/start-editing/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_matrices_batch_action_create",
@@ -11394,7 +11394,7 @@ OPERATIONS = [
         "action": "api_risk_matrices_batch_action_create",
         "http": "POST",
         "path": "/api/risk-matrices/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_matrices_colors_retrieve",
@@ -11403,7 +11403,7 @@ OPERATIONS = [
         "action": "api_risk_matrices_colors_retrieve",
         "http": "GET",
         "path": "/api/risk-matrices/colors/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_matrices_create_draft_create",
@@ -11412,7 +11412,7 @@ OPERATIONS = [
         "action": "api_risk_matrices_create_draft_create",
         "http": "POST",
         "path": "/api/risk-matrices/create-draft/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_matrices_ids_retrieve",
@@ -11421,7 +11421,7 @@ OPERATIONS = [
         "action": "api_risk_matrices_ids_retrieve",
         "http": "GET",
         "path": "/api/risk-matrices/ids/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_matrices_impact_retrieve",
@@ -11430,7 +11430,7 @@ OPERATIONS = [
         "action": "api_risk_matrices_impact_retrieve",
         "http": "GET",
         "path": "/api/risk-matrices/impact/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_matrices_import_yaml_create",
@@ -11439,7 +11439,7 @@ OPERATIONS = [
         "action": "api_risk_matrices_import_yaml_create",
         "http": "POST",
         "path": "/api/risk-matrices/import-yaml/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_matrices_probability_retrieve",
@@ -11448,7 +11448,7 @@ OPERATIONS = [
         "action": "api_risk_matrices_probability_retrieve",
         "http": "GET",
         "path": "/api/risk-matrices/probability/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_matrices_provider_retrieve",
@@ -11457,7 +11457,7 @@ OPERATIONS = [
         "action": "api_risk_matrices_provider_retrieve",
         "http": "GET",
         "path": "/api/risk-matrices/provider/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_matrices_risk_retrieve",
@@ -11466,7 +11466,7 @@ OPERATIONS = [
         "action": "api_risk_matrices_risk_retrieve",
         "http": "GET",
         "path": "/api/risk-matrices/risk/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_matrices_used_retrieve",
@@ -11475,7 +11475,7 @@ OPERATIONS = [
         "action": "api_risk_matrices_used_retrieve",
         "http": "GET",
         "path": "/api/risk-matrices/used/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_scenarios_list",
@@ -11484,7 +11484,7 @@ OPERATIONS = [
         "action": "api_risk_scenarios_list",
         "http": "GET",
         "path": "/api/risk-scenarios/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_risk_scenarios_create",
@@ -11493,7 +11493,7 @@ OPERATIONS = [
         "action": "api_risk_scenarios_create",
         "http": "POST",
         "path": "/api/risk-scenarios/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_scenarios_retrieve",
@@ -11502,7 +11502,7 @@ OPERATIONS = [
         "action": "api_risk_scenarios_retrieve",
         "http": "GET",
         "path": "/api/risk-scenarios/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_scenarios_update",
@@ -11511,7 +11511,7 @@ OPERATIONS = [
         "action": "api_risk_scenarios_update",
         "http": "PUT",
         "path": "/api/risk-scenarios/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_scenarios_partial_update",
@@ -11520,7 +11520,7 @@ OPERATIONS = [
         "action": "api_risk_scenarios_partial_update",
         "http": "PATCH",
         "path": "/api/risk-scenarios/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_scenarios_destroy",
@@ -11529,7 +11529,7 @@ OPERATIONS = [
         "action": "api_risk_scenarios_delete",
         "http": "DELETE",
         "path": "/api/risk-scenarios/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_scenarios_cascade_info_retrieve",
@@ -11538,7 +11538,7 @@ OPERATIONS = [
         "action": "api_risk_scenarios_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/risk-scenarios/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_scenarios_impact_retrieve",
@@ -11547,7 +11547,7 @@ OPERATIONS = [
         "action": "api_risk_scenarios_impact_retrieve",
         "http": "GET",
         "path": "/api/risk-scenarios/{id}/impact/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_scenarios_object_retrieve",
@@ -11556,7 +11556,7 @@ OPERATIONS = [
         "action": "api_risk_scenarios_object_retrieve",
         "http": "GET",
         "path": "/api/risk-scenarios/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_scenarios_probability_retrieve",
@@ -11565,7 +11565,7 @@ OPERATIONS = [
         "action": "api_risk_scenarios_probability_retrieve",
         "http": "GET",
         "path": "/api/risk-scenarios/{id}/probability/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_scenarios_strength_of_knowledge_retrieve",
@@ -11574,7 +11574,7 @@ OPERATIONS = [
         "action": "api_risk_scenarios_strength_of_knowledge_retrieve",
         "http": "GET",
         "path": "/api/risk-scenarios/{id}/strength_of_knowledge/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_scenarios_sync_to_actions_create",
@@ -11583,7 +11583,7 @@ OPERATIONS = [
         "action": "api_risk_scenarios_sync_to_actions_create",
         "http": "POST",
         "path": "/api/risk-scenarios/{id}/sync-to-actions/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_scenarios_batch_action_create",
@@ -11592,7 +11592,7 @@ OPERATIONS = [
         "action": "api_risk_scenarios_batch_action_create",
         "http": "POST",
         "path": "/api/risk-scenarios/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_scenarios_count_per_level_retrieve",
@@ -11601,7 +11601,7 @@ OPERATIONS = [
         "action": "api_risk_scenarios_count_per_level_retrieve",
         "http": "GET",
         "path": "/api/risk-scenarios/count_per_level/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_scenarios_default_ref_id_retrieve",
@@ -11610,7 +11610,7 @@ OPERATIONS = [
         "action": "api_risk_scenarios_default_ref_id_retrieve",
         "http": "GET",
         "path": "/api/risk-scenarios/default_ref_id/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_scenarios_export_csv_retrieve",
@@ -11619,7 +11619,7 @@ OPERATIONS = [
         "action": "api_risk_scenarios_export_csv_retrieve",
         "http": "GET",
         "path": "/api/risk-scenarios/export_csv/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_scenarios_export_xlsx_retrieve",
@@ -11628,7 +11628,7 @@ OPERATIONS = [
         "action": "api_risk_scenarios_export_xlsx_retrieve",
         "http": "GET",
         "path": "/api/risk-scenarios/export_xlsx/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_scenarios_per_status_retrieve",
@@ -11637,7 +11637,7 @@ OPERATIONS = [
         "action": "api_risk_scenarios_per_status_retrieve",
         "http": "GET",
         "path": "/api/risk-scenarios/per_status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_scenarios_qualifications_count_retrieve",
@@ -11646,7 +11646,7 @@ OPERATIONS = [
         "action": "api_risk_scenarios_qualifications_count_retrieve",
         "http": "GET",
         "path": "/api/risk-scenarios/qualifications_count/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_risk_scenarios_treatment_retrieve",
@@ -11655,7 +11655,7 @@ OPERATIONS = [
         "action": "api_risk_scenarios_treatment_retrieve",
         "http": "GET",
         "path": "/api/risk-scenarios/treatment/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_threats_list",
@@ -11664,7 +11664,7 @@ OPERATIONS = [
         "action": "api_threats_list",
         "http": "GET",
         "path": "/api/threats/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_threats_create",
@@ -11673,7 +11673,7 @@ OPERATIONS = [
         "action": "api_threats_create",
         "http": "POST",
         "path": "/api/threats/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_threats_retrieve",
@@ -11682,7 +11682,7 @@ OPERATIONS = [
         "action": "api_threats_retrieve",
         "http": "GET",
         "path": "/api/threats/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_threats_update",
@@ -11691,7 +11691,7 @@ OPERATIONS = [
         "action": "api_threats_update",
         "http": "PUT",
         "path": "/api/threats/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_threats_partial_update",
@@ -11700,7 +11700,7 @@ OPERATIONS = [
         "action": "api_threats_partial_update",
         "http": "PATCH",
         "path": "/api/threats/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_threats_destroy",
@@ -11709,7 +11709,7 @@ OPERATIONS = [
         "action": "api_threats_delete",
         "http": "DELETE",
         "path": "/api/threats/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_threats_cascade_info_retrieve",
@@ -11718,7 +11718,7 @@ OPERATIONS = [
         "action": "api_threats_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/threats/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_threats_object_retrieve",
@@ -11727,7 +11727,7 @@ OPERATIONS = [
         "action": "api_threats_object_retrieve",
         "http": "GET",
         "path": "/api/threats/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_threats_batch_action_create",
@@ -11736,7 +11736,7 @@ OPERATIONS = [
         "action": "api_threats_batch_action_create",
         "http": "POST",
         "path": "/api/threats/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_threats_ids_retrieve",
@@ -11745,7 +11745,7 @@ OPERATIONS = [
         "action": "api_threats_ids_retrieve",
         "http": "GET",
         "path": "/api/threats/ids/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_threats_provider_retrieve",
@@ -11754,7 +11754,7 @@ OPERATIONS = [
         "action": "api_threats_provider_retrieve",
         "http": "GET",
         "path": "/api/threats/provider/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_threats_threats_count_retrieve",
@@ -11763,7 +11763,7 @@ OPERATIONS = [
         "action": "api_threats_threats_count_retrieve",
         "http": "GET",
         "path": "/api/threats/threats_count/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_vulnerabilities_list",
@@ -11772,7 +11772,7 @@ OPERATIONS = [
         "action": "api_vulnerabilities_list",
         "http": "GET",
         "path": "/api/vulnerabilities/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_vulnerabilities_create",
@@ -11781,7 +11781,7 @@ OPERATIONS = [
         "action": "api_vulnerabilities_create",
         "http": "POST",
         "path": "/api/vulnerabilities/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_vulnerabilities_retrieve",
@@ -11790,7 +11790,7 @@ OPERATIONS = [
         "action": "api_vulnerabilities_retrieve",
         "http": "GET",
         "path": "/api/vulnerabilities/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_vulnerabilities_update",
@@ -11799,7 +11799,7 @@ OPERATIONS = [
         "action": "api_vulnerabilities_update",
         "http": "PUT",
         "path": "/api/vulnerabilities/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_vulnerabilities_partial_update",
@@ -11808,7 +11808,7 @@ OPERATIONS = [
         "action": "api_vulnerabilities_partial_update",
         "http": "PATCH",
         "path": "/api/vulnerabilities/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_vulnerabilities_destroy",
@@ -11817,7 +11817,7 @@ OPERATIONS = [
         "action": "api_vulnerabilities_delete",
         "http": "DELETE",
         "path": "/api/vulnerabilities/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_vulnerabilities_cascade_info_retrieve",
@@ -11826,7 +11826,7 @@ OPERATIONS = [
         "action": "api_vulnerabilities_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/vulnerabilities/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_vulnerabilities_object_retrieve",
@@ -11835,7 +11835,7 @@ OPERATIONS = [
         "action": "api_vulnerabilities_object_retrieve",
         "http": "GET",
         "path": "/api/vulnerabilities/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_vulnerabilities_autocomplete_retrieve",
@@ -11844,7 +11844,7 @@ OPERATIONS = [
         "action": "api_vulnerabilities_autocomplete_retrieve",
         "http": "GET",
         "path": "/api/vulnerabilities/autocomplete/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_vulnerabilities_batch_action_create",
@@ -11853,7 +11853,7 @@ OPERATIONS = [
         "action": "api_vulnerabilities_batch_action_create",
         "http": "POST",
         "path": "/api/vulnerabilities/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_vulnerabilities_refresh_due_dates_create",
@@ -11862,7 +11862,7 @@ OPERATIONS = [
         "action": "api_vulnerabilities_refresh_due_dates_create",
         "http": "POST",
         "path": "/api/vulnerabilities/refresh-due-dates/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_vulnerabilities_sankey_data_retrieve",
@@ -11871,7 +11871,7 @@ OPERATIONS = [
         "action": "api_vulnerabilities_sankey_data_retrieve",
         "http": "GET",
         "path": "/api/vulnerabilities/sankey_data/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_vulnerabilities_severity_retrieve",
@@ -11880,7 +11880,7 @@ OPERATIONS = [
         "action": "api_vulnerabilities_severity_retrieve",
         "http": "GET",
         "path": "/api/vulnerabilities/severity/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_vulnerabilities_status_retrieve",
@@ -11889,7 +11889,7 @@ OPERATIONS = [
         "action": "api_vulnerabilities_status_retrieve",
         "http": "GET",
         "path": "/api/vulnerabilities/status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_vulnerabilities_treemap_data_retrieve",
@@ -11898,7 +11898,7 @@ OPERATIONS = [
         "action": "api_vulnerabilities_treemap_data_retrieve",
         "http": "GET",
         "path": "/api/vulnerabilities/treemap_data/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_findings_list",
@@ -11907,7 +11907,7 @@ OPERATIONS = [
         "action": "api_findings_list",
         "http": "GET",
         "path": "/api/findings/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_findings_create",
@@ -11916,7 +11916,7 @@ OPERATIONS = [
         "action": "api_findings_create",
         "http": "POST",
         "path": "/api/findings/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_findings_assessments_list",
@@ -11925,7 +11925,7 @@ OPERATIONS = [
         "action": "api_findings_assessments_list",
         "http": "GET",
         "path": "/api/findings-assessments/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_findings_assessments_create",
@@ -11934,7 +11934,7 @@ OPERATIONS = [
         "action": "api_findings_assessments_create",
         "http": "POST",
         "path": "/api/findings-assessments/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_findings_assessments_retrieve",
@@ -11943,7 +11943,7 @@ OPERATIONS = [
         "action": "api_findings_assessments_retrieve",
         "http": "GET",
         "path": "/api/findings-assessments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_findings_assessments_update",
@@ -11952,7 +11952,7 @@ OPERATIONS = [
         "action": "api_findings_assessments_update",
         "http": "PUT",
         "path": "/api/findings-assessments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_findings_assessments_partial_update",
@@ -11961,7 +11961,7 @@ OPERATIONS = [
         "action": "api_findings_assessments_partial_update",
         "http": "PATCH",
         "path": "/api/findings-assessments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_findings_assessments_destroy",
@@ -11970,7 +11970,7 @@ OPERATIONS = [
         "action": "api_findings_assessments_delete",
         "http": "DELETE",
         "path": "/api/findings-assessments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_findings_assessments_cascade_info_retrieve",
@@ -11979,7 +11979,7 @@ OPERATIONS = [
         "action": "api_findings_assessments_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/findings-assessments/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_findings_assessments_md_retrieve",
@@ -11988,7 +11988,7 @@ OPERATIONS = [
         "action": "api_findings_assessments_md_retrieve",
         "http": "GET",
         "path": "/api/findings-assessments/{id}/md/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_findings_assessments_metrics_retrieve",
@@ -11997,7 +11997,7 @@ OPERATIONS = [
         "action": "api_findings_assessments_metrics_retrieve",
         "http": "GET",
         "path": "/api/findings-assessments/{id}/metrics/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_findings_assessments_object_retrieve",
@@ -12006,7 +12006,7 @@ OPERATIONS = [
         "action": "api_findings_assessments_object_retrieve",
         "http": "GET",
         "path": "/api/findings-assessments/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_findings_assessments_pdf_retrieve",
@@ -12015,7 +12015,7 @@ OPERATIONS = [
         "action": "api_findings_assessments_pdf_retrieve",
         "http": "GET",
         "path": "/api/findings-assessments/{id}/pdf/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_findings_assessments_xlsx_retrieve",
@@ -12024,7 +12024,7 @@ OPERATIONS = [
         "action": "api_findings_assessments_xlsx_retrieve",
         "http": "GET",
         "path": "/api/findings-assessments/{id}/xlsx/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_findings_assessments_batch_action_create",
@@ -12033,7 +12033,7 @@ OPERATIONS = [
         "action": "api_findings_assessments_batch_action_create",
         "http": "POST",
         "path": "/api/findings-assessments/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_findings_assessments_category_retrieve",
@@ -12042,7 +12042,7 @@ OPERATIONS = [
         "action": "api_findings_assessments_category_retrieve",
         "http": "GET",
         "path": "/api/findings-assessments/category/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_findings_assessments_status_retrieve",
@@ -12051,7 +12051,7 @@ OPERATIONS = [
         "action": "api_findings_assessments_status_retrieve",
         "http": "GET",
         "path": "/api/findings-assessments/status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_findings_assessments_sunburst_data_retrieve",
@@ -12060,7 +12060,7 @@ OPERATIONS = [
         "action": "api_findings_assessments_sunburst_data_retrieve",
         "http": "GET",
         "path": "/api/findings-assessments/sunburst_data/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_findings_retrieve",
@@ -12069,7 +12069,7 @@ OPERATIONS = [
         "action": "api_findings_retrieve",
         "http": "GET",
         "path": "/api/findings/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_findings_update",
@@ -12078,7 +12078,7 @@ OPERATIONS = [
         "action": "api_findings_update",
         "http": "PUT",
         "path": "/api/findings/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_findings_partial_update",
@@ -12087,7 +12087,7 @@ OPERATIONS = [
         "action": "api_findings_partial_update",
         "http": "PATCH",
         "path": "/api/findings/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_findings_destroy",
@@ -12096,7 +12096,7 @@ OPERATIONS = [
         "action": "api_findings_delete",
         "http": "DELETE",
         "path": "/api/findings/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_findings_cascade_info_retrieve",
@@ -12105,7 +12105,7 @@ OPERATIONS = [
         "action": "api_findings_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/findings/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_findings_object_retrieve",
@@ -12114,7 +12114,7 @@ OPERATIONS = [
         "action": "api_findings_object_retrieve",
         "http": "GET",
         "path": "/api/findings/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_findings_batch_action_create",
@@ -12123,7 +12123,7 @@ OPERATIONS = [
         "action": "api_findings_batch_action_create",
         "http": "POST",
         "path": "/api/findings/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_findings_owner_retrieve",
@@ -12132,7 +12132,7 @@ OPERATIONS = [
         "action": "api_findings_owner_retrieve",
         "http": "GET",
         "path": "/api/findings/owner/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_findings_priority_retrieve",
@@ -12141,7 +12141,7 @@ OPERATIONS = [
         "action": "api_findings_priority_retrieve",
         "http": "GET",
         "path": "/api/findings/priority/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_findings_sankey_data_retrieve",
@@ -12150,7 +12150,7 @@ OPERATIONS = [
         "action": "api_findings_sankey_data_retrieve",
         "http": "GET",
         "path": "/api/findings/sankey_data/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_findings_severity_retrieve",
@@ -12159,7 +12159,7 @@ OPERATIONS = [
         "action": "api_findings_severity_retrieve",
         "http": "GET",
         "path": "/api/findings/severity/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_findings_status_retrieve",
@@ -12168,7 +12168,7 @@ OPERATIONS = [
         "action": "api_findings_status_retrieve",
         "http": "GET",
         "path": "/api/findings/status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_security_advisories_list",
@@ -12177,7 +12177,7 @@ OPERATIONS = [
         "action": "api_security_advisories_list",
         "http": "GET",
         "path": "/api/security-advisories/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_security_advisories_create",
@@ -12186,7 +12186,7 @@ OPERATIONS = [
         "action": "api_security_advisories_create",
         "http": "POST",
         "path": "/api/security-advisories/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_security_advisories_retrieve",
@@ -12195,7 +12195,7 @@ OPERATIONS = [
         "action": "api_security_advisories_retrieve",
         "http": "GET",
         "path": "/api/security-advisories/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_security_advisories_update",
@@ -12204,7 +12204,7 @@ OPERATIONS = [
         "action": "api_security_advisories_update",
         "http": "PUT",
         "path": "/api/security-advisories/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_security_advisories_partial_update",
@@ -12213,7 +12213,7 @@ OPERATIONS = [
         "action": "api_security_advisories_partial_update",
         "http": "PATCH",
         "path": "/api/security-advisories/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_security_advisories_destroy",
@@ -12222,7 +12222,7 @@ OPERATIONS = [
         "action": "api_security_advisories_delete",
         "http": "DELETE",
         "path": "/api/security-advisories/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_security_advisories_cascade_info_retrieve",
@@ -12231,7 +12231,7 @@ OPERATIONS = [
         "action": "api_security_advisories_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/security-advisories/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_security_advisories_enrich_create",
@@ -12240,7 +12240,7 @@ OPERATIONS = [
         "action": "api_security_advisories_enrich_create",
         "http": "POST",
         "path": "/api/security-advisories/{id}/enrich/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_security_advisories_object_retrieve",
@@ -12249,7 +12249,7 @@ OPERATIONS = [
         "action": "api_security_advisories_object_retrieve",
         "http": "GET",
         "path": "/api/security-advisories/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_security_advisories_autocomplete_retrieve",
@@ -12258,7 +12258,7 @@ OPERATIONS = [
         "action": "api_security_advisories_autocomplete_retrieve",
         "http": "GET",
         "path": "/api/security-advisories/autocomplete/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_security_advisories_batch_action_create",
@@ -12267,7 +12267,7 @@ OPERATIONS = [
         "action": "api_security_advisories_batch_action_create",
         "http": "POST",
         "path": "/api/security-advisories/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_security_advisories_source_retrieve",
@@ -12276,7 +12276,7 @@ OPERATIONS = [
         "action": "api_security_advisories_source_retrieve",
         "http": "GET",
         "path": "/api/security-advisories/source/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_security_advisories_sync_euvd_create",
@@ -12285,7 +12285,7 @@ OPERATIONS = [
         "action": "api_security_advisories_sync_euvd_create",
         "http": "POST",
         "path": "/api/security-advisories/sync-euvd/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_security_advisories_sync_kev_create",
@@ -12294,7 +12294,7 @@ OPERATIONS = [
         "action": "api_security_advisories_sync_kev_create",
         "http": "POST",
         "path": "/api/security-advisories/sync-kev/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_security_exceptions_list",
@@ -12303,7 +12303,7 @@ OPERATIONS = [
         "action": "api_security_exceptions_list",
         "http": "GET",
         "path": "/api/security-exceptions/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_security_exceptions_create",
@@ -12312,7 +12312,7 @@ OPERATIONS = [
         "action": "api_security_exceptions_create",
         "http": "POST",
         "path": "/api/security-exceptions/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_security_exceptions_retrieve",
@@ -12321,7 +12321,7 @@ OPERATIONS = [
         "action": "api_security_exceptions_retrieve",
         "http": "GET",
         "path": "/api/security-exceptions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_security_exceptions_update",
@@ -12330,7 +12330,7 @@ OPERATIONS = [
         "action": "api_security_exceptions_update",
         "http": "PUT",
         "path": "/api/security-exceptions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_security_exceptions_partial_update",
@@ -12339,7 +12339,7 @@ OPERATIONS = [
         "action": "api_security_exceptions_partial_update",
         "http": "PATCH",
         "path": "/api/security-exceptions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_security_exceptions_destroy",
@@ -12348,7 +12348,7 @@ OPERATIONS = [
         "action": "api_security_exceptions_delete",
         "http": "DELETE",
         "path": "/api/security-exceptions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_security_exceptions_cascade_info_retrieve",
@@ -12357,7 +12357,7 @@ OPERATIONS = [
         "action": "api_security_exceptions_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/security-exceptions/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_security_exceptions_object_retrieve",
@@ -12366,7 +12366,7 @@ OPERATIONS = [
         "action": "api_security_exceptions_object_retrieve",
         "http": "GET",
         "path": "/api/security-exceptions/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_security_exceptions_batch_action_create",
@@ -12375,7 +12375,7 @@ OPERATIONS = [
         "action": "api_security_exceptions_batch_action_create",
         "http": "POST",
         "path": "/api/security-exceptions/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_security_exceptions_export_csv_retrieve",
@@ -12384,7 +12384,7 @@ OPERATIONS = [
         "action": "api_security_exceptions_export_csv_retrieve",
         "http": "GET",
         "path": "/api/security-exceptions/export_csv/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_security_exceptions_export_xlsx_retrieve",
@@ -12393,7 +12393,7 @@ OPERATIONS = [
         "action": "api_security_exceptions_export_xlsx_retrieve",
         "http": "GET",
         "path": "/api/security-exceptions/export_xlsx/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_security_exceptions_sankey_data_retrieve",
@@ -12402,7 +12402,7 @@ OPERATIONS = [
         "action": "api_security_exceptions_sankey_data_retrieve",
         "http": "GET",
         "path": "/api/security-exceptions/sankey_data/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_security_exceptions_severity_retrieve",
@@ -12411,7 +12411,7 @@ OPERATIONS = [
         "action": "api_security_exceptions_severity_retrieve",
         "http": "GET",
         "path": "/api/security-exceptions/severity/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_security_exceptions_status_retrieve",
@@ -12420,7 +12420,7 @@ OPERATIONS = [
         "action": "api_security_exceptions_status_retrieve",
         "http": "GET",
         "path": "/api/security-exceptions/status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_settings_feature_flags_retrieve",
@@ -12429,7 +12429,7 @@ OPERATIONS = [
         "action": "api_settings_feature_flags_retrieve",
         "http": "GET",
         "path": "/api/settings/feature-flags/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_settings_feature_flags_update",
@@ -12438,7 +12438,7 @@ OPERATIONS = [
         "action": "api_settings_feature_flags_update",
         "http": "PUT",
         "path": "/api/settings/feature-flags/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_settings_feature_flags_partial_update",
@@ -12447,7 +12447,7 @@ OPERATIONS = [
         "action": "api_settings_feature_flags_partial_update",
         "http": "PATCH",
         "path": "/api/settings/feature-flags/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_settings_general_retrieve",
@@ -12456,7 +12456,7 @@ OPERATIONS = [
         "action": "api_settings_general_retrieve",
         "http": "GET",
         "path": "/api/settings/general/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_settings_general_update",
@@ -12465,7 +12465,7 @@ OPERATIONS = [
         "action": "api_settings_general_update",
         "http": "PUT",
         "path": "/api/settings/general/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_settings_general_partial_update",
@@ -12474,7 +12474,7 @@ OPERATIONS = [
         "action": "api_settings_general_partial_update",
         "http": "PATCH",
         "path": "/api/settings/general/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_settings_general_default_language_retrieve",
@@ -12483,7 +12483,7 @@ OPERATIONS = [
         "action": "api_settings_general_default_language_retrieve",
         "http": "GET",
         "path": "/api/settings/general/default-language/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_settings_general_default_custom_analytics_dashboard_retrieve",
@@ -12492,7 +12492,7 @@ OPERATIONS = [
         "action": "api_settings_general_default_custom_analytics_dashboard_retrieve",
         "http": "GET",
         "path": "/api/settings/general/default_custom_analytics_dashboard/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_settings_general_default_language_retrieve_2",
@@ -12501,7 +12501,7 @@ OPERATIONS = [
         "action": "api_settings_general_default_language_retrieve_2",
         "http": "GET",
         "path": "/api/settings/general/default_language/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_settings_general_ebios_radar_parameters_retrieve",
@@ -12510,7 +12510,7 @@ OPERATIONS = [
         "action": "api_settings_general_ebios_radar_parameters_retrieve",
         "http": "GET",
         "path": "/api/settings/general/ebios_radar_parameters/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_settings_general_force_language_create",
@@ -12519,7 +12519,7 @@ OPERATIONS = [
         "action": "api_settings_general_force_language_create",
         "http": "POST",
         "path": "/api/settings/general/force_language/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_settings_general_interface_settings_retrieve",
@@ -12528,7 +12528,7 @@ OPERATIONS = [
         "action": "api_settings_general_interface_settings_retrieve",
         "http": "GET",
         "path": "/api/settings/general/interface_settings/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_settings_general_notifications_settings_retrieve",
@@ -12537,7 +12537,7 @@ OPERATIONS = [
         "action": "api_settings_general_notifications_settings_retrieve",
         "http": "GET",
         "path": "/api/settings/general/notifications_settings/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_settings_general_object_retrieve",
@@ -12546,7 +12546,7 @@ OPERATIONS = [
         "action": "api_settings_general_object_retrieve",
         "http": "GET",
         "path": "/api/settings/general/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_settings_general_security_objective_scale_retrieve",
@@ -12555,7 +12555,7 @@ OPERATIONS = [
         "action": "api_settings_general_security_objective_scale_retrieve",
         "http": "GET",
         "path": "/api/settings/general/security_objective_scale/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_settings_general_set_default_dashboard_create",
@@ -12564,7 +12564,7 @@ OPERATIONS = [
         "action": "api_settings_general_set_default_dashboard_create",
         "http": "POST",
         "path": "/api/settings/general/set-default-dashboard/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_settings_global_list",
@@ -12573,7 +12573,7 @@ OPERATIONS = [
         "action": "api_settings_global_list",
         "http": "GET",
         "path": "/api/settings/global/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_settings_global_create",
@@ -12582,7 +12582,7 @@ OPERATIONS = [
         "action": "api_settings_global_create",
         "http": "POST",
         "path": "/api/settings/global/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_settings_global_retrieve",
@@ -12591,7 +12591,7 @@ OPERATIONS = [
         "action": "api_settings_global_retrieve",
         "http": "GET",
         "path": "/api/settings/global/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_settings_global_update",
@@ -12600,7 +12600,7 @@ OPERATIONS = [
         "action": "api_settings_global_update",
         "http": "PUT",
         "path": "/api/settings/global/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_settings_global_partial_update",
@@ -12609,7 +12609,7 @@ OPERATIONS = [
         "action": "api_settings_global_partial_update",
         "http": "PATCH",
         "path": "/api/settings/global/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_settings_global_destroy",
@@ -12618,7 +12618,7 @@ OPERATIONS = [
         "action": "api_settings_global_delete",
         "http": "DELETE",
         "path": "/api/settings/global/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_settings_sec_intel_feeds_retrieve",
@@ -12627,7 +12627,7 @@ OPERATIONS = [
         "action": "api_settings_sec_intel_feeds_retrieve",
         "http": "GET",
         "path": "/api/settings/sec-intel-feeds/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_settings_sec_intel_feeds_update",
@@ -12636,7 +12636,7 @@ OPERATIONS = [
         "action": "api_settings_sec_intel_feeds_update",
         "http": "PUT",
         "path": "/api/settings/sec-intel-feeds/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_settings_sec_intel_feeds_partial_update",
@@ -12645,7 +12645,7 @@ OPERATIONS = [
         "action": "api_settings_sec_intel_feeds_partial_update",
         "http": "PATCH",
         "path": "/api/settings/sec-intel-feeds/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_settings_sso_retrieve",
@@ -12654,7 +12654,7 @@ OPERATIONS = [
         "action": "api_settings_sso_retrieve",
         "http": "GET",
         "path": "/api/settings/sso/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_settings_sso_update",
@@ -12663,7 +12663,7 @@ OPERATIONS = [
         "action": "api_settings_sso_update",
         "http": "PUT",
         "path": "/api/settings/sso/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_settings_sso_partial_update",
@@ -12672,7 +12672,7 @@ OPERATIONS = [
         "action": "api_settings_sso_partial_update",
         "http": "PATCH",
         "path": "/api/settings/sso/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_settings_sso_cascade_info_retrieve",
@@ -12681,7 +12681,7 @@ OPERATIONS = [
         "action": "api_settings_sso_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/settings/sso/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_settings_sso_info_retrieve",
@@ -12690,7 +12690,7 @@ OPERATIONS = [
         "action": "api_settings_sso_info_retrieve",
         "http": "GET",
         "path": "/api/settings/sso/info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_settings_sso_object_retrieve",
@@ -12699,7 +12699,7 @@ OPERATIONS = [
         "action": "api_settings_sso_object_retrieve",
         "http": "GET",
         "path": "/api/settings/sso/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_settings_sso_provider_retrieve",
@@ -12708,7 +12708,7 @@ OPERATIONS = [
         "action": "api_settings_sso_provider_retrieve",
         "http": "GET",
         "path": "/api/settings/sso/provider/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_settings_vulnerability_sla_retrieve",
@@ -12717,7 +12717,7 @@ OPERATIONS = [
         "action": "api_settings_vulnerability_sla_retrieve",
         "http": "GET",
         "path": "/api/settings/vulnerability-sla/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_settings_vulnerability_sla_update",
@@ -12726,7 +12726,7 @@ OPERATIONS = [
         "action": "api_settings_vulnerability_sla_update",
         "http": "PUT",
         "path": "/api/settings/vulnerability-sla/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_settings_vulnerability_sla_partial_update",
@@ -12735,7 +12735,7 @@ OPERATIONS = [
         "action": "api_settings_vulnerability_sla_partial_update",
         "http": "PATCH",
         "path": "/api/settings/vulnerability-sla/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_answers_list",
@@ -12744,7 +12744,7 @@ OPERATIONS = [
         "action": "api_answers_list",
         "http": "GET",
         "path": "/api/answers/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_answers_create",
@@ -12753,7 +12753,7 @@ OPERATIONS = [
         "action": "api_answers_create",
         "http": "POST",
         "path": "/api/answers/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_answers_retrieve",
@@ -12762,7 +12762,7 @@ OPERATIONS = [
         "action": "api_answers_retrieve",
         "http": "GET",
         "path": "/api/answers/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_answers_update",
@@ -12771,7 +12771,7 @@ OPERATIONS = [
         "action": "api_answers_update",
         "http": "PUT",
         "path": "/api/answers/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_answers_partial_update",
@@ -12780,7 +12780,7 @@ OPERATIONS = [
         "action": "api_answers_partial_update",
         "http": "PATCH",
         "path": "/api/answers/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_answers_destroy",
@@ -12789,7 +12789,7 @@ OPERATIONS = [
         "action": "api_answers_delete",
         "http": "DELETE",
         "path": "/api/answers/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_answers_cascade_info_retrieve",
@@ -12798,7 +12798,7 @@ OPERATIONS = [
         "action": "api_answers_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/answers/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_answers_object_retrieve",
@@ -12807,7 +12807,7 @@ OPERATIONS = [
         "action": "api_answers_object_retrieve",
         "http": "GET",
         "path": "/api/answers/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_answers_batch_action_create",
@@ -12816,7 +12816,7 @@ OPERATIONS = [
         "action": "api_answers_batch_action_create",
         "http": "POST",
         "path": "/api/answers/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_campaigns_list",
@@ -12825,7 +12825,7 @@ OPERATIONS = [
         "action": "api_campaigns_list",
         "http": "GET",
         "path": "/api/campaigns/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_campaigns_create",
@@ -12834,7 +12834,7 @@ OPERATIONS = [
         "action": "api_campaigns_create",
         "http": "POST",
         "path": "/api/campaigns/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_campaigns_retrieve",
@@ -12843,7 +12843,7 @@ OPERATIONS = [
         "action": "api_campaigns_retrieve",
         "http": "GET",
         "path": "/api/campaigns/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_campaigns_update",
@@ -12852,7 +12852,7 @@ OPERATIONS = [
         "action": "api_campaigns_update",
         "http": "PUT",
         "path": "/api/campaigns/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_campaigns_partial_update",
@@ -12861,7 +12861,7 @@ OPERATIONS = [
         "action": "api_campaigns_partial_update",
         "http": "PATCH",
         "path": "/api/campaigns/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_campaigns_destroy",
@@ -12870,7 +12870,7 @@ OPERATIONS = [
         "action": "api_campaigns_delete",
         "http": "DELETE",
         "path": "/api/campaigns/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_campaigns_cascade_info_retrieve",
@@ -12879,7 +12879,7 @@ OPERATIONS = [
         "action": "api_campaigns_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/campaigns/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_campaigns_metrics_retrieve",
@@ -12888,7 +12888,7 @@ OPERATIONS = [
         "action": "api_campaigns_metrics_retrieve",
         "http": "GET",
         "path": "/api/campaigns/{id}/metrics/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_campaigns_object_retrieve",
@@ -12897,7 +12897,7 @@ OPERATIONS = [
         "action": "api_campaigns_object_retrieve",
         "http": "GET",
         "path": "/api/campaigns/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_campaigns_batch_action_create",
@@ -12906,7 +12906,7 @@ OPERATIONS = [
         "action": "api_campaigns_batch_action_create",
         "http": "POST",
         "path": "/api/campaigns/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_campaigns_status_retrieve",
@@ -12915,7 +12915,7 @@ OPERATIONS = [
         "action": "api_campaigns_status_retrieve",
         "http": "GET",
         "path": "/api/campaigns/status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_question_choices_list",
@@ -12924,7 +12924,7 @@ OPERATIONS = [
         "action": "api_question_choices_list",
         "http": "GET",
         "path": "/api/question-choices/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_question_choices_create",
@@ -12933,7 +12933,7 @@ OPERATIONS = [
         "action": "api_question_choices_create",
         "http": "POST",
         "path": "/api/question-choices/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_question_choices_retrieve",
@@ -12942,7 +12942,7 @@ OPERATIONS = [
         "action": "api_question_choices_retrieve",
         "http": "GET",
         "path": "/api/question-choices/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_question_choices_update",
@@ -12951,7 +12951,7 @@ OPERATIONS = [
         "action": "api_question_choices_update",
         "http": "PUT",
         "path": "/api/question-choices/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_question_choices_partial_update",
@@ -12960,7 +12960,7 @@ OPERATIONS = [
         "action": "api_question_choices_partial_update",
         "http": "PATCH",
         "path": "/api/question-choices/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_question_choices_destroy",
@@ -12969,7 +12969,7 @@ OPERATIONS = [
         "action": "api_question_choices_delete",
         "http": "DELETE",
         "path": "/api/question-choices/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_question_choices_cascade_info_retrieve",
@@ -12978,7 +12978,7 @@ OPERATIONS = [
         "action": "api_question_choices_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/question-choices/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_question_choices_object_retrieve",
@@ -12987,7 +12987,7 @@ OPERATIONS = [
         "action": "api_question_choices_object_retrieve",
         "http": "GET",
         "path": "/api/question-choices/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_question_choices_batch_action_create",
@@ -12996,7 +12996,7 @@ OPERATIONS = [
         "action": "api_question_choices_batch_action_create",
         "http": "POST",
         "path": "/api/question-choices/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_questions_list",
@@ -13005,7 +13005,7 @@ OPERATIONS = [
         "action": "api_questions_list",
         "http": "GET",
         "path": "/api/questions/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_questions_create",
@@ -13014,7 +13014,7 @@ OPERATIONS = [
         "action": "api_questions_create",
         "http": "POST",
         "path": "/api/questions/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_questions_retrieve",
@@ -13023,7 +13023,7 @@ OPERATIONS = [
         "action": "api_questions_retrieve",
         "http": "GET",
         "path": "/api/questions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_questions_update",
@@ -13032,7 +13032,7 @@ OPERATIONS = [
         "action": "api_questions_update",
         "http": "PUT",
         "path": "/api/questions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_questions_partial_update",
@@ -13041,7 +13041,7 @@ OPERATIONS = [
         "action": "api_questions_partial_update",
         "http": "PATCH",
         "path": "/api/questions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_questions_destroy",
@@ -13050,7 +13050,7 @@ OPERATIONS = [
         "action": "api_questions_delete",
         "http": "DELETE",
         "path": "/api/questions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_questions_cascade_info_retrieve",
@@ -13059,7 +13059,7 @@ OPERATIONS = [
         "action": "api_questions_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/questions/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_questions_object_retrieve",
@@ -13068,7 +13068,7 @@ OPERATIONS = [
         "action": "api_questions_object_retrieve",
         "http": "GET",
         "path": "/api/questions/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_questions_batch_action_create",
@@ -13077,7 +13077,7 @@ OPERATIONS = [
         "action": "api_questions_batch_action_create",
         "http": "POST",
         "path": "/api/questions/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_task_nodes_list",
@@ -13086,7 +13086,7 @@ OPERATIONS = [
         "action": "api_task_nodes_list",
         "http": "GET",
         "path": "/api/task-nodes/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_task_nodes_create",
@@ -13095,7 +13095,7 @@ OPERATIONS = [
         "action": "api_task_nodes_create",
         "http": "POST",
         "path": "/api/task-nodes/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_task_nodes_retrieve",
@@ -13104,7 +13104,7 @@ OPERATIONS = [
         "action": "api_task_nodes_retrieve",
         "http": "GET",
         "path": "/api/task-nodes/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_task_nodes_update",
@@ -13113,7 +13113,7 @@ OPERATIONS = [
         "action": "api_task_nodes_update",
         "http": "PUT",
         "path": "/api/task-nodes/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_task_nodes_partial_update",
@@ -13122,7 +13122,7 @@ OPERATIONS = [
         "action": "api_task_nodes_partial_update",
         "http": "PATCH",
         "path": "/api/task-nodes/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_task_nodes_destroy",
@@ -13131,7 +13131,7 @@ OPERATIONS = [
         "action": "api_task_nodes_delete",
         "http": "DELETE",
         "path": "/api/task-nodes/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_task_nodes_cascade_info_retrieve",
@@ -13140,7 +13140,7 @@ OPERATIONS = [
         "action": "api_task_nodes_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/task-nodes/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_task_nodes_evidences_list",
@@ -13149,7 +13149,7 @@ OPERATIONS = [
         "action": "api_task_nodes_evidences_list",
         "http": "GET",
         "path": "/api/task-nodes/{id}/evidences/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_task_nodes_object_retrieve",
@@ -13158,7 +13158,7 @@ OPERATIONS = [
         "action": "api_task_nodes_object_retrieve",
         "http": "GET",
         "path": "/api/task-nodes/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_task_nodes_remove_evidence_create",
@@ -13167,7 +13167,7 @@ OPERATIONS = [
         "action": "api_task_nodes_remove_evidence_create",
         "http": "POST",
         "path": "/api/task-nodes/{id}/remove_evidence/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_task_nodes_batch_action_create",
@@ -13176,7 +13176,7 @@ OPERATIONS = [
         "action": "api_task_nodes_batch_action_create",
         "http": "POST",
         "path": "/api/task-nodes/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_task_nodes_status_retrieve",
@@ -13185,7 +13185,7 @@ OPERATIONS = [
         "action": "api_task_nodes_status_retrieve",
         "http": "GET",
         "path": "/api/task-nodes/status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_task_templates_list",
@@ -13194,7 +13194,7 @@ OPERATIONS = [
         "action": "api_task_templates_list",
         "http": "GET",
         "path": "/api/task-templates/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_task_templates_create",
@@ -13203,7 +13203,7 @@ OPERATIONS = [
         "action": "api_task_templates_create",
         "http": "POST",
         "path": "/api/task-templates/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_task_templates_retrieve",
@@ -13212,7 +13212,7 @@ OPERATIONS = [
         "action": "api_task_templates_retrieve",
         "http": "GET",
         "path": "/api/task-templates/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_task_templates_update",
@@ -13221,7 +13221,7 @@ OPERATIONS = [
         "action": "api_task_templates_update",
         "http": "PUT",
         "path": "/api/task-templates/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_task_templates_partial_update",
@@ -13230,7 +13230,7 @@ OPERATIONS = [
         "action": "api_task_templates_partial_update",
         "http": "PATCH",
         "path": "/api/task-templates/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_task_templates_destroy",
@@ -13239,7 +13239,7 @@ OPERATIONS = [
         "action": "api_task_templates_delete",
         "http": "DELETE",
         "path": "/api/task-templates/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_task_templates_cascade_info_retrieve",
@@ -13248,7 +13248,7 @@ OPERATIONS = [
         "action": "api_task_templates_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/task-templates/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_task_templates_object_retrieve",
@@ -13257,7 +13257,7 @@ OPERATIONS = [
         "action": "api_task_templates_object_retrieve",
         "http": "GET",
         "path": "/api/task-templates/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_task_templates_assigned_to_retrieve",
@@ -13266,7 +13266,7 @@ OPERATIONS = [
         "action": "api_task_templates_assigned_to_retrieve",
         "http": "GET",
         "path": "/api/task-templates/assigned_to/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_task_templates_batch_action_create",
@@ -13275,7 +13275,7 @@ OPERATIONS = [
         "action": "api_task_templates_batch_action_create",
         "http": "POST",
         "path": "/api/task-templates/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_task_templates_calendar_retrieve",
@@ -13284,7 +13284,7 @@ OPERATIONS = [
         "action": "api_task_templates_calendar_retrieve",
         "http": "GET",
         "path": "/api/task-templates/calendar/{start}/{end}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_task_templates_export_csv_retrieve",
@@ -13293,7 +13293,7 @@ OPERATIONS = [
         "action": "api_task_templates_export_csv_retrieve",
         "http": "GET",
         "path": "/api/task-templates/export_csv/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_task_templates_export_xlsx_retrieve",
@@ -13302,7 +13302,7 @@ OPERATIONS = [
         "action": "api_task_templates_export_xlsx_retrieve",
         "http": "GET",
         "path": "/api/task-templates/export_xlsx/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_task_templates_per_status_retrieve",
@@ -13311,7 +13311,7 @@ OPERATIONS = [
         "action": "api_task_templates_per_status_retrieve",
         "http": "GET",
         "path": "/api/task-templates/per_status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_task_templates_status_retrieve",
@@ -13320,7 +13320,7 @@ OPERATIONS = [
         "action": "api_task_templates_status_retrieve",
         "http": "GET",
         "path": "/api/task-templates/status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_task_templates_yearly_review_retrieve",
@@ -13329,7 +13329,7 @@ OPERATIONS = [
         "action": "api_task_templates_yearly_review_retrieve",
         "http": "GET",
         "path": "/api/task-templates/yearly_review/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_actors_list",
@@ -13338,7 +13338,7 @@ OPERATIONS = [
         "action": "api_actors_list",
         "http": "GET",
         "path": "/api/actors/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_actors_retrieve",
@@ -13347,7 +13347,7 @@ OPERATIONS = [
         "action": "api_actors_retrieve",
         "http": "GET",
         "path": "/api/actors/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_actors_cascade_info_retrieve",
@@ -13356,7 +13356,7 @@ OPERATIONS = [
         "action": "api_actors_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/actors/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_actors_object_retrieve",
@@ -13365,7 +13365,7 @@ OPERATIONS = [
         "action": "api_actors_object_retrieve",
         "http": "GET",
         "path": "/api/actors/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_contracts_list",
@@ -13374,7 +13374,7 @@ OPERATIONS = [
         "action": "api_contracts_list",
         "http": "GET",
         "path": "/api/contracts/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_contracts_create",
@@ -13383,7 +13383,7 @@ OPERATIONS = [
         "action": "api_contracts_create",
         "http": "POST",
         "path": "/api/contracts/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_contracts_retrieve",
@@ -13392,7 +13392,7 @@ OPERATIONS = [
         "action": "api_contracts_retrieve",
         "http": "GET",
         "path": "/api/contracts/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_contracts_update",
@@ -13401,7 +13401,7 @@ OPERATIONS = [
         "action": "api_contracts_update",
         "http": "PUT",
         "path": "/api/contracts/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_contracts_partial_update",
@@ -13410,7 +13410,7 @@ OPERATIONS = [
         "action": "api_contracts_partial_update",
         "http": "PATCH",
         "path": "/api/contracts/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_contracts_destroy",
@@ -13419,7 +13419,7 @@ OPERATIONS = [
         "action": "api_contracts_delete",
         "http": "DELETE",
         "path": "/api/contracts/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_contracts_cascade_info_retrieve",
@@ -13428,7 +13428,7 @@ OPERATIONS = [
         "action": "api_contracts_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/contracts/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_contracts_object_retrieve",
@@ -13437,7 +13437,7 @@ OPERATIONS = [
         "action": "api_contracts_object_retrieve",
         "http": "GET",
         "path": "/api/contracts/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_contracts_batch_action_create",
@@ -13446,7 +13446,7 @@ OPERATIONS = [
         "action": "api_contracts_batch_action_create",
         "http": "POST",
         "path": "/api/contracts/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_contracts_currency_retrieve",
@@ -13455,7 +13455,7 @@ OPERATIONS = [
         "action": "api_contracts_currency_retrieve",
         "http": "GET",
         "path": "/api/contracts/currency/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_contracts_dora_contractual_arrangement_retrieve",
@@ -13464,7 +13464,7 @@ OPERATIONS = [
         "action": "api_contracts_dora_contractual_arrangement_retrieve",
         "http": "GET",
         "path": "/api/contracts/dora_contractual_arrangement/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_contracts_export_csv_retrieve",
@@ -13473,7 +13473,7 @@ OPERATIONS = [
         "action": "api_contracts_export_csv_retrieve",
         "http": "GET",
         "path": "/api/contracts/export_csv/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_contracts_export_xlsx_retrieve",
@@ -13482,7 +13482,7 @@ OPERATIONS = [
         "action": "api_contracts_export_xlsx_retrieve",
         "http": "GET",
         "path": "/api/contracts/export_xlsx/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_contracts_governing_law_country_retrieve",
@@ -13491,7 +13491,7 @@ OPERATIONS = [
         "action": "api_contracts_governing_law_country_retrieve",
         "http": "GET",
         "path": "/api/contracts/governing_law_country/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_contracts_status_retrieve",
@@ -13500,7 +13500,7 @@ OPERATIONS = [
         "action": "api_contracts_status_retrieve",
         "http": "GET",
         "path": "/api/contracts/status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_contracts_termination_reason_retrieve",
@@ -13509,7 +13509,7 @@ OPERATIONS = [
         "action": "api_contracts_termination_reason_retrieve",
         "http": "GET",
         "path": "/api/contracts/termination_reason/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_entities_list",
@@ -13518,7 +13518,7 @@ OPERATIONS = [
         "action": "api_entities_list",
         "http": "GET",
         "path": "/api/entities/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_entities_create",
@@ -13527,7 +13527,7 @@ OPERATIONS = [
         "action": "api_entities_create",
         "http": "POST",
         "path": "/api/entities/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_entities_retrieve",
@@ -13536,7 +13536,7 @@ OPERATIONS = [
         "action": "api_entities_retrieve",
         "http": "GET",
         "path": "/api/entities/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_entities_update",
@@ -13545,7 +13545,7 @@ OPERATIONS = [
         "action": "api_entities_update",
         "http": "PUT",
         "path": "/api/entities/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_entities_partial_update",
@@ -13554,7 +13554,7 @@ OPERATIONS = [
         "action": "api_entities_partial_update",
         "http": "PATCH",
         "path": "/api/entities/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_entities_destroy",
@@ -13563,7 +13563,7 @@ OPERATIONS = [
         "action": "api_entities_delete",
         "http": "DELETE",
         "path": "/api/entities/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_entities_cascade_info_retrieve",
@@ -13572,7 +13572,7 @@ OPERATIONS = [
         "action": "api_entities_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/entities/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_entities_object_retrieve",
@@ -13581,7 +13581,7 @@ OPERATIONS = [
         "action": "api_entities_object_retrieve",
         "http": "GET",
         "path": "/api/entities/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_entities_batch_action_create",
@@ -13590,7 +13590,7 @@ OPERATIONS = [
         "action": "api_entities_batch_action_create",
         "http": "POST",
         "path": "/api/entities/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_entities_batch_create_create",
@@ -13599,7 +13599,7 @@ OPERATIONS = [
         "action": "api_entities_batch_create_create",
         "http": "POST",
         "path": "/api/entities/batch-create/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_entities_country_retrieve",
@@ -13608,7 +13608,7 @@ OPERATIONS = [
         "action": "api_entities_country_retrieve",
         "http": "GET",
         "path": "/api/entities/country/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_entities_currency_retrieve",
@@ -13617,7 +13617,7 @@ OPERATIONS = [
         "action": "api_entities_currency_retrieve",
         "http": "GET",
         "path": "/api/entities/currency/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_entities_dora_entity_hierarchy_retrieve",
@@ -13626,7 +13626,7 @@ OPERATIONS = [
         "action": "api_entities_dora_entity_hierarchy_retrieve",
         "http": "GET",
         "path": "/api/entities/dora_entity_hierarchy/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_entities_dora_entity_type_retrieve",
@@ -13635,7 +13635,7 @@ OPERATIONS = [
         "action": "api_entities_dora_entity_type_retrieve",
         "http": "GET",
         "path": "/api/entities/dora_entity_type/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_entities_dora_provider_person_type_retrieve",
@@ -13644,7 +13644,7 @@ OPERATIONS = [
         "action": "api_entities_dora_provider_person_type_retrieve",
         "http": "GET",
         "path": "/api/entities/dora_provider_person_type/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_entities_dora_roi_lint_retrieve",
@@ -13653,7 +13653,7 @@ OPERATIONS = [
         "action": "api_entities_dora_roi_lint_retrieve",
         "http": "GET",
         "path": "/api/entities/dora_roi_lint/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_entities_export_csv_retrieve",
@@ -13662,7 +13662,7 @@ OPERATIONS = [
         "action": "api_entities_export_csv_retrieve",
         "http": "GET",
         "path": "/api/entities/export_csv/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_entities_export_ecosystem_retrieve",
@@ -13671,7 +13671,7 @@ OPERATIONS = [
         "action": "api_entities_export_ecosystem_retrieve",
         "http": "GET",
         "path": "/api/entities/export_ecosystem/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_entities_export_xlsx_retrieve",
@@ -13680,7 +13680,7 @@ OPERATIONS = [
         "action": "api_entities_export_xlsx_retrieve",
         "http": "GET",
         "path": "/api/entities/export_xlsx/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_entities_generate_dora_roi_retrieve",
@@ -13689,7 +13689,7 @@ OPERATIONS = [
         "action": "api_entities_generate_dora_roi_retrieve",
         "http": "GET",
         "path": "/api/entities/generate_dora_roi/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_entities_graph_retrieve",
@@ -13698,7 +13698,7 @@ OPERATIONS = [
         "action": "api_entities_graph_retrieve",
         "http": "GET",
         "path": "/api/entities/graph/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_entity_assessments_list",
@@ -13707,7 +13707,7 @@ OPERATIONS = [
         "action": "api_entity_assessments_list",
         "http": "GET",
         "path": "/api/entity-assessments/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_entity_assessments_create",
@@ -13716,7 +13716,7 @@ OPERATIONS = [
         "action": "api_entity_assessments_create",
         "http": "POST",
         "path": "/api/entity-assessments/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_entity_assessments_retrieve",
@@ -13725,7 +13725,7 @@ OPERATIONS = [
         "action": "api_entity_assessments_retrieve",
         "http": "GET",
         "path": "/api/entity-assessments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_entity_assessments_update",
@@ -13734,7 +13734,7 @@ OPERATIONS = [
         "action": "api_entity_assessments_update",
         "http": "PUT",
         "path": "/api/entity-assessments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_entity_assessments_partial_update",
@@ -13743,7 +13743,7 @@ OPERATIONS = [
         "action": "api_entity_assessments_partial_update",
         "http": "PATCH",
         "path": "/api/entity-assessments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_entity_assessments_destroy",
@@ -13752,7 +13752,7 @@ OPERATIONS = [
         "action": "api_entity_assessments_delete",
         "http": "DELETE",
         "path": "/api/entity-assessments/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_entity_assessments_cascade_info_retrieve",
@@ -13761,7 +13761,7 @@ OPERATIONS = [
         "action": "api_entity_assessments_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/entity-assessments/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_entity_assessments_object_retrieve",
@@ -13770,7 +13770,7 @@ OPERATIONS = [
         "action": "api_entity_assessments_object_retrieve",
         "http": "GET",
         "path": "/api/entity-assessments/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_entity_assessments_batch_action_create",
@@ -13779,7 +13779,7 @@ OPERATIONS = [
         "action": "api_entity_assessments_batch_action_create",
         "http": "POST",
         "path": "/api/entity-assessments/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_entity_assessments_conclusion_retrieve",
@@ -13788,7 +13788,7 @@ OPERATIONS = [
         "action": "api_entity_assessments_conclusion_retrieve",
         "http": "GET",
         "path": "/api/entity-assessments/conclusion/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_entity_assessments_metrics_retrieve",
@@ -13797,7 +13797,7 @@ OPERATIONS = [
         "action": "api_entity_assessments_metrics_retrieve",
         "http": "GET",
         "path": "/api/entity-assessments/metrics/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_entity_assessments_status_retrieve",
@@ -13806,7 +13806,7 @@ OPERATIONS = [
         "action": "api_entity_assessments_status_retrieve",
         "http": "GET",
         "path": "/api/entity-assessments/status/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_representatives_list",
@@ -13815,7 +13815,7 @@ OPERATIONS = [
         "action": "api_representatives_list",
         "http": "GET",
         "path": "/api/representatives/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_representatives_create",
@@ -13824,7 +13824,7 @@ OPERATIONS = [
         "action": "api_representatives_create",
         "http": "POST",
         "path": "/api/representatives/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_representatives_retrieve",
@@ -13833,7 +13833,7 @@ OPERATIONS = [
         "action": "api_representatives_retrieve",
         "http": "GET",
         "path": "/api/representatives/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_representatives_update",
@@ -13842,7 +13842,7 @@ OPERATIONS = [
         "action": "api_representatives_update",
         "http": "PUT",
         "path": "/api/representatives/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_representatives_partial_update",
@@ -13851,7 +13851,7 @@ OPERATIONS = [
         "action": "api_representatives_partial_update",
         "http": "PATCH",
         "path": "/api/representatives/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_representatives_destroy",
@@ -13860,7 +13860,7 @@ OPERATIONS = [
         "action": "api_representatives_delete",
         "http": "DELETE",
         "path": "/api/representatives/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_representatives_cascade_info_retrieve",
@@ -13869,7 +13869,7 @@ OPERATIONS = [
         "action": "api_representatives_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/representatives/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_representatives_object_retrieve",
@@ -13878,7 +13878,7 @@ OPERATIONS = [
         "action": "api_representatives_object_retrieve",
         "http": "GET",
         "path": "/api/representatives/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_representatives_batch_action_create",
@@ -13887,7 +13887,7 @@ OPERATIONS = [
         "action": "api_representatives_batch_action_create",
         "http": "POST",
         "path": "/api/representatives/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_solutions_list",
@@ -13896,7 +13896,7 @@ OPERATIONS = [
         "action": "api_solutions_list",
         "http": "GET",
         "path": "/api/solutions/",
-        "paginate": "page"
+        "paginate": "page",
     },
     {
         "operation_id": "api_solutions_create",
@@ -13905,7 +13905,7 @@ OPERATIONS = [
         "action": "api_solutions_create",
         "http": "POST",
         "path": "/api/solutions/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_solutions_retrieve",
@@ -13914,7 +13914,7 @@ OPERATIONS = [
         "action": "api_solutions_retrieve",
         "http": "GET",
         "path": "/api/solutions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_solutions_update",
@@ -13923,7 +13923,7 @@ OPERATIONS = [
         "action": "api_solutions_update",
         "http": "PUT",
         "path": "/api/solutions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_solutions_partial_update",
@@ -13932,7 +13932,7 @@ OPERATIONS = [
         "action": "api_solutions_partial_update",
         "http": "PATCH",
         "path": "/api/solutions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_solutions_destroy",
@@ -13941,7 +13941,7 @@ OPERATIONS = [
         "action": "api_solutions_delete",
         "http": "DELETE",
         "path": "/api/solutions/{id}/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_solutions_cascade_info_retrieve",
@@ -13950,7 +13950,7 @@ OPERATIONS = [
         "action": "api_solutions_cascade_info_retrieve",
         "http": "GET",
         "path": "/api/solutions/{id}/cascade-info/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_solutions_object_retrieve",
@@ -13959,7 +13959,7 @@ OPERATIONS = [
         "action": "api_solutions_object_retrieve",
         "http": "GET",
         "path": "/api/solutions/{id}/object/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_solutions_batch_action_create",
@@ -13968,7 +13968,7 @@ OPERATIONS = [
         "action": "api_solutions_batch_action_create",
         "http": "POST",
         "path": "/api/solutions/batch-action/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_solutions_data_location_processing_retrieve",
@@ -13977,7 +13977,7 @@ OPERATIONS = [
         "action": "api_solutions_data_location_processing_retrieve",
         "http": "GET",
         "path": "/api/solutions/data_location_processing/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_solutions_data_location_storage_retrieve",
@@ -13986,7 +13986,7 @@ OPERATIONS = [
         "action": "api_solutions_data_location_storage_retrieve",
         "http": "GET",
         "path": "/api/solutions/data_location_storage/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_solutions_dora_alternative_providers_identified_retrieve",
@@ -13995,7 +13995,7 @@ OPERATIONS = [
         "action": "api_solutions_dora_alternative_providers_identified_retrieve",
         "http": "GET",
         "path": "/api/solutions/dora_alternative_providers_identified/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_solutions_dora_data_sensitiveness_retrieve",
@@ -14004,7 +14004,7 @@ OPERATIONS = [
         "action": "api_solutions_dora_data_sensitiveness_retrieve",
         "http": "GET",
         "path": "/api/solutions/dora_data_sensitiveness/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_solutions_dora_discontinuing_impact_retrieve",
@@ -14013,7 +14013,7 @@ OPERATIONS = [
         "action": "api_solutions_dora_discontinuing_impact_retrieve",
         "http": "GET",
         "path": "/api/solutions/dora_discontinuing_impact/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_solutions_dora_has_exit_plan_retrieve",
@@ -14022,7 +14022,7 @@ OPERATIONS = [
         "action": "api_solutions_dora_has_exit_plan_retrieve",
         "http": "GET",
         "path": "/api/solutions/dora_has_exit_plan/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_solutions_dora_ict_service_type_retrieve",
@@ -14031,7 +14031,7 @@ OPERATIONS = [
         "action": "api_solutions_dora_ict_service_type_retrieve",
         "http": "GET",
         "path": "/api/solutions/dora_ict_service_type/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_solutions_dora_non_substitutability_reason_retrieve",
@@ -14040,7 +14040,7 @@ OPERATIONS = [
         "action": "api_solutions_dora_non_substitutability_reason_retrieve",
         "http": "GET",
         "path": "/api/solutions/dora_non_substitutability_reason/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_solutions_dora_reintegration_possibility_retrieve",
@@ -14049,7 +14049,7 @@ OPERATIONS = [
         "action": "api_solutions_dora_reintegration_possibility_retrieve",
         "http": "GET",
         "path": "/api/solutions/dora_reintegration_possibility/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_solutions_dora_reliance_level_retrieve",
@@ -14058,7 +14058,7 @@ OPERATIONS = [
         "action": "api_solutions_dora_reliance_level_retrieve",
         "http": "GET",
         "path": "/api/solutions/dora_reliance_level/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_solutions_dora_substitutability_retrieve",
@@ -14067,7 +14067,7 @@ OPERATIONS = [
         "action": "api_solutions_dora_substitutability_retrieve",
         "http": "GET",
         "path": "/api/solutions/dora_substitutability/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_solutions_export_csv_retrieve",
@@ -14076,7 +14076,7 @@ OPERATIONS = [
         "action": "api_solutions_export_csv_retrieve",
         "http": "GET",
         "path": "/api/solutions/export_csv/",
-        "paginate": "none"
+        "paginate": "none",
     },
     {
         "operation_id": "api_solutions_export_xlsx_retrieve",
@@ -14085,8 +14085,8 @@ OPERATIONS = [
         "action": "api_solutions_export_xlsx_retrieve",
         "http": "GET",
         "path": "/api/solutions/export_xlsx/",
-        "paginate": "none"
-    }
+        "paginate": "none",
+    },
 ]
 
 DOMAINS = [
@@ -14108,11 +14108,10 @@ DOMAINS = [
     "security_findings",
     "settings",
     "tasks_timeline",
-    "third_party"
+    "third_party",
 ]
 
 # domain -> ordered list of MCP action names
 ACTIONS_BY_DOMAIN: dict[str, list[str]] = {}
 for _op in OPERATIONS:
-    ACTIONS_BY_DOMAIN.setdefault(_op['domain'], []).append(_op['action'])
-
+    ACTIONS_BY_DOMAIN.setdefault(_op["domain"], []).append(_op["action"])
