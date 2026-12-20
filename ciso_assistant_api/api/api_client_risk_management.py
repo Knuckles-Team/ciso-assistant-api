@@ -77,7 +77,7 @@ class CisoAssistantRiskManagement(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_cwes_destroy(self, **kwargs) -> Response:
+    def api_cwes_delete(self, **kwargs) -> Response:
         """API endpoint that allows CWEs to be viewed or edited."""
         return self._call(
             http="DELETE",
@@ -227,7 +227,7 @@ class CisoAssistantRiskManagement(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_risk_acceptances_destroy(self, **kwargs) -> Response:
+    def api_risk_acceptances_delete(self, **kwargs) -> Response:
         """API endpoint that allows risk acceptance to be viewed or edited."""
         return self._call(
             http="DELETE",
@@ -450,7 +450,7 @@ class CisoAssistantRiskManagement(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_risk_assessments_destroy(self, **kwargs) -> Response:
+    def api_risk_assessments_delete(self, **kwargs) -> Response:
         """API endpoint that allows risk assessments to be viewed or edited."""
         return self._call(
             http="DELETE",
@@ -785,7 +785,7 @@ class CisoAssistantRiskManagement(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_risk_matrices_destroy(self, **kwargs) -> Response:
+    def api_risk_matrices_delete(self, **kwargs) -> Response:
         """API endpoint that allows risk matrices to be viewed or edited."""
         return self._call(
             http="DELETE",
@@ -1102,7 +1102,7 @@ class CisoAssistantRiskManagement(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_risk_scenarios_destroy(self, **kwargs) -> Response:
+    def api_risk_scenarios_delete(self, **kwargs) -> Response:
         """API endpoint that allows risk scenarios to be viewed or edited."""
         return self._call(
             http="DELETE",
@@ -1355,7 +1355,7 @@ class CisoAssistantRiskManagement(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_threats_destroy(self, **kwargs) -> Response:
+    def api_threats_delete(self, **kwargs) -> Response:
         """API endpoint that allows threats to be viewed or edited."""
         return self._call(
             http="DELETE",
@@ -1516,7 +1516,7 @@ class CisoAssistantRiskManagement(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_vulnerabilities_destroy(self, **kwargs) -> Response:
+    def api_vulnerabilities_delete(self, **kwargs) -> Response:
         """API endpoint that allows vulnerabilities to be viewed or edited."""
         return self._call(
             http="DELETE",

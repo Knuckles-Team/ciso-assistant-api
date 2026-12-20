@@ -95,7 +95,7 @@ CONTRACTS = (
                 refusals=(_DENIED, _MISSING),
             ),
             ToolStep(
-                "ciso_assistant_api_metrology_dashboard_widgets_destroy",
+                "ciso_assistant_api_metrology_dashboard_widgets_delete",
                 params=("confirm", "id"),
                 result=("result",),
                 refusals=(_DENIED, _MISSING),
@@ -164,7 +164,7 @@ CONTRACTS = (
                 refusals=(_DENIED, _MISSING),
             ),
             ToolStep(
-                "ciso_assistant_api_metrology_dashboards_destroy",
+                "ciso_assistant_api_metrology_dashboards_delete",
                 params=("confirm", "id"),
                 result=("result",),
                 refusals=(_DENIED, _MISSING),
@@ -250,7 +250,7 @@ CONTRACTS = (
                 refusals=(_DENIED, _MISSING),
             ),
             ToolStep(
-                "ciso_assistant_api_metrology_metric_definitions_destroy",
+                "ciso_assistant_api_metrology_metric_definitions_delete",
                 params=("confirm", "id"),
                 result=("result",),
                 refusals=(_DENIED, _MISSING),

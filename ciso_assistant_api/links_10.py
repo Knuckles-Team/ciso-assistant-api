@@ -28,7 +28,7 @@ LINKS = (
             "ciso_assistant_api_resilience_dora_incident_reports_create",
             "ciso_assistant_api_resilience_dora_incident_reports_update",
             "ciso_assistant_api_resilience_dora_incident_reports_partial_update",
-            "ciso_assistant_api_resilience_dora_incident_reports_destroy",
+            "ciso_assistant_api_resilience_dora_incident_reports_delete",
         ),
         prompts=(
             "ciso-assistant-mcp-operator",
@@ -50,7 +50,7 @@ LINKS = (
             "ciso_assistant_api_resilience_escalation_thresholds_create",
             "ciso_assistant_api_resilience_escalation_thresholds_update",
             "ciso_assistant_api_resilience_escalation_thresholds_partial_update",
-            "ciso_assistant_api_resilience_escalation_thresholds_destroy",
+            "ciso_assistant_api_resilience_escalation_thresholds_delete",
         ),
         prompts=(
             "ciso-assistant-mcp-operator",
@@ -71,7 +71,7 @@ LINKS = (
             "ciso_assistant_api_cwes_sync_catalog_create",
             "ciso_assistant_api_cwes_update",
             "ciso_assistant_api_cwes_partial_update",
-            "ciso_assistant_api_cwes_destroy",
+            "ciso_assistant_api_cwes_delete",
         ),
         prompts=("ciso-assistant-mcp-operator", "grc_specialist"),
         skills=(
@@ -109,7 +109,7 @@ LINKS = (
             "ciso_assistant_api_risk_acceptances_submit_create",
             "ciso_assistant_api_risk_acceptances_update",
             "ciso_assistant_api_risk_acceptances_partial_update",
-            "ciso_assistant_api_risk_acceptances_destroy",
+            "ciso_assistant_api_risk_acceptances_delete",
         ),
         prompts=("ciso-assistant-mcp-operator", "grc_specialist"),
         skills=(
@@ -163,7 +163,7 @@ LINKS = (
             "ciso_assistant_api_risk_assessments_sync_to_actions_create",
             "ciso_assistant_api_risk_assessments_update",
             "ciso_assistant_api_risk_assessments_partial_update",
-            "ciso_assistant_api_risk_assessments_destroy",
+            "ciso_assistant_api_risk_assessments_delete",
             "ciso_assistant_api_risk_assessments_quality_check_retrieve_2",
         ),
         prompts=("ciso-assistant-mcp-operator", "grc_specialist"),
@@ -229,7 +229,7 @@ LINKS = (
             "ciso_assistant_api_risk_matrices_update",
             "ciso_assistant_api_risk_matrices_partial_update",
             "ciso_assistant_api_risk_matrices_save_draft_partial_update",
-            "ciso_assistant_api_risk_matrices_destroy",
+            "ciso_assistant_api_risk_matrices_delete",
         ),
         prompts=("ciso-assistant-mcp-operator", "grc_specialist"),
         skills=(
@@ -260,7 +260,7 @@ LINKS = (
             "ciso_assistant_api_risk_scenarios_sync_to_actions_create",
             "ciso_assistant_api_risk_scenarios_update",
             "ciso_assistant_api_risk_scenarios_partial_update",
-            "ciso_assistant_api_risk_scenarios_destroy",
+            "ciso_assistant_api_risk_scenarios_delete",
         ),
         prompts=("ciso-assistant-mcp-operator", "grc_specialist"),
         skills=(

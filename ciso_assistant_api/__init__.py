@@ -44,6 +44,11 @@ for module_name in CORE_MODULES:
     except ImportError:
         pass
 
+# The R006 effect declarations must land before any surface is served:
+# importing this module applies the verb-keyed declaration loop at import
+# time (the effect-check imports the api package, which runs this init first).
+importlib.import_module("ciso_assistant_api.effects")
+
 for module_name, extra_name in OPTIONAL_MODULES.items():
     module = _import_module_safely(module_name)
     globals()[f"_{extra_name.upper()}_AVAILABLE"] = module is not None

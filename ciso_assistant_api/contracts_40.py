@@ -97,7 +97,7 @@ CONTRACTS = (
                 refusals=(_DENIED, _MISSING),
             ),
             ToolStep(
-                "ciso_assistant_api_resilience_asset_assessments_destroy",
+                "ciso_assistant_api_resilience_asset_assessments_delete",
                 params=("confirm", "id"),
                 result=("result",),
                 refusals=(_DENIED, _MISSING),
@@ -206,7 +206,7 @@ CONTRACTS = (
                 refusals=(_DENIED, _MISSING),
             ),
             ToolStep(
-                "ciso_assistant_api_resilience_business_impact_analysis_destroy",
+                "ciso_assistant_api_resilience_business_impact_analysis_delete",
                 params=("confirm", "id"),
                 result=("result",),
                 refusals=(_DENIED, _MISSING),

@@ -20,7 +20,7 @@ LINKS = (
             "ciso_assistant_api_privacy_processings_create",
             "ciso_assistant_api_privacy_processings_update",
             "ciso_assistant_api_privacy_processings_partial_update",
-            "ciso_assistant_api_privacy_processings_destroy",
+            "ciso_assistant_api_privacy_processings_delete",
         ),
         prompts=("ciso-assistant-mcp-operator", "ciso-assistant-privacy-officer"),
         skills=("ciso-assistant-privacy-tools",),
@@ -38,7 +38,7 @@ LINKS = (
             "ciso_assistant_api_privacy_purposes_create",
             "ciso_assistant_api_privacy_purposes_update",
             "ciso_assistant_api_privacy_purposes_partial_update",
-            "ciso_assistant_api_privacy_purposes_destroy",
+            "ciso_assistant_api_privacy_purposes_delete",
         ),
         prompts=("ciso-assistant-mcp-operator", "ciso-assistant-privacy-officer"),
         skills=("ciso-assistant-privacy-tools",),
@@ -57,7 +57,7 @@ LINKS = (
             "ciso_assistant_api_privacy_right_requests_create",
             "ciso_assistant_api_privacy_right_requests_update",
             "ciso_assistant_api_privacy_right_requests_partial_update",
-            "ciso_assistant_api_privacy_right_requests_destroy",
+            "ciso_assistant_api_privacy_right_requests_delete",
         ),
         prompts=("ciso-assistant-mcp-operator", "ciso-assistant-privacy-officer"),
         skills=("ciso-assistant-privacy-tools",),
@@ -75,7 +75,7 @@ LINKS = (
             "ciso_assistant_api_pmbok_accreditations_create",
             "ciso_assistant_api_pmbok_accreditations_update",
             "ciso_assistant_api_pmbok_accreditations_partial_update",
-            "ciso_assistant_api_pmbok_accreditations_destroy",
+            "ciso_assistant_api_pmbok_accreditations_delete",
         ),
         prompts=(
             "ciso-assistant-mcp-operator",
@@ -95,7 +95,7 @@ LINKS = (
             "ciso_assistant_api_pmbok_generic_collections_create",
             "ciso_assistant_api_pmbok_generic_collections_update",
             "ciso_assistant_api_pmbok_generic_collections_partial_update",
-            "ciso_assistant_api_pmbok_generic_collections_destroy",
+            "ciso_assistant_api_pmbok_generic_collections_delete",
         ),
         prompts=(
             "ciso-assistant-mcp-operator",
@@ -117,7 +117,7 @@ LINKS = (
             "ciso_assistant_api_pmbok_projects_create",
             "ciso_assistant_api_pmbok_projects_update",
             "ciso_assistant_api_pmbok_projects_partial_update",
-            "ciso_assistant_api_pmbok_projects_destroy",
+            "ciso_assistant_api_pmbok_projects_delete",
         ),
         prompts=(
             "ciso-assistant-mcp-operator",
@@ -154,7 +154,7 @@ LINKS = (
             "ciso_assistant_api_pmbok_responsibility_matrices_reorder_actors_create",
             "ciso_assistant_api_pmbok_responsibility_matrices_update",
             "ciso_assistant_api_pmbok_responsibility_matrices_partial_update",
-            "ciso_assistant_api_pmbok_responsibility_matrices_destroy",
+            "ciso_assistant_api_pmbok_responsibility_matrices_delete",
         ),
         prompts=(
             "ciso-assistant-mcp-operator",
@@ -173,7 +173,7 @@ LINKS = (
             "ciso_assistant_api_pmbok_responsibility_matrix_activities_create",
             "ciso_assistant_api_pmbok_responsibility_matrix_activities_update",
             "ciso_assistant_api_pmbok_responsibility_matrix_activities_partial_update",
-            "ciso_assistant_api_pmbok_responsibility_matrix_activities_destroy",
+            "ciso_assistant_api_pmbok_responsibility_matrix_activities_delete",
         ),
         prompts=(
             "ciso-assistant-mcp-operator",
@@ -192,7 +192,7 @@ LINKS = (
             "ciso_assistant_api_pmbok_responsibility_matrix_actors_create",
             "ciso_assistant_api_pmbok_responsibility_matrix_actors_update",
             "ciso_assistant_api_pmbok_responsibility_matrix_actors_partial_update",
-            "ciso_assistant_api_pmbok_responsibility_matrix_actors_destroy",
+            "ciso_assistant_api_pmbok_responsibility_matrix_actors_delete",
         ),
         prompts=(
             "ciso-assistant-mcp-operator",
@@ -230,7 +230,7 @@ LINKS = (
             "ciso_assistant_api_resilience_asset_assessments_create",
             "ciso_assistant_api_resilience_asset_assessments_update",
             "ciso_assistant_api_resilience_asset_assessments_partial_update",
-            "ciso_assistant_api_resilience_asset_assessments_destroy",
+            "ciso_assistant_api_resilience_asset_assessments_delete",
         ),
         prompts=(
             "ciso-assistant-mcp-operator",
@@ -255,7 +255,7 @@ LINKS = (
             "ciso_assistant_api_resilience_business_impact_analysis_create",
             "ciso_assistant_api_resilience_business_impact_analysis_update",
             "ciso_assistant_api_resilience_business_impact_analysis_partial_update",
-            "ciso_assistant_api_resilience_business_impact_analysis_destroy",
+            "ciso_assistant_api_resilience_business_impact_analysis_delete",
         ),
         prompts=(
             "ciso-assistant-mcp-operator",

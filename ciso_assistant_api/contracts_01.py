@@ -200,7 +200,7 @@ CONTRACTS = (
                 refusals=(_DENIED, _MISSING),
             ),
             ToolStep(
-                "ciso_assistant_api_metrology_builtin_metric_samples_destroy",
+                "ciso_assistant_api_metrology_builtin_metric_samples_delete",
                 params=("confirm", "id"),
                 result=("result",),
                 refusals=(_DENIED, _MISSING),
@@ -270,7 +270,7 @@ CONTRACTS = (
                 refusals=(_DENIED, _MISSING),
             ),
             ToolStep(
-                "ciso_assistant_api_metrology_custom_metric_samples_destroy",
+                "ciso_assistant_api_metrology_custom_metric_samples_delete",
                 params=("confirm", "id"),
                 result=("result",),
                 refusals=(_DENIED, _MISSING),

@@ -66,7 +66,7 @@ class CisoAssistantFrameworksLibraries(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_filtering_labels_destroy(self, **kwargs) -> Response:
+    def api_filtering_labels_delete(self, **kwargs) -> Response:
         """API endpoint that allows labels to be viewed or edited."""
         return self._call(
             http="DELETE",
@@ -183,7 +183,7 @@ class CisoAssistantFrameworksLibraries(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_frameworks_destroy(self, **kwargs) -> Response:
+    def api_frameworks_delete(self, **kwargs) -> Response:
         """API endpoint that allows frameworks to be viewed or edited."""
         return self._call(
             http="DELETE",
@@ -495,7 +495,7 @@ class CisoAssistantFrameworksLibraries(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_library_filtering_labels_destroy(self, **kwargs) -> Response:
+    def api_library_filtering_labels_delete(self, **kwargs) -> Response:
         """API endpoint that allows library labels to be viewed or edited."""
         return self._call(
             http="DELETE",
@@ -616,7 +616,7 @@ class CisoAssistantFrameworksLibraries(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_loaded_libraries_destroy(self, **kwargs) -> Response:
+    def api_loaded_libraries_delete(self, **kwargs) -> Response:
         """api_loaded_libraries_destroy"""
         return self._call(
             http="DELETE",
@@ -780,7 +780,7 @@ class CisoAssistantFrameworksLibraries(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_presets_destroy(self, **kwargs) -> Response:
+    def api_presets_delete(self, **kwargs) -> Response:
         """api_presets_destroy"""
         return self._call(
             http="DELETE",
@@ -1001,7 +1001,7 @@ class CisoAssistantFrameworksLibraries(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_stored_libraries_destroy(self, **kwargs) -> Response:
+    def api_stored_libraries_delete(self, **kwargs) -> Response:
         """api_stored_libraries_destroy"""
         return self._call(
             http="DELETE",
@@ -1215,7 +1215,7 @@ class CisoAssistantFrameworksLibraries(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_terminologies_destroy(self, **kwargs) -> Response:
+    def api_terminologies_delete(self, **kwargs) -> Response:
         """api_terminologies_destroy"""
         return self._call(
             http="DELETE",

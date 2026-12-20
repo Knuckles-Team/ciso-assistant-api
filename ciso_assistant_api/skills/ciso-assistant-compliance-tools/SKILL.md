@@ -16,14 +16,14 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 ## Rules
 - Scope work to one folder or perimeter and cite record ids.
 - Never print credentials, tokens or attachment bytes.
-- Delete tools (names ending in `_destroy`) need explicit approval and a stated reason.
+- Delete tools (names ending in `_delete`) need explicit approval and a stated reason.
 
 ## Steps
 
 1. List the candidate records with `ciso_assistant_api_applied_controls_list`, passing the narrowest filters and a bounded limit. Verify the response holds records from the intended folder or perimeter before going further.
 2. Read the exact record with `ciso_assistant_api_applied_controls_retrieve` using an id taken from the list. Verify the returned id equals the id you intend to cite.
 3. After operator approval of the stated change, call `ciso_assistant_api_applied_controls_create` once with the approved parameters. Verify the response echoes the submitted fields and returns a new record id.
-4. Remove a record only with `ciso_assistant_api_applied_controls_destroy`, after explicit approval and a stated reason. Verify with `ciso_assistant_api_applied_controls_retrieve` that the record is no longer returned.
+4. Remove a record only with `ciso_assistant_api_applied_controls_delete`, after explicit approval and a stated reason. Verify with `ciso_assistant_api_applied_controls_retrieve` that the record is no longer returned.
 
 ## Failure recovery
 
@@ -32,7 +32,7 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 | Tool returns an authentication or permission error | Connector credentials are missing, expired or lack rights on this area | Stop and report the error to the operator without printing any token; resume with `ciso_assistant_api_applied_controls_list` after the operator confirms refreshed credentials. |
 | List result is empty | Filters or folder scope exclude the records | Call `ciso_assistant_api_applied_controls_list` with the filters removed, then narrow again using the folder id of a record you can already see. |
 | Retrieve reports not found | The id is wrong or stale | Call `ciso_assistant_api_applied_controls_list` again and copy the id from the fresh result before calling `ciso_assistant_api_applied_controls_retrieve`. |
-| Delete is refused or approval is missing | No explicit approval or reason was recorded | Do not call `ciso_assistant_api_applied_controls_destroy`; ask the operator for approval with a reason, then call `ciso_assistant_api_applied_controls_destroy` with that approval. |
+| Delete is refused or approval is missing | No explicit approval or reason was recorded | Do not call `ciso_assistant_api_applied_controls_delete`; ask the operator for approval with a reason, then call `ciso_assistant_api_applied_controls_delete` with that approval. |
 
 ## Applied Controls
 - `ciso_assistant_api_applied_controls_list`
@@ -82,7 +82,7 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 - `ciso_assistant_api_applied_controls_sync_to_reference_control_create`
 - `ciso_assistant_api_applied_controls_update`
 - `ciso_assistant_api_applied_controls_partial_update`
-- `ciso_assistant_api_applied_controls_destroy`
+- `ciso_assistant_api_applied_controls_delete`
 
 ## Applied Controls Ids
 - `ciso_assistant_api_applied_controls_ids_retrieve`
@@ -185,7 +185,7 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 - `ciso_assistant_api_compliance_assessments_update_requirement_create`
 - `ciso_assistant_api_compliance_assessments_update`
 - `ciso_assistant_api_compliance_assessments_partial_update`
-- `ciso_assistant_api_compliance_assessments_destroy`
+- `ciso_assistant_api_compliance_assessments_delete`
 - `ciso_assistant_api_compliance_assessments_quality_check_retrieve_2`
 
 ## Compliance Assessments Per Status
@@ -254,7 +254,7 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 - `ciso_assistant_api_policies_sync_to_reference_control_create`
 - `ciso_assistant_api_policies_update`
 - `ciso_assistant_api_policies_partial_update`
-- `ciso_assistant_api_policies_destroy`
+- `ciso_assistant_api_policies_delete`
 
 ## Policies Ids
 - `ciso_assistant_api_policies_ids_retrieve`
@@ -315,7 +315,7 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 - `ciso_assistant_api_reference_controls_sync_applied_controls_create`
 - `ciso_assistant_api_reference_controls_update`
 - `ciso_assistant_api_reference_controls_partial_update`
-- `ciso_assistant_api_reference_controls_destroy`
+- `ciso_assistant_api_reference_controls_delete`
 
 ## Requirement Assessments
 - `ciso_assistant_api_requirement_assessments_list`
@@ -335,7 +335,7 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 - `ciso_assistant_api_requirement_assessments_suggestions_applied_controls_create`
 - `ciso_assistant_api_requirement_assessments_update`
 - `ciso_assistant_api_requirement_assessments_partial_update`
-- `ciso_assistant_api_requirement_assessments_destroy`
+- `ciso_assistant_api_requirement_assessments_delete`
 
 ## Requirement Assignments
 - `ciso_assistant_api_requirement_assignments_list`
@@ -345,10 +345,10 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 - `ciso_assistant_api_requirement_assignments_retrieve`
 - `ciso_assistant_api_requirement_assignments_batch_action_create`
 - `ciso_assistant_api_requirement_assignments_create`
-- `ciso_assistant_api_requirement_assignments_set_status_create`
+- `ciso_assistant_api_requirement_assignments_set_state_create`
 - `ciso_assistant_api_requirement_assignments_update`
 - `ciso_assistant_api_requirement_assignments_partial_update`
-- `ciso_assistant_api_requirement_assignments_destroy`
+- `ciso_assistant_api_requirement_assignments_delete`
 
 ## Requirement Mapping Sets
 - `ciso_assistant_api_requirement_mapping_sets_list`
@@ -361,7 +361,7 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 - `ciso_assistant_api_requirement_mapping_sets_create`
 - `ciso_assistant_api_requirement_mapping_sets_update`
 - `ciso_assistant_api_requirement_mapping_sets_partial_update`
-- `ciso_assistant_api_requirement_mapping_sets_destroy`
+- `ciso_assistant_api_requirement_mapping_sets_delete`
 - `ciso_assistant_api_requirement_mapping_sets_graph_data_retrieve_2`
 
 ## Requirement Nodes
@@ -376,4 +376,4 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 - `ciso_assistant_api_requirement_nodes_upload_image_create`
 - `ciso_assistant_api_requirement_nodes_update`
 - `ciso_assistant_api_requirement_nodes_partial_update`
-- `ciso_assistant_api_requirement_nodes_destroy`
+- `ciso_assistant_api_requirement_nodes_delete`

@@ -96,7 +96,7 @@ CONTRACTS = (
                 refusals=(_DENIED, _MISSING),
             ),
             ToolStep(
-                "ciso_assistant_api_ebios_rm_operating_modes_destroy",
+                "ciso_assistant_api_ebios_rm_operating_modes_delete",
                 params=("confirm", "id"),
                 result=("result",),
                 refusals=(_DENIED, _MISSING),
@@ -177,7 +177,7 @@ CONTRACTS = (
                 refusals=(_DENIED, _MISSING),
             ),
             ToolStep(
-                "ciso_assistant_api_ebios_rm_operational_scenarios_destroy",
+                "ciso_assistant_api_ebios_rm_operational_scenarios_delete",
                 params=("confirm", "id"),
                 result=("result",),
                 refusals=(_DENIED, _MISSING),
@@ -274,7 +274,7 @@ CONTRACTS = (
                 refusals=(_DENIED, _MISSING),
             ),
             ToolStep(
-                "ciso_assistant_api_ebios_rm_ro_to_destroy",
+                "ciso_assistant_api_ebios_rm_ro_to_delete",
                 params=("confirm", "id"),
                 result=("result",),
                 refusals=(_DENIED, _MISSING),

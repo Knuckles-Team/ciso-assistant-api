@@ -77,7 +77,7 @@ class CisoAssistantEbiosRm(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_ebios_rm_attack_paths_destroy(self, **kwargs) -> Response:
+    def api_ebios_rm_attack_paths_delete(self, **kwargs) -> Response:
         """api_ebios_rm_attack_paths_destroy"""
         return self._call(
             http="DELETE",
@@ -193,7 +193,7 @@ class CisoAssistantEbiosRm(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_ebios_rm_elementary_actions_destroy(self, **kwargs) -> Response:
+    def api_ebios_rm_elementary_actions_delete(self, **kwargs) -> Response:
         """api_ebios_rm_elementary_actions_destroy"""
         return self._call(
             http="DELETE",
@@ -341,7 +341,7 @@ class CisoAssistantEbiosRm(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_ebios_rm_feared_events_destroy(self, **kwargs) -> Response:
+    def api_ebios_rm_feared_events_delete(self, **kwargs) -> Response:
         """api_ebios_rm_feared_events_destroy"""
         return self._call(
             http="DELETE",
@@ -492,7 +492,7 @@ class CisoAssistantEbiosRm(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_ebios_rm_kill_chains_destroy(self, **kwargs) -> Response:
+    def api_ebios_rm_kill_chains_delete(self, **kwargs) -> Response:
         """api_ebios_rm_kill_chains_destroy"""
         return self._call(
             http="DELETE",
@@ -619,7 +619,7 @@ class CisoAssistantEbiosRm(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_ebios_rm_operating_modes_destroy(self, **kwargs) -> Response:
+    def api_ebios_rm_operating_modes_delete(self, **kwargs) -> Response:
         """api_ebios_rm_operating_modes_destroy"""
         return self._call(
             http="DELETE",
@@ -785,7 +785,7 @@ class CisoAssistantEbiosRm(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_ebios_rm_operational_scenarios_destroy(self, **kwargs) -> Response:
+    def api_ebios_rm_operational_scenarios_delete(self, **kwargs) -> Response:
         """api_ebios_rm_operational_scenarios_destroy"""
         return self._call(
             http="DELETE",
@@ -937,7 +937,7 @@ class CisoAssistantEbiosRm(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_ebios_rm_ro_to_destroy(self, **kwargs) -> Response:
+    def api_ebios_rm_ro_to_delete(self, **kwargs) -> Response:
         """api_ebios_rm_ro_to_destroy"""
         return self._call(
             http="DELETE",
@@ -1105,7 +1105,7 @@ class CisoAssistantEbiosRm(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_ebios_rm_stakeholders_destroy(self, **kwargs) -> Response:
+    def api_ebios_rm_stakeholders_delete(self, **kwargs) -> Response:
         """api_ebios_rm_stakeholders_destroy"""
         return self._call(
             http="DELETE",
@@ -1246,7 +1246,7 @@ class CisoAssistantEbiosRm(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_ebios_rm_strategic_scenarios_destroy(self, **kwargs) -> Response:
+    def api_ebios_rm_strategic_scenarios_delete(self, **kwargs) -> Response:
         """api_ebios_rm_strategic_scenarios_destroy"""
         return self._call(
             http="DELETE",
@@ -1366,7 +1366,7 @@ class CisoAssistantEbiosRm(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_ebios_rm_studies_destroy(self, **kwargs) -> Response:
+    def api_ebios_rm_studies_delete(self, **kwargs) -> Response:
         """API endpoint that allows ebios rm studies to be viewed or edited."""
         return self._call(
             http="DELETE",

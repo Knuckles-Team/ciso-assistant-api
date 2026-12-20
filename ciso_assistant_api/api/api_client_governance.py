@@ -78,7 +78,7 @@ class CisoAssistantGovernance(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_comments_destroy(self, **kwargs) -> Response:
+    def api_comments_delete(self, **kwargs) -> Response:
         """api_comments_destroy"""
         return self._call(
             http="DELETE",
@@ -198,7 +198,7 @@ class CisoAssistantGovernance(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_folders_destroy(self, **kwargs) -> Response:
+    def api_folders_delete(self, **kwargs) -> Response:
         """API endpoint that allows folders to be viewed or edited."""
         return self._call(
             http="DELETE",
@@ -434,7 +434,7 @@ class CisoAssistantGovernance(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_journey_steps_destroy(self, **kwargs) -> Response:
+    def api_journey_steps_delete(self, **kwargs) -> Response:
         """api_journey_steps_destroy"""
         return self._call(
             http="DELETE",
@@ -550,7 +550,7 @@ class CisoAssistantGovernance(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_journeys_destroy(self, **kwargs) -> Response:
+    def api_journeys_delete(self, **kwargs) -> Response:
         """api_journeys_destroy"""
         return self._call(
             http="DELETE",
@@ -704,7 +704,7 @@ class CisoAssistantGovernance(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_organisation_issues_destroy(self, **kwargs) -> Response:
+    def api_organisation_issues_delete(self, **kwargs) -> Response:
         """api_organisation_issues_destroy"""
         return self._call(
             http="DELETE",
@@ -860,7 +860,7 @@ class CisoAssistantGovernance(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_organisation_objectives_destroy(self, **kwargs) -> Response:
+    def api_organisation_objectives_delete(self, **kwargs) -> Response:
         """api_organisation_objectives_destroy"""
         return self._call(
             http="DELETE",
@@ -1026,7 +1026,7 @@ class CisoAssistantGovernance(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_perimeters_destroy(self, **kwargs) -> Response:
+    def api_perimeters_delete(self, **kwargs) -> Response:
         """API endpoint that allows perimeters to be viewed or edited."""
         return self._call(
             http="DELETE",
@@ -1227,7 +1227,7 @@ class CisoAssistantGovernance(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_validation_flows_destroy(self, **kwargs) -> Response:
+    def api_validation_flows_delete(self, **kwargs) -> Response:
         """API endpoint that allows validation flows to be viewed or edited."""
         return self._call(
             http="DELETE",

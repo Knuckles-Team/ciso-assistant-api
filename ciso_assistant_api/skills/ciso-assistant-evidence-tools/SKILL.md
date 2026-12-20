@@ -16,14 +16,14 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 ## Rules
 - Scope work to one folder or perimeter and cite record ids.
 - Never print credentials, tokens or attachment bytes.
-- Delete tools (names ending in `_destroy`) need explicit approval and a stated reason.
+- Delete tools (names ending in `_delete`) need explicit approval and a stated reason.
 
 ## Steps
 
 1. List the candidate records with `ciso_assistant_api_document_revisions_list`, passing the narrowest filters and a bounded limit. Verify the response holds records from the intended folder or perimeter before going further.
 2. Read the exact record with `ciso_assistant_api_document_attachments_retrieve` using an id taken from the list. Verify the returned id equals the id you intend to cite.
 3. After operator approval of the stated change, call `ciso_assistant_api_document_attachments_create` once with the approved parameters. Verify the response echoes the submitted fields and returns a new record id.
-4. Remove a record only with `ciso_assistant_api_document_attachments_destroy`, after explicit approval and a stated reason. Verify with `ciso_assistant_api_document_attachments_retrieve` that the record is no longer returned.
+4. Remove a record only with `ciso_assistant_api_document_attachments_delete`, after explicit approval and a stated reason. Verify with `ciso_assistant_api_document_attachments_retrieve` that the record is no longer returned.
 
 ## Failure recovery
 
@@ -32,7 +32,7 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 | Tool returns an authentication or permission error | Connector credentials are missing, expired or lack rights on this area | Stop and report the error to the operator without printing any token; resume with `ciso_assistant_api_document_revisions_list` after the operator confirms refreshed credentials. |
 | List result is empty | Filters or folder scope exclude the records | Call `ciso_assistant_api_document_revisions_list` with the filters removed, then narrow again using the folder id of a record you can already see. |
 | Retrieve reports not found | The id is wrong or stale | Call `ciso_assistant_api_document_revisions_list` again and copy the id from the fresh result before calling `ciso_assistant_api_document_attachments_retrieve`. |
-| Delete is refused or approval is missing | No explicit approval or reason was recorded | Do not call `ciso_assistant_api_document_attachments_destroy`; ask the operator for approval with a reason, then call `ciso_assistant_api_document_attachments_destroy` with that approval. |
+| Delete is refused or approval is missing | No explicit approval or reason was recorded | Do not call `ciso_assistant_api_document_attachments_delete`; ask the operator for approval with a reason, then call `ciso_assistant_api_document_attachments_delete` with that approval. |
 
 ## Document Attachments
 - `ciso_assistant_api_document_attachments_cascade_info_retrieve`
@@ -43,7 +43,7 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 - `ciso_assistant_api_document_attachments_create`
 - `ciso_assistant_api_document_attachments_update`
 - `ciso_assistant_api_document_attachments_partial_update`
-- `ciso_assistant_api_document_attachments_destroy`
+- `ciso_assistant_api_document_attachments_delete`
 - `ciso_assistant_api_document_attachments_retrieve_2`
 
 ## Document Revisions
@@ -69,7 +69,7 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 - `ciso_assistant_api_document_revisions_take_over_editing_create`
 - `ciso_assistant_api_document_revisions_update`
 - `ciso_assistant_api_document_revisions_partial_update`
-- `ciso_assistant_api_document_revisions_destroy`
+- `ciso_assistant_api_document_revisions_delete`
 
 ## Evidence Revisions
 - `ciso_assistant_api_evidence_revisions_list`
@@ -83,7 +83,7 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 - `ciso_assistant_api_evidence_revisions_upload_create`
 - `ciso_assistant_api_evidence_revisions_update`
 - `ciso_assistant_api_evidence_revisions_partial_update`
-- `ciso_assistant_api_evidence_revisions_destroy`
+- `ciso_assistant_api_evidence_revisions_delete`
 
 ## Evidences
 - `ciso_assistant_api_evidences_list`
@@ -99,7 +99,7 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 - `ciso_assistant_api_evidences_upload_create`
 - `ciso_assistant_api_evidences_update`
 - `ciso_assistant_api_evidences_partial_update`
-- `ciso_assistant_api_evidences_destroy`
+- `ciso_assistant_api_evidences_delete`
 
 ## Managed Documents
 - `ciso_assistant_api_managed_documents_list`
@@ -113,4 +113,4 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 - `ciso_assistant_api_managed_documents_upload_image_create`
 - `ciso_assistant_api_managed_documents_update`
 - `ciso_assistant_api_managed_documents_partial_update`
-- `ciso_assistant_api_managed_documents_destroy`
+- `ciso_assistant_api_managed_documents_delete`

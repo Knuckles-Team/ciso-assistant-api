@@ -66,7 +66,7 @@ class CisoAssistantAuthUsers(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_iam_auth_tokens_destroy(self, **kwargs) -> Response:
+    def api_iam_auth_tokens_delete(self, **kwargs) -> Response:
         """api_iam_auth_tokens_destroy"""
         return self._call(
             http="DELETE",
@@ -258,7 +258,7 @@ class CisoAssistantAuthUsers(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_role_assignments_destroy(self, **kwargs) -> Response:
+    def api_role_assignments_delete(self, **kwargs) -> Response:
         """API endpoint that allows role assignments to be viewed or edited."""
         return self._call(
             http="DELETE",
@@ -366,7 +366,7 @@ class CisoAssistantAuthUsers(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_teams_destroy(self, **kwargs) -> Response:
+    def api_teams_delete(self, **kwargs) -> Response:
         """api_teams_destroy"""
         return self._call(
             http="DELETE",
@@ -474,7 +474,7 @@ class CisoAssistantAuthUsers(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_user_groups_destroy(self, **kwargs) -> Response:
+    def api_user_groups_delete(self, **kwargs) -> Response:
         """API endpoint that allows user groups to be viewed or edited"""
         return self._call(
             http="DELETE",
@@ -624,7 +624,7 @@ class CisoAssistantAuthUsers(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_users_destroy(self, **kwargs) -> Response:
+    def api_users_delete(self, **kwargs) -> Response:
         """API endpoint that allows users to be viewed or edited"""
         return self._call(
             http="DELETE",

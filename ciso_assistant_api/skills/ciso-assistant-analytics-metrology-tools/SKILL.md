@@ -16,14 +16,14 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 ## Rules
 - Scope work to one folder or perimeter and cite record ids.
 - Never print credentials, tokens or attachment bytes.
-- Delete tools (names ending in `_destroy`) need explicit approval and a stated reason.
+- Delete tools (names ending in `_delete`) need explicit approval and a stated reason.
 
 ## Steps
 
 1. List the candidate records with `ciso_assistant_api_metrology_builtin_metric_samples_list`, passing the narrowest filters and a bounded limit. Verify the response holds records from the intended folder or perimeter before going further.
 2. Read the exact record with `ciso_assistant_api_metrology_builtin_metric_samples_retrieve` using an id taken from the list. Verify the returned id equals the id you intend to cite.
 3. After operator approval of the stated change, call `ciso_assistant_api_metrology_builtin_metric_samples_create` once with the approved parameters. Verify the response echoes the submitted fields and returns a new record id.
-4. Remove a record only with `ciso_assistant_api_metrology_builtin_metric_samples_destroy`, after explicit approval and a stated reason. Verify with `ciso_assistant_api_metrology_builtin_metric_samples_retrieve` that the record is no longer returned.
+4. Remove a record only with `ciso_assistant_api_metrology_builtin_metric_samples_delete`, after explicit approval and a stated reason. Verify with `ciso_assistant_api_metrology_builtin_metric_samples_retrieve` that the record is no longer returned.
 
 ## Failure recovery
 
@@ -32,7 +32,7 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 | Tool returns an authentication or permission error | Connector credentials are missing, expired or lack rights on this area | Stop and report the error to the operator without printing any token; resume with `ciso_assistant_api_metrology_builtin_metric_samples_list` after the operator confirms refreshed credentials. |
 | List result is empty | Filters or folder scope exclude the records | Call `ciso_assistant_api_metrology_builtin_metric_samples_list` with the filters removed, then narrow again using the folder id of a record you can already see. |
 | Retrieve reports not found | The id is wrong or stale | Call `ciso_assistant_api_metrology_builtin_metric_samples_list` again and copy the id from the fresh result before calling `ciso_assistant_api_metrology_builtin_metric_samples_retrieve`. |
-| Delete is refused or approval is missing | No explicit approval or reason was recorded | Do not call `ciso_assistant_api_metrology_builtin_metric_samples_destroy`; ask the operator for approval with a reason, then call `ciso_assistant_api_metrology_builtin_metric_samples_destroy` with that approval. |
+| Delete is refused or approval is missing | No explicit approval or reason was recorded | Do not call `ciso_assistant_api_metrology_builtin_metric_samples_delete`; ask the operator for approval with a reason, then call `ciso_assistant_api_metrology_builtin_metric_samples_delete` with that approval. |
 
 ## Agg Data
 - `ciso_assistant_api_agg_data_retrieve`
@@ -70,7 +70,7 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 - `ciso_assistant_api_metrology_builtin_metric_samples_refresh_create`
 - `ciso_assistant_api_metrology_builtin_metric_samples_update`
 - `ciso_assistant_api_metrology_builtin_metric_samples_partial_update`
-- `ciso_assistant_api_metrology_builtin_metric_samples_destroy`
+- `ciso_assistant_api_metrology_builtin_metric_samples_delete`
 
 ## Metrology Custom Metric Samples
 - `ciso_assistant_api_metrology_custom_metric_samples_list`
@@ -81,7 +81,7 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 - `ciso_assistant_api_metrology_custom_metric_samples_create`
 - `ciso_assistant_api_metrology_custom_metric_samples_update`
 - `ciso_assistant_api_metrology_custom_metric_samples_partial_update`
-- `ciso_assistant_api_metrology_custom_metric_samples_destroy`
+- `ciso_assistant_api_metrology_custom_metric_samples_delete`
 
 ## Metrology Dashboard Widgets
 - `ciso_assistant_api_metrology_dashboard_widgets_list`
@@ -95,7 +95,7 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 - `ciso_assistant_api_metrology_dashboard_widgets_create`
 - `ciso_assistant_api_metrology_dashboard_widgets_update`
 - `ciso_assistant_api_metrology_dashboard_widgets_partial_update`
-- `ciso_assistant_api_metrology_dashboard_widgets_destroy`
+- `ciso_assistant_api_metrology_dashboard_widgets_delete`
 
 ## Metrology Dashboards
 - `ciso_assistant_api_metrology_dashboards_list`
@@ -106,7 +106,7 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 - `ciso_assistant_api_metrology_dashboards_create`
 - `ciso_assistant_api_metrology_dashboards_update`
 - `ciso_assistant_api_metrology_dashboards_partial_update`
-- `ciso_assistant_api_metrology_dashboards_destroy`
+- `ciso_assistant_api_metrology_dashboards_delete`
 
 ## Metrology Metric Definitions
 - `ciso_assistant_api_metrology_metric_definitions_list`
@@ -119,7 +119,7 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 - `ciso_assistant_api_metrology_metric_definitions_create`
 - `ciso_assistant_api_metrology_metric_definitions_update`
 - `ciso_assistant_api_metrology_metric_definitions_partial_update`
-- `ciso_assistant_api_metrology_metric_definitions_destroy`
+- `ciso_assistant_api_metrology_metric_definitions_delete`
 
 ## Metrology Metric Instances
 - `ciso_assistant_api_metrology_metric_instances_list`
@@ -132,4 +132,4 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 - `ciso_assistant_api_metrology_metric_instances_create`
 - `ciso_assistant_api_metrology_metric_instances_update`
 - `ciso_assistant_api_metrology_metric_instances_partial_update`
-- `ciso_assistant_api_metrology_metric_instances_destroy`
+- `ciso_assistant_api_metrology_metric_instances_delete`

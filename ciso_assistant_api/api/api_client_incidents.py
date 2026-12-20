@@ -84,7 +84,7 @@ class CisoAssistantIncidents(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_incidents_destroy(self, **kwargs) -> Response:
+    def api_incidents_delete(self, **kwargs) -> Response:
         """Generic export mixin for CSV/XLSX exports."""
         return self._call(
             http="DELETE",
@@ -336,7 +336,7 @@ class CisoAssistantIncidents(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_timeline_entries_destroy(self, **kwargs) -> Response:
+    def api_timeline_entries_delete(self, **kwargs) -> Response:
         """api_timeline_entries_destroy"""
         return self._call(
             http="DELETE",

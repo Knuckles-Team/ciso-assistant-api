@@ -16,14 +16,14 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 ## Rules
 - Scope work to one folder or perimeter and cite record ids.
 - Never print credentials, tokens or attachment bytes.
-- Delete tools (names ending in `_destroy`) need explicit approval and a stated reason.
+- Delete tools (names ending in `_delete`) need explicit approval and a stated reason.
 
 ## Steps
 
 1. List the candidate records with `ciso_assistant_api_cwes_list`, passing the narrowest filters and a bounded limit. Verify the response holds records from the intended folder or perimeter before going further.
 2. Read the exact record with `ciso_assistant_api_cwes_retrieve` using an id taken from the list. Verify the returned id equals the id you intend to cite.
 3. After operator approval of the stated change, call `ciso_assistant_api_cwes_create` once with the approved parameters. Verify the response echoes the submitted fields and returns a new record id.
-4. Remove a record only with `ciso_assistant_api_cwes_destroy`, after explicit approval and a stated reason. Verify with `ciso_assistant_api_cwes_retrieve` that the record is no longer returned.
+4. Remove a record only with `ciso_assistant_api_cwes_delete`, after explicit approval and a stated reason. Verify with `ciso_assistant_api_cwes_retrieve` that the record is no longer returned.
 
 ## Failure recovery
 
@@ -32,7 +32,7 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 | Tool returns an authentication or permission error | Connector credentials are missing, expired or lack rights on this area | Stop and report the error to the operator without printing any token; resume with `ciso_assistant_api_cwes_list` after the operator confirms refreshed credentials. |
 | List result is empty | Filters or folder scope exclude the records | Call `ciso_assistant_api_cwes_list` with the filters removed, then narrow again using the folder id of a record you can already see. |
 | Retrieve reports not found | The id is wrong or stale | Call `ciso_assistant_api_cwes_list` again and copy the id from the fresh result before calling `ciso_assistant_api_cwes_retrieve`. |
-| Delete is refused or approval is missing | No explicit approval or reason was recorded | Do not call `ciso_assistant_api_cwes_destroy`; ask the operator for approval with a reason, then call `ciso_assistant_api_cwes_destroy` with that approval. |
+| Delete is refused or approval is missing | No explicit approval or reason was recorded | Do not call `ciso_assistant_api_cwes_delete`; ask the operator for approval with a reason, then call `ciso_assistant_api_cwes_delete` with that approval. |
 
 ## Cwes
 - `ciso_assistant_api_cwes_list`
@@ -45,7 +45,7 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 - `ciso_assistant_api_cwes_sync_catalog_create`
 - `ciso_assistant_api_cwes_update`
 - `ciso_assistant_api_cwes_partial_update`
-- `ciso_assistant_api_cwes_destroy`
+- `ciso_assistant_api_cwes_delete`
 
 ## Kg Ingest
 - `ciso_ingest`
@@ -67,7 +67,7 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 - `ciso_assistant_api_risk_acceptances_submit_create`
 - `ciso_assistant_api_risk_acceptances_update`
 - `ciso_assistant_api_risk_acceptances_partial_update`
-- `ciso_assistant_api_risk_acceptances_destroy`
+- `ciso_assistant_api_risk_acceptances_delete`
 
 ## Risk Assessments
 - `ciso_assistant_api_risk_assessments_list`
@@ -96,7 +96,7 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 - `ciso_assistant_api_risk_assessments_sync_to_actions_create`
 - `ciso_assistant_api_risk_assessments_update`
 - `ciso_assistant_api_risk_assessments_partial_update`
-- `ciso_assistant_api_risk_assessments_destroy`
+- `ciso_assistant_api_risk_assessments_delete`
 - `ciso_assistant_api_risk_assessments_quality_check_retrieve_2`
 
 ## Risk Assessments Per Status
@@ -132,7 +132,7 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 - `ciso_assistant_api_risk_matrices_update`
 - `ciso_assistant_api_risk_matrices_partial_update`
 - `ciso_assistant_api_risk_matrices_save_draft_partial_update`
-- `ciso_assistant_api_risk_matrices_destroy`
+- `ciso_assistant_api_risk_matrices_delete`
 
 ## Risk Scenarios
 - `ciso_assistant_api_risk_scenarios_list`
@@ -154,7 +154,7 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 - `ciso_assistant_api_risk_scenarios_sync_to_actions_create`
 - `ciso_assistant_api_risk_scenarios_update`
 - `ciso_assistant_api_risk_scenarios_partial_update`
-- `ciso_assistant_api_risk_scenarios_destroy`
+- `ciso_assistant_api_risk_scenarios_delete`
 
 ## Threats
 - `ciso_assistant_api_threats_list`
@@ -168,7 +168,7 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 - `ciso_assistant_api_threats_create`
 - `ciso_assistant_api_threats_update`
 - `ciso_assistant_api_threats_partial_update`
-- `ciso_assistant_api_threats_destroy`
+- `ciso_assistant_api_threats_delete`
 
 ## Vulnerabilities
 - `ciso_assistant_api_vulnerabilities_list`
@@ -185,4 +185,4 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 - `ciso_assistant_api_vulnerabilities_refresh_due_dates_create`
 - `ciso_assistant_api_vulnerabilities_update`
 - `ciso_assistant_api_vulnerabilities_partial_update`
-- `ciso_assistant_api_vulnerabilities_destroy`
+- `ciso_assistant_api_vulnerabilities_delete`

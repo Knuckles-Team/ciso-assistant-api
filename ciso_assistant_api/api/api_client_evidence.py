@@ -66,7 +66,7 @@ class CisoAssistantEvidence(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_document_attachments_destroy(self, **kwargs) -> Response:
+    def api_document_attachments_delete(self, **kwargs) -> Response:
         """API endpoint for serving document attachment files."""
         return self._call(
             http="DELETE",
@@ -194,7 +194,7 @@ class CisoAssistantEvidence(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_document_revisions_destroy(self, **kwargs) -> Response:
+    def api_document_revisions_delete(self, **kwargs) -> Response:
         """API endpoint that allows document revisions to be viewed or edited."""
         return self._call(
             http="DELETE",
@@ -470,7 +470,7 @@ class CisoAssistantEvidence(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_evidence_revisions_destroy(self, **kwargs) -> Response:
+    def api_evidence_revisions_delete(self, **kwargs) -> Response:
         """API endpoint that allows evidence revisions to be viewed or edited."""
         return self._call(
             http="DELETE",
@@ -634,7 +634,7 @@ class CisoAssistantEvidence(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_evidences_destroy(self, **kwargs) -> Response:
+    def api_evidences_delete(self, **kwargs) -> Response:
         """API endpoint that allows evidences to be viewed or edited."""
         return self._call(
             http="DELETE",
@@ -812,7 +812,7 @@ class CisoAssistantEvidence(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_managed_documents_destroy(self, **kwargs) -> Response:
+    def api_managed_documents_delete(self, **kwargs) -> Response:
         """API endpoint that allows managed documents to be viewed or edited."""
         return self._call(
             http="DELETE",

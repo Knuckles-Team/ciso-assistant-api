@@ -80,7 +80,7 @@ class CisoAssistantPrivacy(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_privacy_data_breaches_destroy(self, **kwargs) -> Response:
+    def api_privacy_data_breaches_delete(self, **kwargs) -> Response:
         """API endpoint that allows data breaches to be viewed or edited."""
         return self._call(
             http="DELETE",
@@ -224,7 +224,7 @@ class CisoAssistantPrivacy(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_privacy_data_contractors_destroy(self, **kwargs) -> Response:
+    def api_privacy_data_contractors_delete(self, **kwargs) -> Response:
         """API endpoint that allows data contractors to be viewed or edited."""
         return self._call(
             http="DELETE",
@@ -358,7 +358,7 @@ class CisoAssistantPrivacy(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_privacy_data_recipients_destroy(self, **kwargs) -> Response:
+    def api_privacy_data_recipients_delete(self, **kwargs) -> Response:
         """API endpoint that allows data recipients to be viewed or edited."""
         return self._call(
             http="DELETE",
@@ -478,7 +478,7 @@ class CisoAssistantPrivacy(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_privacy_data_subjects_destroy(self, **kwargs) -> Response:
+    def api_privacy_data_subjects_delete(self, **kwargs) -> Response:
         """API endpoint that allows data subjects to be viewed or edited."""
         return self._call(
             http="DELETE",
@@ -606,7 +606,7 @@ class CisoAssistantPrivacy(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_privacy_data_transfers_destroy(self, **kwargs) -> Response:
+    def api_privacy_data_transfers_delete(self, **kwargs) -> Response:
         """API endpoint that allows data transfers to be viewed or edited."""
         return self._call(
             http="DELETE",
@@ -749,7 +749,7 @@ class CisoAssistantPrivacy(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_privacy_personal_data_destroy(self, **kwargs) -> Response:
+    def api_privacy_personal_data_delete(self, **kwargs) -> Response:
         """API endpoint that allows personal data to be viewed or edited."""
         return self._call(
             http="DELETE",
@@ -905,7 +905,7 @@ class CisoAssistantPrivacy(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_privacy_processing_natures_destroy(self, **kwargs) -> Response:
+    def api_privacy_processing_natures_delete(self, **kwargs) -> Response:
         """api_privacy_processing_natures_destroy"""
         return self._call(
             http="DELETE",
@@ -1027,7 +1027,7 @@ class CisoAssistantPrivacy(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_privacy_processings_destroy(self, **kwargs) -> Response:
+    def api_privacy_processings_delete(self, **kwargs) -> Response:
         """Generic export mixin for CSV/XLSX exports."""
         return self._call(
             http="DELETE",
@@ -1216,7 +1216,7 @@ class CisoAssistantPrivacy(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_privacy_purposes_destroy(self, **kwargs) -> Response:
+    def api_privacy_purposes_delete(self, **kwargs) -> Response:
         """API endpoint that allows purposes to be viewed or edited."""
         return self._call(
             http="DELETE",
@@ -1360,7 +1360,7 @@ class CisoAssistantPrivacy(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_privacy_right_requests_destroy(self, **kwargs) -> Response:
+    def api_privacy_right_requests_delete(self, **kwargs) -> Response:
         """API endpoint that allows right requests to be viewed or edited."""
         return self._call(
             http="DELETE",

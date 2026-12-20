@@ -171,7 +171,7 @@ class CisoAssistantAnalyticsMetrology(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_metrology_builtin_metric_samples_destroy(self, **kwargs) -> Response:
+    def api_metrology_builtin_metric_samples_delete(self, **kwargs) -> Response:
         """api_metrology_builtin_metric_samples_destroy"""
         return self._call(
             http="DELETE",
@@ -334,7 +334,7 @@ class CisoAssistantAnalyticsMetrology(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_metrology_custom_metric_samples_destroy(self, **kwargs) -> Response:
+    def api_metrology_custom_metric_samples_delete(self, **kwargs) -> Response:
         """api_metrology_custom_metric_samples_destroy"""
         return self._call(
             http="DELETE",
@@ -458,7 +458,7 @@ class CisoAssistantAnalyticsMetrology(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_metrology_dashboard_widgets_destroy(self, **kwargs) -> Response:
+    def api_metrology_dashboard_widgets_delete(self, **kwargs) -> Response:
         """api_metrology_dashboard_widgets_destroy"""
         return self._call(
             http="DELETE",
@@ -614,7 +614,7 @@ class CisoAssistantAnalyticsMetrology(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_metrology_dashboards_destroy(self, **kwargs) -> Response:
+    def api_metrology_dashboards_delete(self, **kwargs) -> Response:
         """api_metrology_dashboards_destroy"""
         return self._call(
             http="DELETE",
@@ -735,7 +735,7 @@ class CisoAssistantAnalyticsMetrology(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_metrology_metric_definitions_destroy(self, **kwargs) -> Response:
+    def api_metrology_metric_definitions_delete(self, **kwargs) -> Response:
         """api_metrology_metric_definitions_destroy"""
         return self._call(
             http="DELETE",
@@ -885,7 +885,7 @@ class CisoAssistantAnalyticsMetrology(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_metrology_metric_instances_destroy(self, **kwargs) -> Response:
+    def api_metrology_metric_instances_delete(self, **kwargs) -> Response:
         """api_metrology_metric_instances_destroy"""
         return self._call(
             http="DELETE",

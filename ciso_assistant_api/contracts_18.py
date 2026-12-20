@@ -85,7 +85,7 @@ CONTRACTS = (
                 refusals=(_DENIED, _MISSING),
             ),
             ToolStep(
-                "ciso_assistant_api_ebios_rm_elementary_actions_destroy",
+                "ciso_assistant_api_ebios_rm_elementary_actions_delete",
                 params=("confirm", "id"),
                 result=("result",),
                 refusals=(_DENIED, _MISSING),
@@ -176,7 +176,7 @@ CONTRACTS = (
                 refusals=(_DENIED, _MISSING),
             ),
             ToolStep(
-                "ciso_assistant_api_ebios_rm_feared_events_destroy",
+                "ciso_assistant_api_ebios_rm_feared_events_delete",
                 params=("confirm", "id"),
                 result=("result",),
                 refusals=(_DENIED, _MISSING),
@@ -250,7 +250,7 @@ CONTRACTS = (
                 refusals=(_DENIED, _MISSING),
             ),
             ToolStep(
-                "ciso_assistant_api_ebios_rm_kill_chains_destroy",
+                "ciso_assistant_api_ebios_rm_kill_chains_delete",
                 params=("confirm", "id"),
                 result=("result",),
                 refusals=(_DENIED, _MISSING),

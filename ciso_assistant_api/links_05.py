@@ -18,7 +18,7 @@ LINKS = (
             "ciso_assistant_api_crq_quantitative_risk_scenarios_create",
             "ciso_assistant_api_crq_quantitative_risk_scenarios_update",
             "ciso_assistant_api_crq_quantitative_risk_scenarios_partial_update",
-            "ciso_assistant_api_crq_quantitative_risk_scenarios_destroy",
+            "ciso_assistant_api_crq_quantitative_risk_scenarios_delete",
         ),
         prompts=(
             "ciso-assistant-mcp-operator",
@@ -47,7 +47,7 @@ LINKS = (
             "ciso_assistant_api_crq_quantitative_risk_studies_retrigger_all_simulations_create",
             "ciso_assistant_api_crq_quantitative_risk_studies_update",
             "ciso_assistant_api_crq_quantitative_risk_studies_partial_update",
-            "ciso_assistant_api_crq_quantitative_risk_studies_destroy",
+            "ciso_assistant_api_crq_quantitative_risk_studies_delete",
         ),
         prompts=(
             "ciso-assistant-mcp-operator",
@@ -66,7 +66,7 @@ LINKS = (
             "ciso_assistant_api_ebios_rm_attack_paths_create",
             "ciso_assistant_api_ebios_rm_attack_paths_update",
             "ciso_assistant_api_ebios_rm_attack_paths_partial_update",
-            "ciso_assistant_api_ebios_rm_attack_paths_destroy",
+            "ciso_assistant_api_ebios_rm_attack_paths_delete",
         ),
         prompts=(
             "ciso-assistant-mcp-operator",
@@ -87,7 +87,7 @@ LINKS = (
             "ciso_assistant_api_ebios_rm_elementary_actions_create",
             "ciso_assistant_api_ebios_rm_elementary_actions_update",
             "ciso_assistant_api_ebios_rm_elementary_actions_partial_update",
-            "ciso_assistant_api_ebios_rm_elementary_actions_destroy",
+            "ciso_assistant_api_ebios_rm_elementary_actions_delete",
         ),
         prompts=(
             "ciso-assistant-mcp-operator",
@@ -109,7 +109,7 @@ LINKS = (
             "ciso_assistant_api_ebios_rm_feared_events_create",
             "ciso_assistant_api_ebios_rm_feared_events_update",
             "ciso_assistant_api_ebios_rm_feared_events_partial_update",
-            "ciso_assistant_api_ebios_rm_feared_events_destroy",
+            "ciso_assistant_api_ebios_rm_feared_events_delete",
         ),
         prompts=(
             "ciso-assistant-mcp-operator",
@@ -129,7 +129,7 @@ LINKS = (
             "ciso_assistant_api_ebios_rm_kill_chains_create",
             "ciso_assistant_api_ebios_rm_kill_chains_update",
             "ciso_assistant_api_ebios_rm_kill_chains_partial_update",
-            "ciso_assistant_api_ebios_rm_kill_chains_destroy",
+            "ciso_assistant_api_ebios_rm_kill_chains_delete",
         ),
         prompts=(
             "ciso-assistant-mcp-operator",
@@ -152,7 +152,7 @@ LINKS = (
             "ciso_assistant_api_ebios_rm_operating_modes_save_graph_create",
             "ciso_assistant_api_ebios_rm_operating_modes_update",
             "ciso_assistant_api_ebios_rm_operating_modes_partial_update",
-            "ciso_assistant_api_ebios_rm_operating_modes_destroy",
+            "ciso_assistant_api_ebios_rm_operating_modes_delete",
         ),
         prompts=(
             "ciso-assistant-mcp-operator",
@@ -173,7 +173,7 @@ LINKS = (
             "ciso_assistant_api_ebios_rm_operational_scenarios_create",
             "ciso_assistant_api_ebios_rm_operational_scenarios_update",
             "ciso_assistant_api_ebios_rm_operational_scenarios_partial_update",
-            "ciso_assistant_api_ebios_rm_operational_scenarios_destroy",
+            "ciso_assistant_api_ebios_rm_operational_scenarios_delete",
         ),
         prompts=(
             "ciso-assistant-mcp-operator",
@@ -196,7 +196,7 @@ LINKS = (
             "ciso_assistant_api_ebios_rm_ro_to_create",
             "ciso_assistant_api_ebios_rm_ro_to_update",
             "ciso_assistant_api_ebios_rm_ro_to_partial_update",
-            "ciso_assistant_api_ebios_rm_ro_to_destroy",
+            "ciso_assistant_api_ebios_rm_ro_to_delete",
         ),
         prompts=(
             "ciso-assistant-mcp-operator",
@@ -217,7 +217,7 @@ LINKS = (
             "ciso_assistant_api_ebios_rm_stakeholders_create",
             "ciso_assistant_api_ebios_rm_stakeholders_update",
             "ciso_assistant_api_ebios_rm_stakeholders_partial_update",
-            "ciso_assistant_api_ebios_rm_stakeholders_destroy",
+            "ciso_assistant_api_ebios_rm_stakeholders_delete",
         ),
         prompts=(
             "ciso-assistant-mcp-operator",
@@ -236,7 +236,7 @@ LINKS = (
             "ciso_assistant_api_ebios_rm_strategic_scenarios_create",
             "ciso_assistant_api_ebios_rm_strategic_scenarios_update",
             "ciso_assistant_api_ebios_rm_strategic_scenarios_partial_update",
-            "ciso_assistant_api_ebios_rm_strategic_scenarios_destroy",
+            "ciso_assistant_api_ebios_rm_strategic_scenarios_delete",
         ),
         prompts=(
             "ciso-assistant-mcp-operator",

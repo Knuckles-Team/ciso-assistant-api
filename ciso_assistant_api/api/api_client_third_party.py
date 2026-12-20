@@ -136,7 +136,7 @@ class CisoAssistantThirdParty(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_contracts_destroy(self, **kwargs) -> Response:
+    def api_contracts_delete(self, **kwargs) -> Response:
         """API endpoint that allows contracts to be viewed or edited."""
         return self._call(
             http="DELETE",
@@ -352,7 +352,7 @@ class CisoAssistantThirdParty(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_entities_destroy(self, **kwargs) -> Response:
+    def api_entities_delete(self, **kwargs) -> Response:
         """Convert Django's ProtectedError into a 409 Conflict with the list of"""
         return self._call(
             http="DELETE",
@@ -620,7 +620,7 @@ class CisoAssistantThirdParty(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_entity_assessments_destroy(self, **kwargs) -> Response:
+    def api_entity_assessments_delete(self, **kwargs) -> Response:
         """API endpoint that allows entity assessments to be viewed or edited."""
         return self._call(
             http="DELETE",
@@ -773,7 +773,7 @@ class CisoAssistantThirdParty(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_representatives_destroy(self, **kwargs) -> Response:
+    def api_representatives_delete(self, **kwargs) -> Response:
         """API endpoint that allows representatives to be viewed or edited."""
         return self._call(
             http="DELETE",
@@ -908,7 +908,7 @@ class CisoAssistantThirdParty(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_solutions_destroy(self, **kwargs) -> Response:
+    def api_solutions_delete(self, **kwargs) -> Response:
         """API endpoint that allows solutions to be viewed or edited."""
         return self._call(
             http="DELETE",

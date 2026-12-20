@@ -75,7 +75,7 @@ class CisoAssistantCrq(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_crq_quantitative_risk_hypotheses_destroy(self, **kwargs) -> Response:
+    def api_crq_quantitative_risk_hypotheses_delete(self, **kwargs) -> Response:
         """api_crq_quantitative_risk_hypotheses_destroy"""
         return self._call(
             http="DELETE",
@@ -257,7 +257,7 @@ class CisoAssistantCrq(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_crq_quantitative_risk_scenarios_destroy(self, **kwargs) -> Response:
+    def api_crq_quantitative_risk_scenarios_delete(self, **kwargs) -> Response:
         """api_crq_quantitative_risk_scenarios_destroy"""
         return self._call(
             http="DELETE",
@@ -432,7 +432,7 @@ class CisoAssistantCrq(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_crq_quantitative_risk_studies_destroy(self, **kwargs) -> Response:
+    def api_crq_quantitative_risk_studies_delete(self, **kwargs) -> Response:
         """api_crq_quantitative_risk_studies_destroy"""
         return self._call(
             http="DELETE",

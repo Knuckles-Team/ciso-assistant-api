@@ -266,7 +266,7 @@ class CisoAssistantSettings(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_settings_global_destroy(self, **kwargs) -> Response:
+    def api_settings_global_delete(self, **kwargs) -> Response:
         """api_settings_global_destroy"""
         return self._call(
             http="DELETE",

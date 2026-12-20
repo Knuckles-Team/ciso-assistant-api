@@ -80,7 +80,7 @@ class CisoAssistantResilience(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_pmbok_accreditations_destroy(self, **kwargs) -> Response:
+    def api_pmbok_accreditations_delete(self, **kwargs) -> Response:
         """api_pmbok_accreditations_destroy"""
         return self._call(
             http="DELETE",
@@ -229,7 +229,7 @@ class CisoAssistantResilience(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_pmbok_generic_collections_destroy(self, **kwargs) -> Response:
+    def api_pmbok_generic_collections_delete(self, **kwargs) -> Response:
         """api_pmbok_generic_collections_destroy"""
         return self._call(
             http="DELETE",
@@ -365,7 +365,7 @@ class CisoAssistantResilience(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_pmbok_projects_destroy(self, **kwargs) -> Response:
+    def api_pmbok_projects_delete(self, **kwargs) -> Response:
         """api_pmbok_projects_destroy"""
         return self._call(
             http="DELETE",
@@ -581,7 +581,7 @@ class CisoAssistantResilience(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_pmbok_responsibility_matrices_destroy(self, **kwargs) -> Response:
+    def api_pmbok_responsibility_matrices_delete(self, **kwargs) -> Response:
         """api_pmbok_responsibility_matrices_destroy"""
         return self._call(
             http="DELETE",
@@ -747,7 +747,7 @@ class CisoAssistantResilience(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_pmbok_responsibility_matrix_activities_destroy(self, **kwargs) -> Response:
+    def api_pmbok_responsibility_matrix_activities_delete(self, **kwargs) -> Response:
         """api_pmbok_responsibility_matrix_activities_destroy"""
         return self._call(
             http="DELETE",
@@ -871,7 +871,7 @@ class CisoAssistantResilience(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_pmbok_responsibility_matrix_actors_destroy(self, **kwargs) -> Response:
+    def api_pmbok_responsibility_matrix_actors_delete(self, **kwargs) -> Response:
         """api_pmbok_responsibility_matrix_actors_destroy"""
         return self._call(
             http="DELETE",
@@ -1065,7 +1065,7 @@ class CisoAssistantResilience(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_resilience_asset_assessments_destroy(self, **kwargs) -> Response:
+    def api_resilience_asset_assessments_delete(self, **kwargs) -> Response:
         """api_resilience_asset_assessments_destroy"""
         return self._call(
             http="DELETE",
@@ -1245,7 +1245,7 @@ class CisoAssistantResilience(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_resilience_business_impact_analysis_destroy(self, **kwargs) -> Response:
+    def api_resilience_business_impact_analysis_delete(self, **kwargs) -> Response:
         """api_resilience_business_impact_analysis_destroy"""
         return self._call(
             http="DELETE",
@@ -1452,7 +1452,7 @@ class CisoAssistantResilience(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_resilience_dora_incident_reports_destroy(self, **kwargs) -> Response:
+    def api_resilience_dora_incident_reports_delete(self, **kwargs) -> Response:
         """api_resilience_dora_incident_reports_destroy"""
         return self._call(
             http="DELETE",
@@ -1770,7 +1770,7 @@ class CisoAssistantResilience(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_resilience_escalation_thresholds_destroy(self, **kwargs) -> Response:
+    def api_resilience_escalation_thresholds_delete(self, **kwargs) -> Response:
         """api_resilience_escalation_thresholds_destroy"""
         return self._call(
             http="DELETE",

@@ -98,7 +98,7 @@ CONTRACTS = (
                 refusals=(_DENIED, _MISSING),
             ),
             ToolStep(
-                "ciso_assistant_api_crq_quantitative_risk_hypotheses_destroy",
+                "ciso_assistant_api_crq_quantitative_risk_hypotheses_delete",
                 params=("confirm", "id"),
                 result=("result",),
                 refusals=(_DENIED, _MISSING),
@@ -197,7 +197,7 @@ CONTRACTS = (
                 refusals=(_DENIED, _MISSING),
             ),
             ToolStep(
-                "ciso_assistant_api_crq_quantitative_risk_scenarios_destroy",
+                "ciso_assistant_api_crq_quantitative_risk_scenarios_delete",
                 params=("confirm", "id"),
                 result=("result",),
                 refusals=(_DENIED, _MISSING),

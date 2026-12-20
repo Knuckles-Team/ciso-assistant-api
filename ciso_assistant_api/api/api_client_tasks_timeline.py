@@ -74,7 +74,7 @@ class CisoAssistantTasksTimeline(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_answers_destroy(self, **kwargs) -> Response:
+    def api_answers_delete(self, **kwargs) -> Response:
         """API endpoint for Answer CRUD."""
         return self._call(
             http="DELETE",
@@ -192,7 +192,7 @@ class CisoAssistantTasksTimeline(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_campaigns_destroy(self, **kwargs) -> Response:
+    def api_campaigns_delete(self, **kwargs) -> Response:
         """api_campaigns_destroy"""
         return self._call(
             http="DELETE",
@@ -332,7 +332,7 @@ class CisoAssistantTasksTimeline(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_question_choices_destroy(self, **kwargs) -> Response:
+    def api_question_choices_delete(self, **kwargs) -> Response:
         """API endpoint for QuestionChoice CRUD."""
         return self._call(
             http="DELETE",
@@ -449,7 +449,7 @@ class CisoAssistantTasksTimeline(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_questions_destroy(self, **kwargs) -> Response:
+    def api_questions_delete(self, **kwargs) -> Response:
         """API endpoint for Question CRUD."""
         return self._call(
             http="DELETE",
@@ -573,7 +573,7 @@ class CisoAssistantTasksTimeline(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_task_nodes_destroy(self, **kwargs) -> Response:
+    def api_task_nodes_delete(self, **kwargs) -> Response:
         """api_task_nodes_destroy"""
         return self._call(
             http="DELETE",
@@ -734,7 +734,7 @@ class CisoAssistantTasksTimeline(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_task_templates_destroy(self, **kwargs) -> Response:
+    def api_task_templates_delete(self, **kwargs) -> Response:
         """Generic export mixin for CSV/XLSX exports."""
         return self._call(
             http="DELETE",

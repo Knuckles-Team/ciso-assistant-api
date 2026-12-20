@@ -66,7 +66,7 @@ class CisoAssistantAssets(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_asset_capabilities_destroy(self, **kwargs) -> Response:
+    def api_asset_capabilities_delete(self, **kwargs) -> Response:
         """api_asset_capabilities_destroy"""
         return self._call(
             http="DELETE",
@@ -182,7 +182,7 @@ class CisoAssistantAssets(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_asset_class_destroy(self, **kwargs) -> Response:
+    def api_asset_class_delete(self, **kwargs) -> Response:
         """api_asset_class_destroy"""
         return self._call(
             http="DELETE",
@@ -327,7 +327,7 @@ class CisoAssistantAssets(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_assets_destroy(self, **kwargs) -> Response:
+    def api_assets_delete(self, **kwargs) -> Response:
         """API endpoint that allows assets to be viewed or edited."""
         return self._call(
             http="DELETE",

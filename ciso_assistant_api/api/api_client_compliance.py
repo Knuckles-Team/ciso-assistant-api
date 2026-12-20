@@ -111,7 +111,7 @@ class CisoAssistantCompliance(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_applied_controls_destroy(self, **kwargs) -> Response:
+    def api_applied_controls_delete(self, **kwargs) -> Response:
         """API endpoint that allows applied controls to be viewed or edited."""
         return self._call(
             http="DELETE",
@@ -576,7 +576,7 @@ class CisoAssistantCompliance(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_compliance_assessments_destroy(self, **kwargs) -> Response:
+    def api_compliance_assessments_delete(self, **kwargs) -> Response:
         """API endpoint that allows compliance assessments to be viewed or edited."""
         return self._call(
             http="DELETE",
@@ -1323,7 +1323,7 @@ class CisoAssistantCompliance(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_policies_destroy(self, **kwargs) -> Response:
+    def api_policies_delete(self, **kwargs) -> Response:
         """API endpoint that allows applied controls to be viewed or edited."""
         return self._call(
             http="DELETE",
@@ -1780,7 +1780,7 @@ class CisoAssistantCompliance(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_reference_controls_destroy(self, **kwargs) -> Response:
+    def api_reference_controls_delete(self, **kwargs) -> Response:
         """API endpoint that allows reference controls to be viewed or edited."""
         return self._call(
             http="DELETE",
@@ -1970,7 +1970,7 @@ class CisoAssistantCompliance(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_requirement_assessments_destroy(self, **kwargs) -> Response:
+    def api_requirement_assessments_delete(self, **kwargs) -> Response:
         """API endpoint that allows requirement assessments to be viewed or edited."""
         return self._call(
             http="DELETE",
@@ -2202,7 +2202,7 @@ class CisoAssistantCompliance(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_requirement_assignments_destroy(self, **kwargs) -> Response:
+    def api_requirement_assignments_delete(self, **kwargs) -> Response:
         """API endpoint that allows requirement assignments to be viewed or edited."""
         return self._call(
             http="DELETE",
@@ -2252,7 +2252,7 @@ class CisoAssistantCompliance(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_requirement_assignments_set_status_create(self, **kwargs) -> Response:
+    def api_requirement_assignments_set_state_create(self, **kwargs) -> Response:
         """Transition assignment to a new status."""
         return self._call(
             http="POST",
@@ -2336,7 +2336,7 @@ class CisoAssistantCompliance(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_requirement_mapping_sets_destroy(self, **kwargs) -> Response:
+    def api_requirement_mapping_sets_delete(self, **kwargs) -> Response:
         """api_requirement_mapping_sets_destroy"""
         return self._call(
             http="DELETE",
@@ -2488,7 +2488,7 @@ class CisoAssistantCompliance(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_requirement_nodes_destroy(self, **kwargs) -> Response:
+    def api_requirement_nodes_delete(self, **kwargs) -> Response:
         """API endpoint that allows requirements to be viewed or edited."""
         return self._call(
             http="DELETE",

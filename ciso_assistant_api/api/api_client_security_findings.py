@@ -123,7 +123,7 @@ class CisoAssistantSecurityFindings(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_findings_assessments_destroy(self, **kwargs) -> Response:
+    def api_findings_assessments_delete(self, **kwargs) -> Response:
         """api_findings_assessments_destroy"""
         return self._call(
             http="DELETE",
@@ -291,7 +291,7 @@ class CisoAssistantSecurityFindings(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_findings_destroy(self, **kwargs) -> Response:
+    def api_findings_delete(self, **kwargs) -> Response:
         """api_findings_destroy"""
         return self._call(
             http="DELETE",
@@ -471,7 +471,7 @@ class CisoAssistantSecurityFindings(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_security_advisories_destroy(self, **kwargs) -> Response:
+    def api_security_advisories_delete(self, **kwargs) -> Response:
         """API endpoint that allows security advisories to be viewed or edited."""
         return self._call(
             http="DELETE",
@@ -655,7 +655,7 @@ class CisoAssistantSecurityFindings(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_security_exceptions_destroy(self, **kwargs) -> Response:
+    def api_security_exceptions_delete(self, **kwargs) -> Response:
         """API endpoint that allows security exceptions to be viewed or edited."""
         return self._call(
             http="DELETE",

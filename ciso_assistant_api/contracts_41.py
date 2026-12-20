@@ -158,7 +158,7 @@ CONTRACTS = (
                 refusals=(_DENIED, _MISSING),
             ),
             ToolStep(
-                "ciso_assistant_api_resilience_dora_incident_reports_destroy",
+                "ciso_assistant_api_resilience_dora_incident_reports_delete",
                 params=("confirm", "id"),
                 result=("result",),
                 refusals=(_DENIED, _MISSING),
@@ -245,7 +245,7 @@ CONTRACTS = (
                 refusals=(_DENIED, _MISSING),
             ),
             ToolStep(
-                "ciso_assistant_api_resilience_escalation_thresholds_destroy",
+                "ciso_assistant_api_resilience_escalation_thresholds_delete",
                 params=("confirm", "id"),
                 result=("result",),
                 refusals=(_DENIED, _MISSING),

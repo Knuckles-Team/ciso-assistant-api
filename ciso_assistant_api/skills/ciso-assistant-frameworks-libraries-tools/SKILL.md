@@ -16,14 +16,14 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 ## Rules
 - Scope work to one folder or perimeter and cite record ids.
 - Never print credentials, tokens or attachment bytes.
-- Delete tools (names ending in `_destroy`) need explicit approval and a stated reason.
+- Delete tools (names ending in `_delete`) need explicit approval and a stated reason.
 
 ## Steps
 
 1. List the candidate records with `ciso_assistant_api_filtering_labels_list`, passing the narrowest filters and a bounded limit. Verify the response holds records from the intended folder or perimeter before going further.
 2. Read the exact record with `ciso_assistant_api_filtering_labels_retrieve` using an id taken from the list. Verify the returned id equals the id you intend to cite.
 3. After operator approval of the stated change, call `ciso_assistant_api_filtering_labels_create` once with the approved parameters. Verify the response echoes the submitted fields and returns a new record id.
-4. Remove a record only with `ciso_assistant_api_filtering_labels_destroy`, after explicit approval and a stated reason. Verify with `ciso_assistant_api_filtering_labels_retrieve` that the record is no longer returned.
+4. Remove a record only with `ciso_assistant_api_filtering_labels_delete`, after explicit approval and a stated reason. Verify with `ciso_assistant_api_filtering_labels_retrieve` that the record is no longer returned.
 
 ## Failure recovery
 
@@ -32,7 +32,7 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 | Tool returns an authentication or permission error | Connector credentials are missing, expired or lack rights on this area | Stop and report the error to the operator without printing any token; resume with `ciso_assistant_api_filtering_labels_list` after the operator confirms refreshed credentials. |
 | List result is empty | Filters or folder scope exclude the records | Call `ciso_assistant_api_filtering_labels_list` with the filters removed, then narrow again using the folder id of a record you can already see. |
 | Retrieve reports not found | The id is wrong or stale | Call `ciso_assistant_api_filtering_labels_list` again and copy the id from the fresh result before calling `ciso_assistant_api_filtering_labels_retrieve`. |
-| Delete is refused or approval is missing | No explicit approval or reason was recorded | Do not call `ciso_assistant_api_filtering_labels_destroy`; ask the operator for approval with a reason, then call `ciso_assistant_api_filtering_labels_destroy` with that approval. |
+| Delete is refused or approval is missing | No explicit approval or reason was recorded | Do not call `ciso_assistant_api_filtering_labels_delete`; ask the operator for approval with a reason, then call `ciso_assistant_api_filtering_labels_delete` with that approval. |
 
 ## Filtering Labels
 - `ciso_assistant_api_filtering_labels_list`
@@ -43,7 +43,7 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 - `ciso_assistant_api_filtering_labels_create`
 - `ciso_assistant_api_filtering_labels_update`
 - `ciso_assistant_api_filtering_labels_partial_update`
-- `ciso_assistant_api_filtering_labels_destroy`
+- `ciso_assistant_api_filtering_labels_delete`
 
 ## Frameworks
 - `ciso_assistant_api_frameworks_list`
@@ -72,7 +72,7 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 - `ciso_assistant_api_frameworks_update`
 - `ciso_assistant_api_frameworks_partial_update`
 - `ciso_assistant_api_frameworks_save_draft_partial_update`
-- `ciso_assistant_api_frameworks_destroy`
+- `ciso_assistant_api_frameworks_delete`
 
 ## Frameworks Names
 - `ciso_assistant_api_frameworks_names_retrieve`
@@ -92,7 +92,7 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 - `ciso_assistant_api_library_filtering_labels_create`
 - `ciso_assistant_api_library_filtering_labels_update`
 - `ciso_assistant_api_library_filtering_labels_partial_update`
-- `ciso_assistant_api_library_filtering_labels_destroy`
+- `ciso_assistant_api_library_filtering_labels_delete`
 
 ## Loaded Libraries
 - `ciso_assistant_api_loaded_libraries_list`
@@ -107,7 +107,7 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 - `ciso_assistant_api_loaded_libraries_create`
 - `ciso_assistant_api_loaded_libraries_update`
 - `ciso_assistant_api_loaded_libraries_partial_update`
-- `ciso_assistant_api_loaded_libraries_destroy`
+- `ciso_assistant_api_loaded_libraries_delete`
 
 ## Presets
 - `ciso_assistant_api_presets_list`
@@ -126,7 +126,7 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 - `ciso_assistant_api_presets_update`
 - `ciso_assistant_api_presets_partial_update`
 - `ciso_assistant_api_presets_save_draft_partial_update`
-- `ciso_assistant_api_presets_destroy`
+- `ciso_assistant_api_presets_delete`
 
 ## Stored Libraries
 - `ciso_assistant_api_stored_libraries_list`
@@ -145,7 +145,7 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 - `ciso_assistant_api_stored_libraries_upload_create`
 - `ciso_assistant_api_stored_libraries_update`
 - `ciso_assistant_api_stored_libraries_partial_update`
-- `ciso_assistant_api_stored_libraries_destroy`
+- `ciso_assistant_api_stored_libraries_delete`
 
 ## Terminologies
 - `ciso_assistant_api_terminologies_list`
@@ -157,4 +157,4 @@ Each tool maps to exactly one API operation and takes that operation's parameter
 - `ciso_assistant_api_terminologies_create`
 - `ciso_assistant_api_terminologies_update`
 - `ciso_assistant_api_terminologies_partial_update`
-- `ciso_assistant_api_terminologies_destroy`
+- `ciso_assistant_api_terminologies_delete`

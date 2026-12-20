@@ -290,7 +290,7 @@ class CisoAssistantChat(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_chat_documents_destroy(self, **kwargs) -> Response:
+    def api_chat_documents_delete(self, **kwargs) -> Response:
         """ViewSet for managing indexed documents."""
         return self._call(
             http="DELETE",
@@ -417,7 +417,7 @@ class CisoAssistantChat(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_chat_questionnaire_questions_destroy(self, **kwargs) -> Response:
+    def api_chat_questionnaire_questions_delete(self, **kwargs) -> Response:
         """api_chat_questionnaire_questions_destroy"""
         return self._call(
             http="DELETE",
@@ -579,7 +579,7 @@ class CisoAssistantChat(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_chat_questionnaire_runs_destroy(self, **kwargs) -> Response:
+    def api_chat_questionnaire_runs_delete(self, **kwargs) -> Response:
         """Experimental: questionnaire prefill runs."""
         return self._call(
             http="DELETE",
@@ -737,7 +737,7 @@ class CisoAssistantChat(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_chat_sessions_destroy(self, **kwargs) -> Response:
+    def api_chat_sessions_delete(self, **kwargs) -> Response:
         """ViewSet for chat sessions with streaming message endpoint."""
         return self._call(
             http="DELETE",

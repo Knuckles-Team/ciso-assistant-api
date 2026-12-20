@@ -123,7 +123,7 @@ class CisoAssistantIntegrations(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_integrations_configs_destroy(self, **kwargs) -> Response:
+    def api_integrations_configs_delete(self, **kwargs) -> Response:
         """API endpoint for creating, viewing, updating, and deleting Integration Configurations."""
         return self._call(
             http="DELETE",
@@ -226,7 +226,7 @@ class CisoAssistantIntegrations(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_integrations_sync_mappings_destroy(self, **kwargs) -> Response:
+    def api_integrations_sync_mappings_delete(self, **kwargs) -> Response:
         """An API endpoint to delete a SyncMapping."""
         return self._call(
             http="DELETE",
@@ -394,7 +394,7 @@ class CisoAssistantIntegrations(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_webhooks_audit_sinks_destroy(self, **kwargs) -> Response:
+    def api_webhooks_audit_sinks_delete(self, **kwargs) -> Response:
         """Admin-managed audit-log forwarding destinations (kind=AUDIT_SINK). Folder/IAM"""
         return self._call(
             http="DELETE",
@@ -514,7 +514,7 @@ class CisoAssistantIntegrations(CisoAssistantApiBase):
             kwargs=kwargs,
         )
 
-    def api_webhooks_endpoints_destroy(self, **kwargs) -> Response:
+    def api_webhooks_endpoints_delete(self, **kwargs) -> Response:
         """API endpoint to create, list, retrieve, update, and delete"""
         return self._call(
             http="DELETE",

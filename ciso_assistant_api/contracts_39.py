@@ -72,7 +72,7 @@ CONTRACTS = (
                 refusals=(_DENIED, _MISSING),
             ),
             ToolStep(
-                "ciso_assistant_api_pmbok_responsibility_matrix_activities_destroy",
+                "ciso_assistant_api_pmbok_responsibility_matrix_activities_delete",
                 params=("confirm", "id"),
                 result=("result",),
                 refusals=(_DENIED, _MISSING),
@@ -141,7 +141,7 @@ CONTRACTS = (
                 refusals=(_DENIED, _MISSING),
             ),
             ToolStep(
-                "ciso_assistant_api_pmbok_responsibility_matrix_actors_destroy",
+                "ciso_assistant_api_pmbok_responsibility_matrix_actors_delete",
                 params=("confirm", "id"),
                 result=("result",),
                 refusals=(_DENIED, _MISSING),
