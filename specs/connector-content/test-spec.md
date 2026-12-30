@@ -13,7 +13,7 @@ Governing spec: [spec.md](spec.md).
 ## Row test entries
 
 - `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R001.1`: `tests/test_default_content_surfaces.py::test_default_content_surfaces` must observe the production server still listing the packaged prompts and rendering `contracts.ttl` from the split declaration modules, with the served tool surface unchanged.
-- `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R004`: `tests/test_surface_aggregator.py::test_the_served_surface_is_byte_identical` (planned): the served surface reads byte-identical through the declaration module alone and through the aggregator's reachable modules.
+- `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R004`: `tests/test_surface_aggregator.py::test_the_served_surface_is_byte_identical`: the served surface reads byte-identical through the declaration module alone and through the aggregator's reachable modules.
 
 - `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R005`: `tests/test_link_emission.py::test_assessments_of_one_control_share_the_control_key_node` and `tests/test_link_emission.py::test_an_unusable_control_reference_refuses_its_edge_not_the_run` and `tests/test_link_emission.py::test_the_assessment_source_declares_one_anchor_edge_the_contract_accepts` and `tests/test_link_emission.py::test_an_assessment_carries_its_framework_slug_and_reference` and `tests/test_link_emission.py::test_the_assessment_list_call_adds_the_control_key` and `tests/test_link_emission.py::test_the_served_resources_declaration_carries_the_edge` — the declared edge is accepted by the contract and served in the resources declaration, assessments of one control share one key node, the list call carries the control key, and an unusable reference is refused for that edge only.
 
