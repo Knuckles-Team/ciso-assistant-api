@@ -87,3 +87,5 @@ The `ciso-assistant-mcp` server serves its packaged skills, prompts and ontology
 | FR-001 | `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R001` | [plan.md](plan.md) | T-001 | [test-spec.md](test-spec.md) |
 | FR-002 | `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R002` | [plan.md](plan.md) | T-002 | [test-spec.md](test-spec.md) |
 | FR-003 | `CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R003` | [plan.md](plan.md) | T-002 | [test-spec.md](test-spec.md) |
+
+Cross-repo ID: PIPE-PAGES-R071 (pipelines' video hosting rule — the release-asset publication of CONN-CISO-ASSISTANT-API-CONNECTOR-CONTENT-R007; it resolves against pipelines' main when its hosting PR merges).
